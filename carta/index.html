@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carta del Estrecho L105 interactiva | Simulador de carta náutica</title>
+<meta name="description" content="Traza rumbos sobre la carta L105, mide con compás y transportador en Modo papel o abre el cuaderno de ejercicios de navegación.">
+<link rel="canonical" href="https://telmo-beemine.github.io/carta-estrecho/carta/">
+<link rel="stylesheet" href="../theme.css?v=f9b93dc43dd5">
+<link rel="stylesheet" href="styles.css?v=c4d10d99e172">
+<link rel="stylesheet" href="papel.css?v=35ba81931239">
+<script src="loxodromica.js"></script>
+<script src="papel.js?v=20261129-ux2"></script>
+</head>
+<body data-tema="color">
+<header>
+  <a class="brand" href="../index.html" title="Volver al inicio"><b>Carta del <i>Estrecho</i></b><span>← Inicio · práctica de Patrón de Yate</span></a>
+  <div class="readout" id="readout" aria-live="off"><i>l</i>—&nbsp;&nbsp;<i>L</i>—</div>
+  <button class="chip rank" id="chipRank" title="Tu rango en la travesía"></button>
+  <div class="conds" id="conds" role="group" aria-label="Condiciones de navegación">
+    <button class="chip" id="chipCt" data-pop="ct" title="Corrección total de la aguja"></button>
+    <button class="chip" id="chipW" data-pop="viento" title="Viento y abatimiento"></button>
+    <button class="chip" id="chipC" data-pop="corriente" title="Corriente"></button>
+  </div>
+  <div class="hbtns">
+    <div class="seg" id="tema" role="group" aria-label="Aspecto de la carta">
+      <button data-tema="color" aria-pressed="true">Color</button><button data-tema="papel" aria-pressed="false">B/N</button><button data-tema="noche" aria-pressed="false">Noche</button>
+    </div>
+    <button id="paperToggle" aria-pressed="false" title="Practicar con útiles manuales y escalas impresas">Modo papel</button>
+    <button id="togglePanel" title="Mostrar u ocultar el cuaderno">Cuaderno</button>
+  </div>
+</header>
+<div class="pop glass" id="pop" role="dialog" aria-label="Condiciones de navegación" hidden>
+  <div class="pophead"><b>Condiciones</b><button class="x" id="popX" aria-label="Cerrar">×</button></div>
+  <section id="sec-ct">
+    <h4>Corrección total</h4>
+    <div class="ctgrid">
+      <svg id="ctDia" viewBox="0 0 150 132" role="img" aria-label="Esquema de los nortes verdadero, magnético y de aguja"></svg>
+      <div><div class="ctsum" id="ctSum"></div>
+        <p class="hint">Este (E) suma y abre a la derecha. Oeste (W) resta y abre a la izquierda. Esquema sin escala.</p></div>
+    </div>
+    <h4>Convertir un rumbo o una demora</h4>
+    <div class="conv"><label>De aguja<input id="cvA" inputmode="decimal" placeholder="Ra · Da"></label><span class="mid" id="cvMid"></span><label>Verdadero<input id="cvV" inputmode="decimal" placeholder="Rv · Dv"></label></div>
+    <p class="hint">En la carta se traza siempre el verdadero. Lo de aguja se convierte antes de trazar; lo medido en la carta, antes de dárselo al timonel.</p>
+    <h4>De dónde sale la Ct</h4>
+    <div class="row"><span class="way">1</span><label for="dmVal">dm</label><input class="n s" id="dmVal" inputmode="decimal" value="0"><select id="dmSig" aria-label="Signo de la declinación"><option value="-1">W</option><option value="1">E</option></select>
+      <label for="dvVal">+ desvío</label><input class="n s" id="dvVal" inputmode="decimal" value="0"><select id="dvSig" aria-label="Signo del desvío"><option value="-1">W</option><option value="1">E</option></select></div>
+    <div class="row" style="margin-left:23px"><label for="dmYear">dm de la carta en</label><input class="n s" id="dmYear" inputmode="numeric" value="2026"><button class="btn alt" id="dmUse">Usar</button><span class="hint" id="dmRes" style="margin:0"></span></div>
+    <div class="row"><span class="way">2</span><label for="enDv">Enfilación: Dv en la carta</label><input class="n s" id="enDv" inputmode="decimal"><label for="enDa">− Da</label><input class="n s" id="enDa" inputmode="decimal"><span class="cv" id="enCt"></span><button class="btn alt" id="enUse">Usar</button></div>
+    <div class="row"><span class="way">3</span><label for="poZa">Polar: Za</label><input class="n s" id="poZa" inputmode="decimal"><span class="cv" id="poCt"></span><button class="btn alt" id="poUse">Usar</button></div>
+    <p class="hint">La Ct elegida se aplica a todo lo que escribas como Ra o Da y al barco.</p>
+  </section>
+  <section id="sec-viento">
+    <h4>Viento</h4>
+    <div class="row"><label for="wDir">Viene del</label><select id="wDir"><option value="">Calma</option><option value="N">N</option><option value="NE">NE</option><option value="E">E (levante)</option><option value="SE">SE</option><option value="S">S</option><option value="SW">SW</option><option value="W">W (poniente)</option><option value="NW">NW</option></select>
+      <label for="wAb">abate</label><input class="n s" id="wAb" inputmode="decimal" value="5"><label>°</label></div>
+    <p class="hint">Si entra por estribor abate a babor (−); por babor, a estribor (+). Rs = Rv + abatimiento.</p>
+  </section>
+  <section id="sec-corriente">
+    <h4>Corriente</h4>
+    <div class="row"><label for="cRc">Rc</label><input class="n s" id="cRc" inputmode="decimal" value="090"><label>°</label>
+      <label for="cIh">Ihc</label><input class="n s" id="cIh" inputmode="decimal" value="1"><label>kn · 0 = sin corriente</label></div>
+    <p class="hint">Rc es hacia dónde va el agua. La verás fluir sobre la mar.</p>
+  </section>
+</div>
+<main>
+  <nav class="rail" id="rail" aria-label="Útiles de dibujo">
+    <button data-tool="mover" title="Mover la carta y seleccionar trazados"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M3 12l3-3M3 12l3 3M21 12l-3-3M21 12l-3 3"/></svg>Mover<kbd>V</kbd></button>
+    <button data-tool="punto" title="Situar un punto"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 2v6M12 16v6M2 12h6M16 12h6"/></svg>Punto<kbd>P</kbd></button>
+    <button data-tool="rumbo" title="Rumbo y distancia entre dos puntos, o vector desde un punto"><svg viewBox="0 0 24 24"><path d="M4 20L20 4M20 4h-7M20 4v7"/></svg>Rumbo<kbd>R</kbd></button>
+    <button data-tool="demora" title="Demora a un faro"><svg viewBox="0 0 24 24"><circle cx="17" cy="6" r="3"/><path d="M15 8L3 21"/><path d="M17 1v1.5M22 6h-1.5"/></svg>Demora<kbd>D</kbd></button>
+    <button data-tool="enfil" title="Enfilación u oposición de dos puntos"><svg viewBox="0 0 24 24"><path d="M2 20L22 4"/><circle cx="8" cy="15.2" r="2.3"/><circle cx="16" cy="8.8" r="2.3"/></svg>Enfilación<kbd>E</kbd></button>
+    <button data-tool="circ" title="Círculo de distancia (compás)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12l6.4-6.4"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>Distancia<kbd>C</kbd></button>
+    <button data-tool="paralela" title="Paralela a una línea por un punto (traslado de demora)"><svg viewBox="0 0 24 24"><path d="M3 17L15 5M9 20L21 8"/></svg>Paralela<kbd>L</kbd></button>
+    <button data-tool="barco" title="Barco: navega con rumbo, velocidad, viento y corriente"><svg viewBox="0 0 24 24"><path d="M3 15h18l-2.5 5h-13z"/><path d="M12 15V3l6 9h-6"/></svg>Barco<kbd>B</kbd></button>
+    <button data-tool="borrar" title="Borrar un trazado"><svg viewBox="0 0 24 24"><path d="M5 20h14M7 16l8-10 5 4-8 10H8z"/></svg>Borrar<kbd>X</kbd></button>
+    <hr>
+    <button id="undo" title="Deshacer (Ctrl+Z)"><svg viewBox="0 0 24 24"><path d="M8 5L3 10l5 5"/><path d="M3 10h11a6 6 0 010 12h-3"/></svg>Deshacer</button>
+    <button id="clear" title="Borrar todos los trazados"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Limpiar</button>
+  </nav>
+
+  <nav class="rail paper-rail" id="paperRail" aria-label="Útiles manuales">
+    <button data-paper-tool="mover" aria-pressed="true"><span aria-hidden="true">↔</span>Mover<kbd>V</kbd></button>
+    <button data-paper-tool="compas" aria-pressed="false"><span aria-hidden="true">⋀</span>Compás<kbd>C</kbd></button>
+    <button data-paper-tool="escuadra" aria-pressed="false" title="Escuadra de 45° y 90°"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16L4 4zM8 16h5l-5-5z"/></svg>Escuadra<kbd>E</kbd></button>
+    <button data-paper-tool="cartabon" aria-pressed="false" title="Cartabón de 30°, 60° y 90°"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h20L2 6zM7 15h6L7 11z"/></svg>Cartabón<kbd>A</kbd></button>
+    <button data-paper-tool="transportador" aria-pressed="false"><span aria-hidden="true">◉</span>Transportador<kbd>T</kbd></button>
+    <button data-paper-tool="recta" aria-pressed="false"><span aria-hidden="true">╱</span>Recta<kbd>R</kbd></button>
+    <button data-paper-tool="punto" aria-pressed="false"><span aria-hidden="true">⊕</span>Punto<kbd>P</kbd></button>
+    <button data-paper-tool="borrar" aria-pressed="false"><span aria-hidden="true">⌫</span>Borrar<kbd>X</kbd></button>
+    <hr>
+    <button data-paper-action="undo" title="Deshacer trazo (Ctrl+Z)"><span aria-hidden="true">↶</span>Deshacer</button>
+    <button data-paper-action="clear" title="Limpiar lápiz; se puede deshacer"><span aria-hidden="true">×</span>Limpiar</button>
+  </nav>
+  <div id="stage">
+    <div id="map">
+      <img id="base" src="base_dia.jpg" alt="" draggable="false">
+      <img id="baseN" alt="" draggable="false">
+      <img id="ink" src="tinta.jpg" alt="Carta L105 del Estrecho de Gibraltar" draggable="false">
+    </div>
+    <canvas id="ov"></canvas>
+    <svg id="paperSurface" class="paper-surface" aria-label="Carta con útiles de dibujo manuales" hidden></svg>
+    <section id="paperControls" class="paper-controls glass" aria-label="Modo papel" hidden>
+      <div class="paper-heading"><span class="paper-badge">Modo papel</span><button class="paper-dismiss" data-paper-action="dismiss" aria-label="Guardar útil y volver a mover" title="Guardar útil (Esc)" hidden><span>Guardar útil</span><b aria-hidden="true">×</b></button><span>Sin imán · Sin medidas automáticas</span><details class="paper-help"><summary>Cómo usarlo</summary><div>
+        <p><b>Elegir y guardar útiles.</b> Al elegir otro útil se guarda el anterior. Pulsa de nuevo el útil seleccionado, «Guardar útil» o Esc para retirarlo. Los triángulos solo se mantienen juntos cuando eliges «Usar con…» o «Apoyar». Al sacar un útil se recupera en la zona visible, conservando su orientación.</p><p><b>1. Prepara la carta.</b> Acerca con la rueda, los botones + y − o dos dedos. Arrastra el fondo para desplazarte; con un útil de dibujo seleccionado, usa Alt + arrastrar.</p>
+        <p><b>2. Lee el rumbo.</b> Coloca el centro del transportador sobre el origen. Alinea el eje discontinuo del aro con un meridiano usando el asa gris. Gira la regla azul y lee su cruce con la graduación. Los grados aumentan en sentido horario desde el norte.</p>
+        <p><b>3. Traslada distancias.</b> Abre el compás sobre los dos puntos, fija su apertura y arrástralo por el puente a la escala de latitudes de esa zona. Lee las millas en la carta: 1′ de latitud = 1 M. La escala de longitudes no sirve para medir millas.</p>
+        <p><b>4. Escuadra y cartabón.</b> Sácalos juntos, coloca uno como apoyo y elige su borde pulsándolo. En el otro útil elige el borde de trazo y pulsa «Apoyar»: el borde siguiente se coloca en contacto con el primero. Arrastra el asa central para deslizar manteniendo la dirección; puedes trazar el borde azul o prolongarlo. «Soltar apoyo» permite mover libremente. Girar, redimensionar, voltear o recolocar un apoyo suelta el contacto. Este ajuste une los útiles; no se imanta a la carta ni calcula rumbos.</p>
+        <p><b>5. Traza y comprueba.</b> Usa la regla, marca puntos o dibuja círculos y arcos con el compás. «Marcar puntas» deja las marcas A y B como puntos de lápiz. Las divisiones de los triángulos son referencias sin unidad: las millas se leen en la escala de latitudes. En «Cuaderno» puedes abrir una pregunta y comprobar tu respuesta al terminar. Convierte tú los datos de aguja con la Ct del enunciado.</p>
+        <p>Los trazos se guardan aparte de los del modo asistido. Las asas también se pueden mover con las flechas del teclado; Mayús da un paso mayor. «Limpiar» se puede deshacer.</p>
+      </div></details></div>
+      <div class="paper-tool-tip"><strong data-paper-title>Mover</strong><p data-paper-tip></p></div>
+      <div class="paper-actions" data-kit-actions>
+        <button class="btn" data-paper-action="triangle-pair">Sacar escuadra y cartabón</button>
+        <button class="btn alt" data-paper-tool="compas">Sacar compás</button>
+      </div>
+      <div data-pro-actions hidden>
+        <div class="paper-actions"><button class="btn" data-paper-action="rule">Trazar por la regla</button></div>
+        <details class="paper-more" data-more-options><summary>Más opciones</summary><div class="paper-actions"><button class="btn alt" data-paper-action="bring">Traer al centro</button></div></details>
+      </div>
+      <div data-compass-actions hidden>
+        <div class="paper-actions">
+          <button class="btn alt" data-paper-action="lock" aria-pressed="false">Fijar apertura</button>
+          <button class="btn" data-paper-action="compass-marks">Marcar puntas</button>
+        </div>
+        <details class="paper-more" data-more-options><summary>Círculos y más opciones</summary><div class="paper-actions">
+          <button class="btn alt" data-paper-action="circle">Trazar círculo</button>
+          <button class="btn alt" data-paper-action="arc" aria-pressed="false">Trazar arco</button>
+          <button class="btn alt" data-paper-action="compass-swap">Cambiar punta fija</button>
+          <button class="btn alt" data-paper-action="bring">Traer al centro</button>
+        </div></details>
+      </div>
+      <div class="paper-triangle-controls" data-triangle-actions hidden>
+        <label class="paper-edge-select">Borde <select data-triangle-edge aria-label="Borde de trazo"></select></label>
+        <div class="paper-actions">
+          <button class="btn" data-paper-action="triangle-draw">Trazar borde</button>
+          <button class="btn alt" data-paper-action="triangle-pair-toggle" aria-pressed="false">Usar con el otro útil</button>
+          <button class="btn alt" data-paper-action="triangle-support" data-primary-support aria-pressed="false" hidden>Apoyar en el otro útil</button>
+        </div>
+        <details class="paper-more" data-more-options><summary>Más opciones</summary><div class="paper-actions">
+          <button class="btn alt" data-paper-action="triangle-extend">Prolongar línea</button>
+          <button class="btn alt" data-paper-action="triangle-flip">Voltear</button>
+          <button class="btn alt" data-paper-action="bring">Traer al centro</button>
+        </div><p class="paper-instrument-note" data-triangle-note></p></details>
+      </div>
+      <span class="paper-save" data-paper-status role="status" aria-live="polite"></span>
+    </section>
+    <section class="strip glass" id="strip" aria-live="polite" hidden></section>
+    <section class="boatbar glass" id="boatbar" aria-label="Barco" hidden></section>
+    <div class="zoomctl glass" role="group" aria-label="Zoom"><button id="zIn" title="Acercar" aria-label="Acercar">+</button><button id="zOut" title="Alejar" aria-label="Alejar">−</button><button id="zFit" title="Ver la carta entera" aria-label="Ver la carta entera"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+    <section class="gbar glass" id="gbar" aria-live="polite" hidden></section>
+    <div class="hud num" id="hud"></div>
+  </div>
+
+  <section id="loxWorkspace" class="lox-workspace" aria-labelledby="lox-title" hidden></section>
+
+  <aside id="panel">
+    <div class="paper-notebook"><b>Resuelve sobre el papel</b><p>Elige una pregunta y trabaja con las escalas y los útiles manuales. Comprueba tu respuesta al terminar. Las misiones guiadas están en el modo asistido. Las preguntas de loxodrómica abren su hoja de cálculo fuera de Modo papel.</p></div>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="trazados" aria-selected="false">Trazados</button>
+      <button role="tab" data-tab="calculos" aria-selected="false">Cálculos</button>
+      <button role="tab" data-tab="ejercicios" aria-selected="true">Ejercicios</button>
+    </div>
+    <div class="pane" id="pane-trazados" hidden></div>
+    <div class="pane" id="pane-calculos" hidden>
+      <div class="calc">
+        <h4>Escalera de rumbos</h4>
+        <div class="lad">
+          <div class="rung"><label for="ldA">Ra</label><input id="ldA" inputmode="decimal" value="140"><span>de aguja: lo que marca el compás</span></div>
+          <div class="op" id="ldOp1"></div>
+          <div class="rung"><label for="ldV">Rv</label><input id="ldV" inputmode="decimal"><span>verdadero</span></div>
+          <div class="op" id="ldOp2"></div>
+          <div class="rung"><label for="ldS">Rs</label><input id="ldS" inputmode="decimal"><span>de superficie: el que se traza con viento</span></div>
+        </div>
+        <div class="row"><label for="rbAb">Abatimiento</label><input class="n s" id="rbAb" inputmode="decimal" value="0"><select id="rbAbS" aria-label="Banda del abatimiento"><option value="1">a estribor (+)</option><option value="-1">a babor (−)</option></select></div>
+        <div class="hint">Escribe en cualquier peldaño y salen los otros. Bajando se suma con su signo; subiendo se resta. Usa la Ct de Condiciones. Con corriente, el triángulo de abajo da el Ref.</div>
+        <details class="glos"><summary>Qué significa cada sigla</summary><dl>
+          <dt>Ra · Da</dt><dd>Rumbo y demora de aguja: lo que se lee en el compás.</dd>
+          <dt>Rv · Dv</dt><dd>Rumbo y demora verdaderos: lo que se traza y se mide en la carta.</dd>
+          <dt>dm</dt><dd>Declinación magnética: la da la rosa de la carta y cambia cada año.</dd>
+          <dt>Δ</dt><dd>Desvío: error propio del compás del barco a cada rumbo.</dd>
+          <dt>Ct</dt><dd>Corrección total = dm + Δ. Verdadero = aguja + Ct.</dd>
+          <dt>Rs</dt><dd>Rumbo de superficie = Rv + abatimiento por el viento.</dd>
+          <dt>Ref</dt><dd>Rumbo efectivo: el que se sigue sobre el fondo con corriente.</dd>
+          <dt>M</dt><dd>Marcación: ángulo desde la proa. Dv = Rv ± M (Er +, Br −).</dd>
+        </dl></details>
+      </div>
+      <div class="calc">
+        <h4>Velocidad, tiempo y distancia</h4>
+        <div class="row"><label for="vtdV">V</label><input class="n" id="vtdV" inputmode="decimal" value="8"><label>kn</label>
+          <label for="vtdT">t</label><input class="n" id="vtdT" inputmode="decimal" value="45"><label>min</label>
+          <label for="vtdD">D</label><input class="n" id="vtdD" inputmode="decimal" value=""><label>M</label></div>
+        <div class="res" id="vtdRes"></div>
+        <div class="hint">Deja en blanco el dato que quieres calcular.</div>
+      </div>
+      <div class="calc">
+        <h4>Triángulo de corrientes</h4>
+        <div class="row"><select id="trMode" aria-label="Qué se quiere calcular">
+          <option value="a">Hallar rumbo y velocidad efectivos</option>
+          <option value="b">Hallar el rumbo a gobernar</option>
+          <option value="c">Hallar rumbo y velocidad para llegar a una hora</option>
+          <option value="d">Hallar la corriente</option></select></div>
+        <div id="trIn"></div>
+        <div class="res" id="trRes"></div>
+        <div class="row"><button class="btn alt" id="trDraw">Trazar desde el punto seleccionado</button></div>
+        <div class="hint">Rc e Ihc se rellenan con la corriente de Condiciones. Rumbos verdaderos (o de superficie si hay viento); el triángulo se traza para una hora.</div>
+      </div>
+      <div class="calc">
+        <h4>Estima analítica (loxodrómica)</h4>
+        <div class="row"><label>Salida l</label><input class="n s" id="lxLaD" inputmode="numeric" value="36" aria-label="Grados de latitud de salida"><label>°</label><input class="n s" id="lxLaM" inputmode="decimal" value="00,0" aria-label="Minutos de latitud de salida"><select id="lxLaS" aria-label="Hemisferio"><option value="1">N</option><option value="-1">S</option></select>
+          <label>L</label><input class="n s" id="lxLoD" inputmode="numeric" value="006" aria-label="Grados de longitud de salida"><label>°</label><input class="n s" id="lxLoM" inputmode="decimal" value="20,0" aria-label="Minutos de longitud de salida"><select id="lxLoS" aria-label="Este u oeste"><option value="-1">W</option><option value="1">E</option></select></div>
+        <div class="row"><label for="lxR">Rumbo</label><input class="n s" id="lxR" inputmode="decimal" value="293"><label>° Distancia</label><input class="n s" id="lxD" inputmode="decimal" value="45"><label>M</label></div>
+        <div class="res" id="lxRes"></div>
+        <div class="hint">Δl = D·cos R · A = D·sen R · ΔL = A / cos lm.</div>
+        <div class="row"><button class="btn alt" id="lxPractice">Practicar loxodrómica paso a paso</button></div>
+      </div>
+    </div>
+    <div class="pane" id="pane-ejercicios">
+      <div class="learning-tabs" role="tablist" aria-label="Tipo de aprendizaje">
+        <button id="learn-tab-misiones" role="tab" data-learning="misiones" aria-controls="learn-misiones" aria-selected="true">Misiones <span>13</span></button>
+        <button id="learn-tab-practica" role="tab" data-learning="practica" aria-controls="learn-practica" aria-selected="false" tabindex="-1">Exámenes y práctica</button>
+      </div>
+      <section id="learn-misiones" class="learning-section" role="tabpanel" aria-labelledby="learn-tab-misiones">
+        <div class="learning-intro">
+          <h2>Aprende paso a paso</h2>
+          <p>Un recorrido de 13 misiones, de la corrección total a las corrientes. Te guiamos y comprobamos cada paso sobre la carta.</p>
+        </div>
+        <div id="missionBox"></div>
+        <div id="quest"></div>
+      </section>
+      <section id="learn-practica" class="learning-section" role="tabpanel" aria-labelledby="learn-tab-practica" hidden>
+        <div class="learning-intro">
+          <h2>Entrena a tu ritmo</h2>
+          <p>Resuelve preguntas oficiales o elige un tema para practicar por tu cuenta. La ayuda y las soluciones están disponibles cuando las necesites.</p>
+        </div>
+        <div class="practice-modes" role="group" aria-label="Modalidad de práctica">
+          <button data-practice="examen" aria-pressed="true">Bloques de carta</button>
+          <button data-practice="libre" aria-pressed="false">Práctica libre</button>
+        </div>
+        <div class="exercise-picker">
+          <div id="examFields" class="picker-field">
+            <label for="examSel">Convocatoria</label>
+            <select id="examSel"></select>
+            <p class="hint">10 preguntas de navegación con trazado y corrección. <a href="../examenes-patron-de-yate/">Ver los exámenes completos de las cuatro materias →</a></p>
+          </div>
+          <div id="practiceFields" class="picker-field" hidden>
+            <label for="exSel">Qué quieres practicar</label>
+            <select id="exSel" aria-describedby="practiceHint"></select>
+            <p class="hint" id="practiceHint"></p>
+          </div>
+          <button class="btn" id="exLoad">Empezar examen</button>
+        </div>
+        <p id="practiceEmpty" class="learning-empty">Elige una convocatoria y pulsa «Empezar examen». Tus respuestas se guardan en este navegador.</p>
+        <div id="exBox" tabindex="-1" aria-label="Actividad de práctica" hidden></div>
+      </section>
+    </div>
+    <div class="foot">Carta de enseñanza, no válida para la navegación. Situaciones referidas a la carta (datum europeo). Tolerancia al comprobar: 0,3' · 2° · 0,3 M.</div>
+  </aside>
+</main>
+
+<script src="carta-2e2883d21b2f.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f3">
+  <title>Estabilidad del barco en 3D | Seguridad en la mar para Patrón de Yate</title>
+  <link rel="canonical" href="https://telmo-beemine.github.io/carta-estrecho/estabilidad/">
+  <meta name="description" content="Explora la estabilidad de un barco en 3D: flotación, centros G y C, metacentro, escora y traslado de pesos. Una guía interactiva para Patrón de Yate.">
+  <link rel="stylesheet" href="../theme.css?v=f9b93dc43dd5">
+  <link rel="stylesheet" href="styles.css?v=5860b83afc54">
+  <script src="modelo.js" defer></script>
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip" href="#laboratorio">Saltar al simulador</a>
+  <header class="topbar">
+    <a href="../index.html" class="brand">Carta del Estrecho<span>Patrón de Yate · Seguridad en la mar</span></a>
+    <nav aria-label="Navegación"><a href="../examenes-patron-de-yate/">Exámenes</a><a href="../carta/index.html">Carta náutica</a><a href="#repaso">Ponte a prueba</a><a href="#fuentes">Sobre el modelo</a></nav>
+  </header>
+  <main>
+    <div class="intro"><div><p class="eyebrow">Laboratorio de estabilidad</p><h1>Estabilidad del barco en 3D</h1><p>Mueve la carga, inclina el barco y observa por qué se adriza… o por qué no.</p></div><a class="video-link" href="https://www.youtube.com/watch?v=LlaUUEbT2PA" target="_blank" rel="noopener">Basado en la lección de ricmaldo <span>Ver vídeo original · 39 min</span></a></div>
+    <nav id="chapters" class="chapters" aria-label="Conceptos del vídeo"></nav>
+    <section id="laboratorio" class="laboratory" aria-label="Simulador interactivo de estabilidad">
+      <div class="experiment">
+        <div class="scene-wrap" id="sceneWrap">
+          <div class="scene-title"><span>Modelo didáctico en 3D</span><span id="simState" role="status">Escora fijada</span></div>
+          <canvas id="scene" tabindex="0" aria-label="Barco en tres dimensiones. Arrastra para girar la vista, usa la rueda para acercarte o las flechas del teclado para orbitar."></canvas>
+          <div id="sceneLabels" class="scene-labels" aria-hidden="true"><span data-label="g" class="point-label g">G</span><span data-label="c" class="point-label c">C</span><span data-label="m" class="point-label m">M₀</span><span data-label="k" class="point-label k">K</span></div>
+          <p id="no3d" class="fallback" hidden>La vista 3D no está disponible en este navegador. Puedes seguir explorando con el corte transversal y los controles de abajo.</p>
+          <div class="view-buttons" role="group" aria-label="Vista del barco"><button data-view="perspective" aria-pressed="true">Perspectiva</button><button data-view="front" aria-pressed="false">De popa</button><button data-view="side" aria-pressed="false">De costado</button></div>
+          <div class="scene-bottom"><span>Arrastra para girar · Rueda para acercar</span><label><input type="checkbox" id="transparent" checked> Ver interior</label></div>
+        </div>
+        <div class="metrics" aria-label="Valores del modelo"><div><span>KG · altura de G</span><strong id="kg">—</strong></div><div><span>KM₀ · metacentro inicial</span><strong id="km">—</strong></div><div class="gm-metric"><span>GM₀ = KM₀ − KG</span><strong id="gm">—</strong><small id="equilibrium">—</small></div><div><span>GZ · brazo actual</span><strong id="gz">—</strong></div></div>
+      </div>
+        <div class="control-panel">
+          <div class="control-title"><h2>Prueba con el barco</h2><button id="reset" class="text-button">Restablecer</button></div>
+          <div class="preset-row" role="group" aria-label="Comparar equilibrios"><button data-preset="stable">G debajo de M</button><button data-preset="neutral">G coincide con M</button><button data-preset="unstable">G encima de M</button></div>
+          <p class="cargo-key"><span aria-hidden="true"></span> Bloque dorado · Carga móvil</p>
+          <div class="controls">
+            <label class="range-control" for="heel"><span>Escora <output id="heelValue" for="heel"></output></span><input id="heel" type="range" min="-30" max="30" step="0.5" value="8"><small>Babor <span>Estribor</span></small></label>
+            <label class="range-control" for="height"><span>Altura de la carga móvil <output id="heightValue" for="height"></output></span><input id="height" type="range" min="0.2" max="5.5" step="0.01" value="1"><small>Más baja <span>Más alta</span></small></label>
+            <label class="range-control" for="lateral"><span>Traslado lateral de la carga <output id="lateralValue" for="lateral"></output></span><input id="lateral" type="range" min="-1.4" max="1.4" step="0.05" value="0"><small>Babor <span>Estribor</span></small></label>
+            <label class="range-control" for="cargo"><span>Peso de la carga móvil <output id="cargoValue" for="cargo"></output></span><input id="cargo" type="range" min="0" max="12" step="0.5" value="6"><small>Descargar <span>Cargar</span></small></label>
+            <label class="range-control" for="ballast"><span>Lastre bajo, centrado <output id="ballastValue" for="ballast"></output></span><input id="ballast" type="range" min="0" max="8" step="0.5" value="0"><small>Sin lastre <span>Más lastre</span></small></label>
+            <label class="water-control" for="density"><span>Agua</span><select id="density"><option value="1.025">Salada · 1.025 kg/m³</option><option value="1">Dulce · 1.000 kg/m³</option></select><small>La masa del barco no cambia al cambiar de agua.</small></label>
+          </div>
+          <div class="release-row"><button id="release" class="primary">Soltar el barco</button><p id="motionHint">Fija una escora y suelta el barco para observar el balance.</p></div>
+          <div id="limit" class="limit" role="status" hidden></div>
+        </div>
+      <aside class="explanation" aria-label="Explicación del concepto">
+        <div class="lesson-heading"><span id="lessonPosition"></span><a id="chapterVideo" target="_blank" rel="noopener">Ver este momento del vídeo</a></div>
+        <h2 id="lessonTitle"></h2><p id="lessonText" class="lesson-text"></p>
+        <div class="try-box"><b>Observa qué cambia</b><p id="lessonTry"></p><button id="lessonDemo">Preparar el ejemplo</button></div>
+        <div class="section-title"><h3>Corte transversal</h3><span>Visto desde popa</span></div>
+        <svg id="section" viewBox="0 0 360 300" role="img" aria-label="Corte transversal del casco, agua, centros G y C, y metacentro inicial"></svg>
+        <div class="legend"><span><i class="dot-g"></i>G · gravedad</span><span><i class="dot-c"></i>C · carena</span><span><i class="dot-m"></i>M₀ · metacentro inicial</span><span><i class="dot-k"></i>K · quilla</span></div>
+        <p id="observation" class="observation" aria-live="polite"></p>
+        <div class="details-values"><span>Desplazamiento <b id="mass"></b></span><span>Calado adrizado <b id="draft"></b></span><span>Francobordo adrizado <b id="freeboard"></b></span><span>Reserva del casco <b id="reserve"></b></span><span>Momento actual <b id="moment"></b></span></div>
+        <p id="initialNote" class="initial-note">M₀ y GM₀ describen la estabilidad inicial. El brazo GZ se obtiene de la geometría sumergida del modelo.</p>
+        <div class="lesson-navigation"><button id="previous">Anterior</button><button id="next">Siguiente concepto</button></div>
+      </aside>
+    </section>
+    <section id="repaso" class="review" aria-labelledby="reviewTitle"><div><p class="eyebrow">Del dibujo a la idea</p><h2 id="reviewTitle">Comprueba que lo has entendido.</h2><p>Preguntas propias para repasar los conceptos. Puedes volver al barco para probar tu intuición.</p></div><div class="quiz" id="quiz"></div></section>
+    <section id="fuentes" class="sources"><details><summary>Cómo funciona este modelo y qué relación tiene con el vídeo</summary><div>
+      <p>El recorrido toma como referencia los temas y su orden en <a href="https://www.youtube.com/watch?v=LlaUUEbT2PA" target="_blank" rel="noopener">«Patrón de Yate · Tema 1.1: Estabilidad», de ricmaldo</a>. Las explicaciones, los ejemplos manipulables y las preguntas de esta página son propios; no son una transcripción ni un banco oficial de examen.</p>
+      <p>El casco es un prisma estanco de 9 m, con sección transversal constante, manga de 4,2 m y puntal de 2,7 m. En cada escora se busca la inmersión que desplaza la misma masa de agua que la masa del barco. C es el centro geométrico del volumen sumergido. La carga móvil y el lastre modifican G mediante sus momentos de masa. La cabina y los accesorios ilustran el conjunto de masa fija de 18 t, con KG de 1,65 m.</p>
+      <p>El metacentro inicial se calcula con KM₀ = KB + I/∇. Se distinguen el brazo geométrico GZ y la aproximación inicial GM₀ · sen φ para carga centrada. Al aumentar la escora, el signo de GM₀ por sí solo no describe toda la estabilidad. En particular, GM₀ = 0 anula la respuesta lineal inicial: no asegura que un casco real permanezca a cualquier ángulo.</p>
+      <p>El balance usa una inercia y una amortiguación ilustrativas. Se detiene cuando el borde de cubierta toca el agua o al llegar a 30°; no simula entrada de agua, olas, viento, superficies libres, trimado ni vuelco completo. La reserva mostrada solo incluye este casco cerrado; no cuenta la cabina. El coeficiente reserva/volumen sumergido es <b id="coefficient"></b> en la condición actual.</p>
+      <p>Material de apoyo: <a href="https://tc.canada.ca/en/marine-transportation/publications/tp-14609-study-guide-applicants-fourth-class-engineer-certificate-stcw-endorsement#part3" target="_blank" rel="noopener">Transport Canada · estabilidad</a> y <a href="https://www.nsw.gov.au/employment/dogging-and-rigging/guide/part-2-dogging-and-rigging-activities/cranes-barges/vessel" target="_blank" rel="noopener">NSW Government · centro de gravedad y estabilidad</a>. Vista 3D con <a href="vendor/LICENSE-three.txt">Three.js · licencia MIT</a>, incluida localmente.</p>
+      <p>Modelo educativo para entender conceptos; no sustituye el cuaderno de estabilidad de una embarcación real. Todos los controles funcionan sin conexión; los enlaces al vídeo y a las fuentes requieren internet.</p>
+    </div></details></section>
+  </main>
+  <footer>Estabilidad 3D · Un espacio independiente de la carta náutica.<a href="../index.html">Volver al inicio</a></footer>
+  <noscript>Activa JavaScript para usar el modelo interactivo.</noscript>
+</body>
+</html>
