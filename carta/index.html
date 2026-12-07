@@ -7,7 +7,7 @@
 <meta name="description" content="Traza rumbos sobre la carta L105, mide con compás y transportador en Modo papel o abre el cuaderno de ejercicios de navegación.">
 <link rel="canonical" href="https://telmo-beemine.github.io/carta-estrecho/carta/">
 <link rel="stylesheet" href="../theme.css?v=f9b93dc43dd5">
-<link rel="stylesheet" href="styles.css?v=01db5e20a5ab">
+<link rel="stylesheet" href="styles.css?v=a39d4aa7483a">
 <link rel="stylesheet" href="papel.css?v=35ba81931239">
 <script src="loxodromica.js?v=a31aadb45a04"></script>
 <script src="papel.js?v=a69e538591d9"></script>
@@ -30,6 +30,7 @@
       <button data-tema="color" aria-pressed="true">Color</button><button data-tema="papel" aria-pressed="false">B/N</button><button data-tema="noche" aria-pressed="false">Noche</button>
     </div>
     <button id="paperToggle" aria-pressed="false" title="Practicar con útiles manuales y escalas impresas">Modo papel</button>
+    <button id="openTutorial" type="button" aria-haspopup="dialog" aria-controls="chartTutorial">Guía rápida</button>
     <button id="togglePanel" title="Mostrar u ocultar el cuaderno">Cuaderno</button>
   </div>
 </header>
@@ -260,7 +261,31 @@
     <div class="foot">Carta de enseñanza, no válida para la navegación. Situaciones referidas a la carta (datum europeo). Tolerancia al comprobar: 0,3' · 2° · 0,3 M.</div>
   </aside>
 </main>
+<dialog id="chartTutorial" class="chart-tutorial" aria-labelledby="tourTitle">
+  <div class="tour-top"><span>Guía rápida de la carta</span><button type="button" class="x" id="tourClose" aria-label="Cerrar guía">×</button></div>
+  <div class="tour-map">
+    <div class="tour-example" id="tourExample" hidden>
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="25" y1="68" x2="73" y2="31"/></svg>
+      <button type="button" id="tourA" aria-label="Marcar salida A">A</button>
+      <button type="button" id="tourB" aria-label="Marcar llegada B" disabled>B</button>
+    </div>
+  </div>
+  <div class="tour-content">
+    <p id="tourProgress"></p>
+    <h2 id="tourTitle" tabindex="-1"></h2>
+    <div id="tourSteps">
+      <section><p>Elige <strong>Mover</strong> y arrastra la carta para recorrer la costa. Acércate con <strong>+</strong> y usa el botón de las cuatro esquinas para <strong>ver la carta entera</strong>.</p></section>
+      <section hidden><p>Con <strong>Rumbo</strong>, marca la salida y después la llegada. Prueba en el mapa de arriba.</p><p id="tourHint" role="status"></p></section>
+      <section hidden><p>En <strong>Cuaderno → Ejercicios</strong> puedes elegir cualquiera de las 13 misiones, practicar por libre o resolver un bloque de examen.</p><p>Para medir a mano con el compás y el transportador, abre <strong>Modo papel</strong>.</p></section>
+    </div>
+    <div class="tour-actions">
+      <button type="button" class="tour-quiet" id="tourSkip">Saltar guía</button>
+      <button type="button" class="tour-quiet" id="tourBack" hidden>Atrás</button>
+      <button type="button" class="btn" id="tourNext">Siguiente →</button>
+    </div>
+  </div>
+</dialog>
 
-<script src="carta-d139b20dfeaa.js"></script>
+<script src="carta-367847f36c4f.js"></script>
 </body>
 </html>
