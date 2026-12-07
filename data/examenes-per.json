@@ -1,0 +1,1386 @@
+{
+  "examenes": [
+    {
+      "id": "per-dgmm-madrid-2026-06-01",
+      "titulo": "PER · Madrid · Junio de 2026 · Test 01",
+      "modalidad": "PER completo",
+      "convocatoria": "2026-06",
+      "fecha_examen": "2026-06-27",
+      "lugar": "Madrid",
+      "modelo": "01",
+      "duracion_minutos": 90,
+      "fuente": {
+        "organismo": "Dirección General de la Marina Mercante, Ministerio de Transportes y Movilidad Sostenible",
+        "cuadernillo": "https://cdn.transportes.gob.es/portal-web-transportes/maritimo/examenes-teoricos/enunciados_examenes_recreo_junio_2026.pdf",
+        "paginas_cuadernillo": "1–9",
+        "plantilla": "https://cdn.transportes.gob.es/portal-web-transportes/maritimo/examenes-teoricos/plantillas_respuestas_examenes_junio_2026.pdf#page=1",
+        "consulta": "2026-12-06",
+        "atribucion": "Enunciados, opciones y clave de respuestas de la DGMM. Explicaciones didácticas propias."
+      },
+      "materiales": [
+        {
+          "preguntas": [
+            42,
+            44,
+            45
+          ],
+          "nombre": "Carta de enseñanza del Estrecho de Gibraltar, 105"
+        },
+        {
+          "preguntas": [
+            43
+          ],
+          "nombre": "Algeciras, tabla de mareas de mayo a agosto de 2026, Instituto Hidrográfico de la Marina",
+          "url": "https://armada.defensa.gob.es/ihm/Documentacion/Mareas/2026/Algeciras2.pdf",
+          "datos_para_resolver": "20 de junio, primera pleamar: 0,89 m. Para el ejercicio, emplea una corrección de 0,01 m por mb respecto de 1013 mb."
+        }
+      ],
+      "preguntas": [
+        {
+          "id": "per-dgmm-madrid-2026-06-01-01",
+          "numero": 1,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "La regala es:",
+          "opciones": [
+            "La prolongación vertical o inclinada de la quilla en su parte de popa.",
+            "La pieza longitudinal situada en la parte superior de la borda.",
+            "Una viga colocada de babor a estribor bajo la cubierta.",
+            "La prolongación de la quilla hacia la proa."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "La borda es el costado que sobresale por encima de la cubierta. Su canto superior está rematado por una pieza que recorre el barco de proa a popa, la regala. Una viga transversal bajo cubierta sería un bao."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-02",
+          "numero": 2,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "La bocina es:",
+          "opciones": [
+            "El conducto que permite que el eje del timón gire a través del casco sin que entre agua.",
+            "El conducto que permite que el eje de la hélice gire a través del casco sin que entre agua.",
+            "La pieza cónica que recubre el núcleo de la hélice.",
+            "El conducto que permite el paso de la cadena del ancla a través del casco."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "Sigue el eje desde el motor hasta la hélice. Donde atraviesa el casco pasa por la bocina, cuyo sistema de sellado permite el giro y mantiene la estanqueidad. El paso de la cadena del ancla recibe otro nombre, escobén."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-03",
+          "numero": 3,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "En relación con las partes de un ancla, se le denomina “caña” a:",
+          "opciones": [
+            "La argolla o grillete que une el ancla a la cadena.",
+            "La parte que va desde el arganeo hasta la cruz.",
+            "La zona de unión entre las uñas y los brazos.",
+            "El extremo de uno de los brazos."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "Empieza en el arganeo, donde se une la cadena, y sigue el cuerpo central del ancla hasta el punto del que parten los brazos. Ese tramo es la caña. La cruz es la unión de la caña con los brazos."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-04",
+          "numero": 4,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "Se define “adrizar” como el movimiento de la embarcación que consiste en:",
+          "opciones": [
+            "Enderezarse o ponerse vertical.",
+            "Inclinarse sobre uno de sus costados.",
+            "Hundir la proa y levantar la popa.",
+            "Hundir la popa y levantar la proa."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "Una embarcación escorada se inclina hacia un costado. Cuando recupera la vertical y vuelve a quedar derecha, se adriza. Los cambios de inclinación entre proa y popa afectan al asiento."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-05",
+          "numero": 5,
+          "bloque": "Elementos de amarre y fondeo",
+          "enunciado": "Las partes de un cabo son:",
+          "opciones": [
+            "Mena, gaza y firme.",
+            "Seno, mena y chicote.",
+            "Chicote, seno y firme.",
+            "Gaza, mena y chicote."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "El chicote es el extremo del cabo, el seno es la curvatura que se forma entre sus extremos y el firme es la parte principal respecto del chicote con el que se trabaja. La mena mide el grosor del cabo por su circunferencia."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-06",
+          "numero": 6,
+          "bloque": "Elementos de amarre y fondeo",
+          "enunciado": "En relación con el fondeo, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+          "opciones": [
+            "Si se observa que nuestra embarcación garrea, lo recomendable es reducir inmediatamente la longitud de la línea de fondeo.",
+            "El radio del círculo de borneo depende de la longitud de cadena filada.",
+            "Se recomienda que el lugar de fondeo elegido tenga un tenedero de algas con pendiente descendente pronunciada.",
+            "En el fondeo a la gira, en el momento de levar el ancla, se recomienda llevar una ligera arrancada atrás para limpiar el ancla de algas y/o fango."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "Al cambiar el viento o la corriente, la embarcación puede describir un arco alrededor del ancla. A igual profundidad, filar más cadena aumenta el alcance horizontal posible y, con él, el espacio de borneo que hay que prever."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-07",
+          "numero": 7,
+          "bloque": "Seguridad",
+          "enunciado": "Si navegando con la mar de proa percibimos que de manera progresiva aumenta la amplitud del cabeceo, ¿cuál de las siguientes acciones es la más efectiva y adecuada para evitar que la proa se hunda?",
+          "opciones": [
+            "Variar la velocidad.",
+            "Echar un ancla por la proa.",
+            "Variar el rumbo 90º.",
+            "Mover todos los pesos posibles hacia la proa para ralentizar el balance."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "El cabeceo puede aumentar cuando la embarcación encuentra las olas con un período próximo al de su propia oscilación. Variar la velocidad cambia ese período de encuentro y permite salir del sincronismo."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-08",
+          "numero": 8,
+          "bloque": "Seguridad",
+          "enunciado": "En relación con la revisión de los chalecos salvavidas inflables, señale la opción CORRECTA.",
+          "opciones": [
+            "Podrá llevarse a cabo en una estación autorizada.",
+            "Deberá llevarse a cabo de acuerdo con las recomendaciones, procedimientos o instrucciones del propietario de la embarcación.",
+            "No es necesaria llevarla a cabo.",
+            "Deberá llevarse a cabo de acuerdo con las recomendaciones, procedimientos o instrucciones del patrón de la embarcación."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "La revisión de un chaleco inflable comprende elementos como el mecanismo de disparo, la botella y la cámara. Puede realizarla una estación autorizada siguiendo los procedimientos aplicables al modelo establecidos por su fabricante."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-09",
+          "numero": 9,
+          "bloque": "Seguridad",
+          "enunciado": "Con respecto a las tormentas eléctricas, señale la afirmación CORRECTA.",
+          "opciones": [
+            "Durante una tormenta eléctrica se debe procurar tocar más de un objeto metálico a la vez.",
+            "Tras una tormenta eléctrica la polaridad de la aguja puede haberse invertido.",
+            "El pararrayos no debe estar conectado nunca a la obra viva o al agua.",
+            "Sólo se recomiendan los pararrayos en embarcaciones de fibra."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "Una descarga eléctrica puede alterar la magnetización de la aguja hasta invertir su polaridad. Una vez pasada la tormenta, conviene comprobar sus indicaciones con una referencia independiente antes de confiar de nuevo en el compás."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-10",
+          "numero": 10,
+          "bloque": "Seguridad",
+          "enunciado": "En relación con los receptores GNSS y en caso de hombre al agua, es INCORRECTO que:",
+          "opciones": [
+            "Estos receptores sean capaces de obtener la posición en la que nos encontramos a través de una o varias constelaciones satelitarias.",
+            "Las alertas de socorro enviadas por medio de las técnicas de llamada selectiva incluyan la posición facilitada por este dispositivo.",
+            "Deba apagar estos receptores para que quede grabada en el sistema su última posición y así facilitar la búsqueda del náufrago.",
+            "Si este dispositivo no fuera capaz de proporcionar la posición en el equipo de DSC, se deberá introducir la posición en este equipo de forma manual, al menos, cada hora."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "El enunciado pide localizar la afirmación incorrecta. La función MOB del equipo permite marcar la posición del barco al activarla y mantener el receptor en servicio para volver a ese punto. Apagarlo impediría seguir utilizando esta ayuda."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-11",
+          "numero": 11,
+          "bloque": "Legislación",
+          "enunciado": "Si a bordo dispone de restos de comida que NO han sido triturados, de acuerdo con la Regla 4 del MARPOL V, ¿cuál es la distancia MÍNIMA de tierra a la que debe estar la embarcación para poder arrojarlos al mar si se encuentra fuera de una zona especial?",
+          "opciones": [
+            "No hay distancia mínima, en ningún caso se puede arrojar comida sin triturar.",
+            "24 millas.",
+            "3 millas.",
+            "12 millas."
+          ],
+          "respuesta_correcta": 3,
+          "explicacion": "La regla 4 del anexo V de MARPOL distingue los restos de comida triturados de los que conservan su tamaño. Para estos últimos, fuera de zonas especiales y con el buque en ruta, el mínimo son 12 millas marinas desde la tierra más próxima."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-12",
+          "numero": 12,
+          "bloque": "Legislación",
+          "enunciado": "Todo naviero o propietario de embarcaciones de recreo o deportivas deberá tener asegurada la responsabilidad civil. ¿Cuál de los siguientes riesgos está cubierto obligatoriamente por el seguro?",
+          "opciones": [
+            "Daños materiales a terceros y a buques por colisión.",
+            "Daños materiales a la propia embarcación asegurada.",
+            "Daños sufridos por el patrón de la embarcación.",
+            "Sanciones y multas impuestas por las autoridades marítimas."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "El seguro obligatorio de responsabilidad civil cubre la responsabilidad por daños causados a terceros, entre ellos los daños materiales a otro buque en una colisión. Los daños propios pertenecen a una cobertura distinta."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-13",
+          "numero": 13,
+          "bloque": "Balizamiento",
+          "enunciado": "Entrando en el puerto de Santurtzi, observamos una Marca de espeque de color verde con una banda ancha roja por nuestra proa. Si sabemos que el puerto en cuestión se encuentra en el canal secundario, ¿cómo deberemos proceder para llegar a Santurtzi?",
+          "opciones": [
+            "Dando rumbo a babor dejando la Marca Lateral por el costado de estribor.",
+            "Continuando con la navegación hasta ver la Marca Lateral de canal principal correspondiente ya que estamos ante una Marca Lateral de babor.",
+            "Dando rumbo a estribor dejando la Marca Lateral por el costado de babor.",
+            "Continuando con la navegación hasta ver la Marca Lateral de canal principal correspondiente ya que estamos ante una Marca de Peligro Aislado."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "Al entrar en un puerto español se aplica la región A del balizamiento. La marca verde con banda roja señala que el canal principal queda a babor. Para entrar en el secundario se toma el ramal de estribor y se deja la marca por babor."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-14",
+          "numero": 14,
+          "bloque": "Balizamiento",
+          "enunciado": "¿Cuál es el ritmo de la luz de una Marca Cardinal Este?",
+          "opciones": [
+            "Grupos de tres centelleos rápidos cada 5 segundos.",
+            "Grupo de seis centelleos rápidos más un destello largo cada 10 segundos.",
+            "Grupos de nueve centelleos rápidos cada 10 segundos.",
+            "Grupo de seis centelleos más un destello largo cada 15 segundos."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "Las cardinales se recuerdan como las horas de un reloj. El este corresponde a las tres y por eso muestra grupos de tres centelleos. Una de sus señales normalizadas es el grupo de tres centelleos rápidos cada cinco segundos."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-15",
+          "numero": 15,
+          "bloque": "Balizamiento",
+          "enunciado": "Si una Marca Especial se utiliza para señalizar un cable submarino o una tubería, si tuviese, ¿qué marca de tope llevaría?",
+          "opciones": [
+            "Dos conos con los vértices opuestos.",
+            "No llevará nunca marca de tope por seguridad.",
+            "Un aspa amarilla en forma de “X”.",
+            "Un cilindro amarillo."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "Las marcas especiales son amarillas e indican una zona o instalación cuyo significado concreta la carta. Cuando llevan marca de tope, también es amarilla y tiene forma de aspa, incluso si señalan el trazado de un cable."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-16",
+          "numero": 16,
+          "bloque": "Balizamiento",
+          "enunciado": "Si avistamos una Marca, de la que solo conseguimos discernir su color negro con una o más bandas anchas horizontales rojas, nos encontramos frente a una Marca de:",
+          "opciones": [
+            "Peligro aislado.",
+            "Canal principal.",
+            "Aguas seguras.",
+            "Aguas navegables."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "El cuerpo negro con una o varias bandas rojas horizontales identifica un peligro aislado con aguas navegables alrededor. Su apariencia habitual se completa con dos esferas negras superpuestas como marca de tope."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-17",
+          "numero": 17,
+          "bloque": "Balizamiento",
+          "enunciado": "¿Cuál de los siguientes ritmos de luz es característico y exclusivo de las Marcas de Aguas Navegables?",
+          "opciones": [
+            "Luz fija sin ritmo.",
+            "Ritmo con señal de Morse letra 'A' (.-).",
+            "Ritmo con destellos rápidos (Q).",
+            "Ritmo con dos destellos cortos cada 10 segundos."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "Una marca de aguas navegables puede emitir luz blanca con la letra A en Morse, un destello corto seguido de uno largo. El grupo de dos destellos blancos corresponde al peligro aislado."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-18",
+          "numero": 18,
+          "bloque": "RIPA",
+          "enunciado": "Según lo indicado en las Reglas 32 “Definiciones” y 35 “Señales acústicas en visibilidad reducida” del RIPA, ¿qué señal acústica debe realizar un buque de propulsión mecánica, con arrancada, que se encuentre en una zona de visibilidad reducida?",
+          "opciones": [
+            "Una pitada de una duración aproximada de 4 a 6 segundos, a intervalos que no exceden de 2 minutos.",
+            "Dos pitadas de una duración aproximada de 4 a 6 segundos, a intervalos que no exceden de 3 minutos.",
+            "Una pitada de una duración aproximada de 1 segundo, a intervalos que no exceden de 2 minutos.",
+            "Dos pitadas de una duración aproximada de 1 segundo, a intervalos que no exceden de 3 minutos."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "La regla 35 distingue al buque de propulsión mecánica con arrancada del que está parado y sin arrancada. Con arrancada da una pitada larga, definida en la regla 32 como de cuatro a seis segundos, al menos una vez cada dos minutos."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-19",
+          "numero": 19,
+          "bloque": "RIPA",
+          "enunciado": "De conformidad con la Regla 17 del RIPA, “Maniobra del buque que sigue a rumbo”, señale la afirmación CORRECTA.",
+          "opciones": [
+            "El buque que haya de mantener su rumbo y velocidad maniobrará, únicamente cambiando su rumbo a babor, cuando se encuentre tan próximo al otro que no pueda evitarse el abordaje por la sola maniobra del buque que cede el paso.",
+            "El buque que cede el paso está eximido de la obligación de mantenerse apartado de la derrota del otro.",
+            "El buque que sigue a rumbo mantendrá, con carácter general, su rumbo y velocidad.",
+            "El buque que sigue a rumbo no debe, en ningún caso, mantenerse apartado de la derrota del buque que cede el paso, siendo este último al único al que le corresponde dicha obligación."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "En un encuentro con obligaciones de paso, mantener inicialmente rumbo y velocidad hace previsible la maniobra del buque que sigue a rumbo. La regla 17 también contempla cuándo puede actuar y cuándo debe hacerlo si la maniobra del otro ya resulta insuficiente."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-20",
+          "numero": 20,
+          "bloque": "RIPA",
+          "enunciado": "Conforme a la Regla 10 del RIPA, “Dispositivos de separación del tráfico”, un buque que utilice un dispositivo de separación del tráfico, ¿puede entrar en la vía de circulación por uno de sus límites laterales?",
+          "opciones": [
+            "Sí, siempre que se haga con el menor ángulo posible en relación con la dirección general de la corriente de tráfico.",
+            "Sí, siempre que se haga con el mayor ángulo posible en relación con la dirección general de la corriente de tráfico.",
+            "No, en ningún caso, debiendo entrar por los extremos.",
+            "No, salvo que se trate de un buque dedicado a la pesca, un buque de eslora inferior a 20 metros de eslora o un buque de vela."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "La regla 10 permite incorporarse a una vía por un lateral. La incorporación se hace con el menor ángulo posible respecto al sentido del tráfico para integrarse en él. Cruzar una vía es una maniobra diferente."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-21",
+          "numero": 21,
+          "bloque": "RIPA",
+          "enunciado": "De acuerdo con la Regla 20 del RIPA, “Ámbito de aplicación” de la Parte C, respecto a las reglas relativas a las luces, señale la afirmación CORRECTA.",
+          "opciones": [
+            "Deberán cumplirse en todas las condiciones meteorológicas.",
+            "Deberán cumplirse obligatoriamente desde la salida hasta la puesta del sol.",
+            "Las luces podrán no exhibirse desde la salida hasta la puesta del sol cuando haya visibilidad reducida, si se considera necesario.",
+            "Las luces no podrán exhibirse en cualquier otra circunstancia que no esté especificada en esta regla, aunque se considere necesario."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "La regla 20 se aplica con cualquier tiempo meteorológico. Las luces prescritas se exhiben entre la puesta y la salida del sol y, cuando se llevan a bordo, también durante el día en condiciones de visibilidad reducida."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-22",
+          "numero": 22,
+          "bloque": "RIPA",
+          "enunciado": "Nos encontramos navegando cerca de la costa, de día y con buena visibilidad, con nuestra embarcación de recreo. En ese momento avistamos con los prismáticos una embarcación que muestra, en el lugar más visible de la misma, tres bolas en línea vertical. De acuerdo con la Regla 30 del RIPA, en esta situación debemos entender que se trata de una embarcación:",
+          "opciones": [
+            "Varada.",
+            "Dragaminas.",
+            "Sin gobierno.",
+            "Fondeada."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "La regla 30 identifica de día al buque varado mediante tres bolas en línea vertical. Para distinguirlo, recuerda que el fondeado muestra una bola y el buque sin gobierno, dos en vertical."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-23",
+          "numero": 23,
+          "bloque": "RIPA",
+          "enunciado": "Según la Regla 12 del RIPA, “Buques de vela”, si un buque de vela, que recibe el viento por su banda de babor, avista a otro buque de vela por barlovento aproximándose con riesgo de abordaje y no puede determinar con certeza la banda por la que este último está recibiendo el viento, ¿cómo debe proceder?",
+          "opciones": [
+            "Mantendrá su rumbo y velocidad.",
+            "Virará en cualquier caso para recibir el viento por la banda de estribor.",
+            "Se mantendrá apartado de la derrota del otro.",
+            "Caerá siempre a babor para situarse a sotavento del otro."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "El dato decisivo es que el barco propio recibe el viento por babor y desconoce por qué banda lo recibe el velero situado a barlovento. Ante riesgo de abordaje, la regla 12 obliga al primero a mantenerse apartado."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-24",
+          "numero": 24,
+          "bloque": "RIPA",
+          "enunciado": "Conforme al RIPA, el calado en relación con la profundidad disponible en el agua es un factor determinante a la hora de ajustar:",
+          "opciones": [
+            "La velocidad de seguridad.",
+            "La escala del radar.",
+            "El alcance visual de sus luces de navegación.",
+            "La demora verdadera del buque."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "La regla 6 incluye la relación entre el calado y la profundidad disponible entre los factores para elegir velocidad de seguridad. Un menor margen bajo la quilla limita las maniobras disponibles y debe tenerse en cuenta."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-25",
+          "numero": 25,
+          "bloque": "RIPA",
+          "enunciado": "Conforme a la Regla 3 del RIPA, “Definiciones”, ¿cuál de los siguientes buques entra dentro de la definición de “buque dedicado a la pesca”?",
+          "opciones": [
+            "Buque arrastrero en navegación con el aparejo recogido y estibado a bordo.",
+            "Buque cerquero en plena maniobra de recogida de la red llena de pesca.",
+            "Embarcación pescando al curricán.",
+            "Embarcación de vela recreativa con dos cañas para pescar echadas por su popa."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "La definición depende de que el arte de pesca restrinja la maniobrabilidad en ese momento. Un cerquero que está recogiendo una red llena cumple esa condición. Un arrastrero con el aparejo estibado aún puede maniobrar libremente."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-26",
+          "numero": 26,
+          "bloque": "RIPA",
+          "enunciado": "De acuerdo con la Regla 24 del RIPA, “Buques remolcando y empujando”, ¿qué luces debe exhibir un buque que sea remolcado por el costado?",
+          "opciones": [
+            "Solo una luz de alcance en el extremo de popa.",
+            "Una luz de alcance y, en el extremo de proa, luces de costado.",
+            "Dos luces de tope en línea vertical, luces de costado y una luz de alcance.",
+            "Una luz blanca todo horizonte y una luz de alcance."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "La pregunta se refiere a la embarcación remolcada por el costado. La regla 24 prescribe luces de costado en el extremo de proa y una luz de alcance para que los demás identifiquen los sectores desde los que la ven."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-27",
+          "numero": 27,
+          "bloque": "RIPA",
+          "enunciado": "Nos encontramos navegando de noche con nuestra embarcación de recreo a unas 5 millas de la costa. Al haber luna llena y buena visibilidad, conseguimos distinguir con los prismáticos la silueta longitudinal de un buque por su costado de estribor. En ese momento visualizamos que está mostrando: tres luces todo horizonte en línea vertical, en la zona alta del palo, la más elevada y la más baja de estas luces rojas y la luz central blanca; la luz verde del costado de estribor y dos luces de tope, la de popa más elevada que la que se encuentra en la zona de proa. De acuerdo con el RIPA, con esta disposición, cuál de las siguientes es la única opción posible que podemos estar visualizando:",
+          "opciones": [
+            "Un pesquero no de arrastre con aparejo largado que se extiende más de 150 metros.",
+            "Un buque mercante sin gobierno, con arrancada.",
+            "Un buque dedicado a operaciones de limpieza de minas.",
+            "Un buque tendiendo cable, con arrancada."
+          ],
+          "respuesta_correcta": 3,
+          "explicacion": "La combinación vertical rojo, blanco y rojo identifica maniobrabilidad restringida. Tender cable puede producir esa restricción. Las luces de tope y la verde de costado en la vista descrita concuerdan con un buque con arrancada."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-28",
+          "numero": 28,
+          "bloque": "Maniobra y navegación",
+          "enunciado": "Amollar un cabo es:",
+          "opciones": [
+            "Sujetarlo o hacerlo firme.",
+            "Recogerlo formando adujas o vueltas unas sobre otras.",
+            "Aflojar gradualmente su tensión.",
+            "Pasar su chicote por un agujero o aparejo para que trabaje debidamente."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "Amollar consiste en dejar correr el cabo de forma controlada para disminuir su tensión. Recogerlo en vueltas se llama adujar y sujetarlo a un punto de amarre es hacerlo firme."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-29",
+          "numero": 29,
+          "bloque": "Maniobra y navegación",
+          "enunciado": "Navegando en un barco de una sola hélice a popa, con arrancada y máquina avante, metemos el timón a la banda de babor, ¿cómo se comportará el barco inicialmente?",
+          "opciones": [
+            "La proa se desplaza hacia estribor y la popa hacia babor.",
+            "Todo el barco se desplaza hacia estribor.",
+            "Todo el barco se desplaza hacia babor.",
+            "La proa se desplaza hacia babor y la popa hacia estribor."
+          ],
+          "respuesta_correcta": 3,
+          "explicacion": "Con arrancada avante, al meter timón a babor la proa inicia la caída hacia esa banda. La popa barre inicialmente hacia estribor al girar el barco, un efecto que importa si se maniobra junto al muelle."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-30",
+          "numero": 30,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "En relación con las vías de agua, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+          "opciones": [
+            "Los puntos de mayor riesgo para producirse una vía de agua son la pala del timón y la hélice.",
+            "El espiche se puede utilizar para taponar grandes orificios en el casco y si la vía es pequeña se puede utilizar pasta reparadora.",
+            "Si no puede detener la entrada de agua, haga una llamada de socorro y prepárese para abandonar en el último momento la embarcación.",
+            "Si se detecta agua en la sentina, deben ponerse en marcha de inmediato todas las bombas de achique y apagar el motor."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "Una entrada de agua que supera la capacidad de control compromete la flotabilidad. La opción de la plantilla combina dos decisiones compatibles, pedir socorro a tiempo y preparar el abandono por si llega a ser imprescindible."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-31",
+          "numero": 31,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "En relación con las varadas involuntarias ¿cuál de las siguientes afirmaciones es INCORRECTA?",
+          "opciones": [
+            "Influyen factores como la profundidad de las aguas, y/o el estar bajo los efectos de una marea muy baja.",
+            "El tipo de fondo no tiene relación con el tipo y gravedad de daños que podrá haber sufrido nuestra embarcación.",
+            "Influyen factores como el haber cometido errores en la derrota trazada y/o haber calculado mal la posición del barco.",
+            "El mejor momento para reflotar la embarcación, en caso de que haya mareas, es la pleamar."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "Se busca la afirmación incorrecta. A igualdad de otras condiciones, una roca concentra el esfuerzo y puede perforar el casco, mientras que arena o fango reparten de otra forma el apoyo. El tipo de fondo sí influye en el daño."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-32",
+          "numero": 32,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "En caso de accidente en el que alguien a bordo sufra una hemorragia interna, ¿cómo se debe actuar?",
+          "opciones": [
+            "Refrescar al accidentado con paños de agua fría, para disminuir la temperatura corporal y la sudoración.",
+            "Masajear con fuerza la zona afectada.",
+            "Acostar al accidentado en posición horizontal, salvo si pierde el conocimiento; en este caso se le colocará en la posición lateral de seguridad.",
+            "Facilitar al accidentado abundante agua por vía oral."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "La plantilla señala mantener al accidentado en reposo y contempla la posición lateral si pierde el conocimiento. En una emergencia real se solicita asistencia médica urgente y se comprueba la respiración. La posición lateral presupone respiración normal y hay que evitar mover a quien pueda tener una lesión de columna salvo necesidad vital."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-33",
+          "numero": 33,
+          "bloque": "Meteorología",
+          "enunciado": "¿Cuál es la definición de temperatura?",
+          "opciones": [
+            "Energía que pasa de un cuerpo a otro y que causa la dilatación y los cambios de estado de estos.",
+            "Magnitud física que expresa el grado de frío o calor de los cuerpos o del ambiente.",
+            "Energía necesaria para realizar un cambio de estado por unidad de masa.",
+            "Propiedad de los fluidos que caracteriza su resistencia a fluir, debida al rozamiento entre sus moléculas."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "La temperatura expresa el estado térmico de un cuerpo o del aire y puede medirse con un termómetro. El calor es energía transferida entre cuerpos por una diferencia de temperatura, lo que explica la diferencia entre las dos primeras opciones."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-34",
+          "numero": 34,
+          "bloque": "Meteorología",
+          "enunciado": "Si decimos que el viento refresca, significa que se produce:",
+          "opciones": [
+            "Un cambio en la temperatura del viento.",
+            "Un aumento en la intensidad del viento.",
+            "Una variación de la dirección del viento.",
+            "Una parada del viento."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "En un parte meteorológico marino, refrescar describe un aumento de fuerza del viento. Para interpretar el parte, separa las variaciones de intensidad de los cambios de dirección y de las variaciones de temperatura."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-35",
+          "numero": 35,
+          "bloque": "Meteorología",
+          "enunciado": "En relación con la obtención de la información meteorológica, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+          "opciones": [
+            "Debe ser entregada por el puerto base de la embarcación con antelación a la salida.",
+            "Se emite diariamente en el canal #70 de VHF a las 12:00 y 00:00 en la Península Ibérica o a las 11:00 y 23:00 en las Islas Canarias.",
+            "Se emite a través de VHF por Salvamento Marítimo en determinadas franjas horarias, previo anuncio en el canal #16.",
+            "Solamente se considera válida la información emitida por el Servicio Hidrográfico Naval de la Armada en el canal #72 de MF/HF a través del SMSSM."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "Salvamento Marítimo anuncia por el canal 16 de VHF la emisión programada del boletín y señala el canal de trabajo para escucharlo. El canal 70 está reservado a llamada selectiva digital."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-36",
+          "numero": 36,
+          "bloque": "Meteorología",
+          "enunciado": "El virazón es un viento o brisa:",
+          "opciones": [
+            "Nocturna que tiene dirección desde tierra hacia el mar.",
+            "Diurna que tiene dirección desde tierra hacia el mar.",
+            "Diurna que tiene dirección desde el mar hacia tierra.",
+            "Nocturna que tiene dirección desde el mar hacia tierra."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "El virazón es la brisa marina diurna. Al calentarse la tierra más deprisa que el mar, asciende aire sobre la costa y entra aire desde el mar en superficie. La circulación nocturna inversa se llama terral."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-37",
+          "numero": 37,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "El ángulo en el plano horizontal que forma el Norte magnético con el Norte verdadero se denomina:",
+          "opciones": [
+            "Corrección total.",
+            "Demora magnética.",
+            "Declinación magnética.",
+            "Desvío de aguja."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "La declinación magnética relaciona dos referencias geográficas, el norte verdadero y el magnético. El desvío relaciona el norte magnético con el de la aguja instalada a bordo. La suma algebraica de ambos da la corrección total."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-38",
+          "numero": 38,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "En relación con los rumbos, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+          "opciones": [
+            "El rumbo magnético se obtiene corrigiendo el rumbo verdadero por el desvío del compás.",
+            "El rumbo de aguja se obtiene corrigiendo el rumbo verdadero por la declinación magnética.",
+            "El rumbo magnético se obtiene al corregir el rumbo de aguja por el desvío del compás.",
+            "El rumbo de aguja se obtiene al corregir el rumbo magnético por la declinación magnética."
+          ],
+          "respuesta_correcta": 2,
+          "explicacion": "Para pasar de rumbo de aguja a magnético se suma algebraicamente el desvío del compás. Desde el magnético hasta el verdadero se suma la declinación magnética. Mantener ese orden evita aplicar dos veces la misma corrección."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-39",
+          "numero": 39,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Indique cuál de las siguientes afirmaciones sobre la marcación es CORRECTA.",
+          "opciones": [
+            "Se cuenta desde la proa, de 0º a 360º en el sentido de las agujas del reloj.",
+            "Es el ángulo formado entre el Norte verdadero y la visual a un objeto.",
+            "Es el ángulo formado entre la proa del barco y la visual a un objeto y se mide 0º a 180º, por cada banda, a partir de la proa, considerándose positivas las tomadas por babor y negativas las tomadas por estribor.",
+            "Se mide a partir del Norte, de 0º a 360º en el sentido de las agujas del reloj, teniendo la ventaja de que su signo siempre será positivo."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "La marcación toma como origen la proa. En notación circular aumenta en sentido horario hasta 360°. Si se expresa por bandas, es positiva a estribor y negativa a babor. Una demora, en cambio, toma como origen un norte."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-40",
+          "numero": 40,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Además de describir detalladamente la zona de costa, las radas y los peligros para la navegación, ¿qué otra información para la travesía y arribada se incluye en los \"Derroteros\"?",
+          "opciones": [
+            "Las horas exactas y alturas de las pleamares y bajamares diarias de todos los puertos detallados en el libro.",
+            "El régimen atmosférico predominante en la zona, así como la dirección e intensidad de las corrientes marinas.",
+            "El catálogo de cartas náuticas del Servicio Hidrográfico Naval incluyendo todos los símbolos, abreviaturas y términos convencionales empleados en la cartografía náutica internacional.",
+            "Un listado actualizado diariamente de las alteraciones y naufragios recientes ocurridos en la zona."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "El derrotero complementa la carta con descripciones de la costa y datos de interés para navegar, como el régimen de vientos y las corrientes predominantes. Las horas y alturas de marea para un día concreto se consultan en el anuario de mareas."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-41",
+          "numero": 41,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "En relación con la influencia que el viento o la corriente ejercen en la navegación de una embarcación, señale la afirmación CORRECTA.",
+          "opciones": [
+            "Cuando se navega en el seno de una corriente, la embarcación sigue una derrota resultante de su rumbo y velocidad y del rumbo y la velocidad de la masa de agua en la que flota dicha embarcación.",
+            "Un viento que incide por el costado actúa principalmente sobre la obra viva y genera un vector de fuerza lateral que desplaza la embarcación a barlovento.",
+            "El efecto de la corriente sobre la embarcación aumenta de manera inversamente proporcional a la superficie de la obra viva expuesta a dicho efecto.",
+            "Cuando se navega afectados por viento de costado, la embarcación se desplaza “cruzada”, por lo que la derrota coincide con la dirección de la proa."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "La velocidad sobre el fondo se obtiene sumando dos vectores, la velocidad del barco respecto al agua y la del agua respecto al fondo. La dirección del vector resultante es la derrota efectiva. La dirección de la corriente indica hacia dónde se desplaza el agua."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-42",
+          "numero": 42,
+          "bloque": "Carta náutica",
+          "enunciado": "Encontrándonos en la enfilación Faro de Cabo Trafalgar-Cerro del Puerco, obtenemos demora de aguja al Faro de Punta de Gracia= N89E. La declinación magnética es 1º(W) y el desvío 2º(E). Determinar la situación verdadera.",
+          "opciones": [
+            "l= 036º 05,0´N; L: 006º 05,1´W.",
+            "l= 036º 05,5´N; L: 006º 04,4´W.",
+            "l= 036º 05,5´N; L: 006º 06,4´W.",
+            "l= 036º 03,9´N; L: 006º 06,9´W."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "Convierte N89E a 089°. Con oeste negativo y este positivo, la corrección total es −1° + 2° = +1°, por lo que la demora verdadera al faro de Punta de Gracia es 090°. Desde el faro dibuja la recíproca, 270°, y crúzala con la recta que pasa por el faro de Trafalgar y el Cerro del Puerco. Lee en los márgenes de la carta 36°05,5′ N y 006°04,4′ W."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-43",
+          "numero": 43,
+          "bloque": "Carta náutica",
+          "enunciado": "Hallar la sonda en el momento de la primera pleamar el día 20 de junio de 2026 en Algeciras con una presión atmosférica de 1003 mb y una sonda en la carta de 9 metros.",
+          "opciones": [
+            "9,99 m.",
+            "9,79 m.",
+            "10,09 m.",
+            "9,89 m."
+          ],
+          "respuesta_correcta": 0,
+          "explicacion": "En la tabla de Algeciras busca el 20 de junio y toma la primera pleamar, de 0,89 m. La presión de 1003 mb está 10 mb por debajo de la referencia de 1013 mb. Para este ejercicio se añaden unos 0,10 m por baja presión. Suma a la sonda de la carta ambas alturas, 9,00 + 0,89 + 0,10 = 9,99 m."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-44",
+          "numero": 44,
+          "bloque": "Carta náutica",
+          "enunciado": "A Hrb= 14:00, navegando con rumbo de aguja = 220° y un desvío de aguja de 3°(-), se toman simultáneamente las siguientes demoras: Demora de aguja a Faro Punta Malabata= 173° y demora de aguja a Faro Isla de Tarifa = 048°. Una vez situados se da rumbo directo al Faro de Punta Cires con un desvío de aguja de 3,5°(-) y una velocidad de máquinas de 5 nudos. Calcular el rumbo de aguja al Faro de Punta Cires y la Hrb cuando nos encontremos por el través el Faro de Punta Alcazar. Supóngase que en el momento de la navegación la declinación magnética en toda la zona es de 5°(E).",
+          "opciones": [
+            "Ra= 082°; Hrb= 15:50.",
+            "Ra= 079°; Hrb= 16:00.",
+            "Ra= 096°; Hrb= 15:44.",
+            "Ra= 086°; Hrb= 15:54."
+          ],
+          "respuesta_correcta": 3,
+          "explicacion": "En el primer rumbo la corrección total es +5° − 3° = +2°. Las demoras verdaderas a Malabata y Tarifa son 175° y 050°. Desde los faros dibuja sus recíprocas, 355° y 230°, y sitúate en el cruce. Une esa situación con Punta Cires y mide un rumbo verdadero de unos 087,5°. Con el nuevo desvío, la corrección total es +1,5°, luego el rumbo de aguja es 086°. Traza desde Punta Alcázar la perpendicular a la derrota para hallar el través. Hasta él se miden unas 9,5 millas. A 5 nudos transcurren 1 h 54 min desde las 14:00, así que la Hrb es 15:54."
+        },
+        {
+          "id": "per-dgmm-madrid-2026-06-01-45",
+          "numero": 45,
+          "bloque": "Carta náutica",
+          "enunciado": "A Hrb= 10:00 nos encontramos situados a 3 millas al S verdadero de la luz del pantalán de la refinería de CEPSA, en San Roque. En ese momento damos rumbo a la luz verde del dique del Puerto de Ceuta. Cuando nos encontramos en la oposición Punta Carnero-Punta Europa ponemos rumbo de aguja 205°. El desvío de la aguja para este rumbo es 2°(+). Se pide calcular nuestra posición a Hrb= 11:30, sabiendo que la declinación magnética en la zona para ese día es de 3°(E) y que nuestra velocidad de máquinas durante toda la navegación es de 6 nudos.",
+          "opciones": [
+            "l= 35°59,4´N; L= 005° 29,0´W.",
+            "l= 35°59,9´N; L= 005° 27,2´W.",
+            "l= 36°02,4´N; L= 005° 25,0´W.",
+            "l= 35°58,0´N; L= 005° 29,9´W."
+          ],
+          "respuesta_correcta": 1,
+          "explicacion": "Sobre el meridiano de la luz del pantalán marca 3 millas al sur y une ese punto con la luz verde de Ceuta. El cruce con la recta Punta Carnero–Punta Europa fija dónde cambias de rumbo. Para el segundo tramo, Rv = 205° + 2° + 3° = 210°. Entre las 10:00 y las 11:30 recorres 6 × 1,5 = 9 millas en total. Mide el primer tramo con la escala de latitudes y lleva solo las millas restantes desde el cruce al 210°. La posición final es 35°59,9′ N y 005°27,2′ W."
+        }
+      ]
+    },
+    {
+      "id": "per-dgmm-madrid-2026-11-01",
+      "titulo": "PER · Madrid · Noviembre de 2026 · Test 01",
+      "modalidad": "PER completo",
+      "convocatoria": "2026-11",
+      "lugar": "Madrid",
+      "modelo": "01",
+      "duracion_minutos": 90,
+      "preguntas": [
+        {
+          "numero": 1,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "Adrizar es la acción de:",
+          "opciones": [
+            "Inclinar el barco hacia una banda.",
+            "Poner en posición vertical el barco cuando se encuentra inclinado.",
+            "Tirar hacia nosotros de un cabo bien para tensarlo o para recogerlo.",
+            "Aflojar un cabo o cable hasta que deje de trabajar."
+          ],
+          "pagina": 75,
+          "id": "per-dgmm-madrid-2026-11-01-01",
+          "respuesta_correcta": 1,
+          "explicacion": "Adrizar describe la recuperación de la vertical tras una escora. Imagina la línea de los mástiles volviendo a quedar perpendicular a la superficie del agua."
+        },
+        {
+          "numero": 2,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "Cuando el ancla está a la pendura significa que:",
+          "opciones": [
+            "La línea de fondeo o cadena está en posición vertical y llega hasta el fondo con la cadena tensa.",
+            "Se está largando línea de fondeo o cadena sobre la borda mientras va trabajando.",
+            "Se está recogiendo a bordo el ancla que estaba fondeada.",
+            "El ancla cuelga por fuera del escobén o por encima de la borda lista para fondear."
+          ],
+          "pagina": 75,
+          "id": "per-dgmm-madrid-2026-11-01-02",
+          "respuesta_correcta": 3,
+          "explicacion": "Con el ancla a la pendura, su peso ya cuelga por fuera del escobén y está lista para largarse. Para que el barco esté fondeado, el ancla tiene que llegar al fondo y agarrar."
+        },
+        {
+          "numero": 3,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "La amura es:",
+          "opciones": [
+            "Cada uno de los lados de un casco de proa a popa y desde la línea de flotación hasta la cubierta.",
+            "La dirección perpendicular al eje de crujía del buque.",
+            "La parte curva del costado del casco en las proximidades de la popa.",
+            "La parte del costado del casco donde el buque empieza a estrecharse para formar la proa."
+          ],
+          "pagina": 75,
+          "id": "per-dgmm-madrid-2026-11-01-03",
+          "respuesta_correcta": 3,
+          "explicacion": "Las amuras son las zonas de ambos costados que se estrechan hacia la proa. Al describir una dirección, «por la amura de babor» también sitúa un objeto por delante del través de esa banda."
+        },
+        {
+          "numero": 4,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "La pieza en forma de capuchón que protege el orificio de la hélice donde va el eje, para evitar la entrada de agua, se denomina:",
+          "opciones": [
+            "Capacete.",
+            "Limera.",
+            "Núcleo.",
+            "Bocina."
+          ],
+          "pagina": 75,
+          "id": "per-dgmm-madrid-2026-11-01-04",
+          "respuesta_correcta": 0,
+          "explicacion": "El capacete es la pieza que actúa como capuchón en la hélice. La bocina corresponde al paso del eje por el casco y la limera al paso de la mecha del timón."
+        },
+        {
+          "numero": 5,
+          "bloque": "Elementos de amarre y fondeo",
+          "enunciado": "Se dice que una embarcación garrea cuando:",
+          "opciones": [
+            "Levanta y baja su proa alternativamente.",
+            "Su ancla resbala sobre el fondo.",
+            "Se inclina hacia uno de sus costados.",
+            "Fondea firmemente permaneciendo fija en su posición, como si se hubiera agarrado al fondo."
+          ],
+          "pagina": 76,
+          "id": "per-dgmm-madrid-2026-11-01-05",
+          "respuesta_correcta": 1,
+          "explicacion": "Si el ancla pierde agarre, se arrastra por el fondo y cambia la posición del fondeo. Un barco que gira alrededor de un ancla fija está borneando."
+        },
+        {
+          "numero": 6,
+          "bloque": "Elementos de amarre y fondeo",
+          "enunciado": "El ancla de gran peso o bloque de material pesado, fondeado con una cadena y/o cabo que se coloca en el fondo del mar y que sirve para amarrar un buque, boya, baliza o pantalán, se denomina:",
+          "opciones": [
+            "Noray.",
+            "Muerto.",
+            "Bita.",
+            "Bichero."
+          ],
+          "pagina": 76,
+          "id": "per-dgmm-madrid-2026-11-01-06",
+          "respuesta_correcta": 1,
+          "explicacion": "Un muerto es un punto de amarre fijo de gran peso instalado en el fondo. Desde él se lleva una línea hasta la boya, el pantalán o el elemento que se quiera asegurar."
+        },
+        {
+          "numero": 7,
+          "bloque": "Seguridad",
+          "enunciado": "En caso de mal tiempo, ¿cuál de las siguientes actuaciones debemos realizar?",
+          "opciones": [
+            "Cerrar los portillos de cabina y de costado.",
+            "Cerrar los grifos de fondo de refrigeración del motor en caso de haberlos.",
+            "Abrir las tapas de manguerotes y hongos de ventilación.",
+            "Abrir las válvulas de retretes, fregaderos y lavabos para evitar superficies libres a bordo."
+          ],
+          "pagina": 76,
+          "id": "per-dgmm-madrid-2026-11-01-07",
+          "respuesta_correcta": 0,
+          "explicacion": "Al cerrar portillos se reduce la posibilidad de que una ola introduzca agua en el interior. La pregunta trata de conservar la estanqueidad de la embarcación cuando aumenta la mar."
+        },
+        {
+          "numero": 8,
+          "bloque": "Seguridad",
+          "enunciado": "¿Cuál de las siguientes maniobras NO es recomendable realizar para aproximarse o buscar a un náufrago?",
+          "opciones": [
+            "Cuando veamos caer al náufrago, meter el timón a la banda hacia la que haya caído hasta caer 250º, poniendo el timón a la vía en ese momento y parando máquinas.",
+            "Si no vemos al náufrago, hacer una exploración recorriendo tramos de distancias iguales cambiando el rumbo 120º después de cada tramo hasta llegar al punto de origen, donde cambiaremos el rumbo 150º y realizaremos una nueva exploración.",
+            "Cuando veamos caer al náufrago, con toda la máquina avante meter el timón a la banda que haya visto caer al náufrago hasta que haya caído 70º, en cuyo momento cambiar a la otra banda hasta rumbo opuesto.",
+            "Cuando veamos caer al náufrago, meter el timón a la banda contraria a la que haya caído el náufrago hasta caer 240° con respecto al rumbo primitivo, en cuyo momento se mete el timón a la banda opuesta hasta caer 60° para estar al rumbo opuesto a la inicial."
+          ],
+          "pagina": 76,
+          "id": "per-dgmm-madrid-2026-11-01-08",
+          "respuesta_correcta": 3,
+          "explicacion": "Se pide reconocer la maniobra desaconsejada. En la maniobra circular descrita se inicia la caída hacia la banda de caída de la persona, para que la popa se aleje de ella. La alternativa D empieza hacia la banda contraria."
+        },
+        {
+          "numero": 9,
+          "bloque": "Seguridad",
+          "enunciado": "Señale la afirmación INCORRECTA respecto al arnés de seguridad.",
+          "opciones": [
+            "Es preferible que esté fijado al cuerpo bajo los brazos y entre las piernas.",
+            "La línea de amarre del arnés debe rematarse con dos brazos y sendos mosquetones de fijación.",
+            "Es preferible fijar la línea de amarre por la espalda en lugar de por el pecho para evitar el riesgo de ahogamiento.",
+            "Su finalidad es la de mantenernos unidos a la embarcación cuando hemos caído al agua por la borda."
+          ],
+          "pagina": 77,
+          "id": "per-dgmm-madrid-2026-11-01-09",
+          "respuesta_correcta": 3,
+          "explicacion": "La finalidad preventiva es evitar que el tripulante caiga al mar, limitando su desplazamiento con una línea de seguridad adecuada. Quedar arrastrado fuera del barco sigue siendo una situación de peligro."
+        },
+        {
+          "numero": 10,
+          "bloque": "Seguridad",
+          "enunciado": "¿Cómo deberíamos navegar para evitar balances y cabezadas excesivos?",
+          "opciones": [
+            "Aumentando la velocidad cuando se aproximen olas grandes, para que nuestra velocidad anule la de la ola.",
+            "Colocando la embarcación atravesada a la mar, para que nuestros movimientos relativos sean menores.",
+            "Tomando las olas por las amuras de babor o estribor.",
+            "En embarcaciones a vela, desplegando toda la vela posible para tener mayor velocidad."
+          ],
+          "pagina": 77,
+          "id": "per-dgmm-madrid-2026-11-01-10",
+          "respuesta_correcta": 2,
+          "explicacion": "De través predomina el balance y con mar de proa puede crecer el cabeceo. En la situación del test, recibir la mar por la amura reparte ambos efectos. El ángulo y la velocidad adecuados dependen del estado de la mar."
+        },
+        {
+          "numero": 11,
+          "bloque": "Legislación",
+          "enunciado": "El Mar Mediterráneo está designado como Zona Especial de acuerdo con el Anexo V del Convenio MARPOL, ¿en qué condiciones se podría descargar restos de comida en esta zona?",
+          "opciones": [
+            "A partir de 3 millas de la costa, independientemente de si los restos están triturados o no.",
+            "A una distancia no menor a 12 millas de la tierra más próxima si están previamente desmenuzados o triturados de acuerdo con el convenio y la embarcación está en navegación.",
+            "Está totalmente prohibido descargar restos de comida en el Mediterráneo bajo cualquier circunstancia, al considerarse Zona Especial.",
+            "Siempre que se esté dentro de las aguas territoriales de los puertos, pero únicamente si se hace durante la noche."
+          ],
+          "pagina": 77,
+          "id": "per-dgmm-madrid-2026-11-01-11",
+          "respuesta_correcta": 1,
+          "explicacion": "El Mediterráneo es una zona especial del anexo V de MARPOL. La excepción de la pregunta exige que los restos estén triturados según el convenio, la embarcación vaya en ruta y se encuentre al menos a 12 millas de la tierra más próxima."
+        },
+        {
+          "numero": 12,
+          "bloque": "Legislación",
+          "enunciado": "Como patrón, se dispone a fondear en una cala del litoral mediterráneo y observa que el fondo está cubierto por manchas oscuras correspondientes a praderas de Posidonia oceánica, ¿cómo debe proceder?",
+          "opciones": [
+            "Asegurándose de usar un ancla de arado que agarre fuertemente en las raíces de la planta y evite el cabeceo de la embarcación durante el fondeo.",
+            "Amarrándose a boyas ecológicas, si las hubiera, evitando bajo cualquier circunstancia el fondeo sobre la pradera.",
+            "Fondeando en cualquier zona de la pradera independientemente de que haya Posidonia en la zona de fondeo.",
+            "Fondeando sobre el fondo de manchas oscuras empleando para ello ancla con cadena."
+          ],
+          "pagina": 77,
+          "id": "per-dgmm-madrid-2026-11-01-12",
+          "respuesta_correcta": 1,
+          "explicacion": "El ancla y el barrido de la cadena pueden arrancar la pradera. La boya ecológica prevista para el amarre permite asegurar la embarcación sin apoyar el aparejo de fondeo sobre la posidonia."
+        },
+        {
+          "numero": 13,
+          "bloque": "Balizamiento",
+          "enunciado": "Recalando en Baiona durante la noche, observamos que antes de llegar a As Serralleiras, aparece por nuestra proa una luz blanca con grupos de seis centelleos y un destello largo cada 15 segundos (Q(6) +LF(1)). ¿Por dónde deberemos navegar con respecto a dicha Marca?",
+          "opciones": [
+            "Norte.",
+            "Este.",
+            "Oeste.",
+            "Sur."
+          ],
+          "pagina": 78,
+          "id": "per-dgmm-madrid-2026-11-01-13",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la cardinal por el grupo de seis centelleos seguido de destello largo. Corresponde al sur, como las seis en la esfera de un reloj. El lado que indica la cardinal es el de paso seguro."
+        },
+        {
+          "numero": 14,
+          "bloque": "Balizamiento",
+          "enunciado": "Si una Marca Lateral de estribor está provista de marca de tope, esta será:",
+          "opciones": [
+            "Un cilindro rojo único.",
+            "Un cono verde único apuntando hacia arriba.",
+            "Dos esferas negras superpuestas.",
+            "Un aspa con forma de \"X\" de color amarillo."
+          ],
+          "pagina": 78,
+          "id": "per-dgmm-madrid-2026-11-01-14",
+          "respuesta_correcta": 1,
+          "explicacion": "En la región A, al entrar por el sentido convencional, las marcas de estribor son verdes. Su marca de tope, si existe, es un cono verde con el vértice hacia arriba."
+        },
+        {
+          "numero": 15,
+          "bloque": "Balizamiento",
+          "enunciado": "Si navegando de noche avista una luz amarilla con ritmo de cuatro destellos, la señal que está divisando es una Marca:",
+          "opciones": [
+            "Cardinal Este.",
+            "De Peligro Aislado y debe darle un resguardo mínimo de 1 milla.",
+            "Especial.",
+            "De Aguas Navegables que indica el centro del canal."
+          ],
+          "pagina": 78,
+          "id": "per-dgmm-madrid-2026-11-01-15",
+          "respuesta_correcta": 2,
+          "explicacion": "Una marca especial muestra luz amarilla. El ritmo debe distinguirse de los reservados a otras marcas y los cuatro destellos del supuesto son compatibles con esa función."
+        },
+        {
+          "numero": 16,
+          "bloque": "Balizamiento",
+          "enunciado": "La Marca de Peligro Aislado, cuando el peligro esté rodeado por todas partes de aguas navegables, deberá estar colocada:",
+          "opciones": [
+            "Únicamente encima del peligro.",
+            "Encima, amarrada, o próxima al peligro.",
+            "Siempre amarrada al peligro.",
+            "Encima o amarrada, pero no próxima al peligro para evitar confusión con cualquier otra marca."
+          ],
+          "pagina": 78,
+          "id": "per-dgmm-madrid-2026-11-01-16",
+          "respuesta_correcta": 1,
+          "explicacion": "El peligro aislado tiene agua navegable alrededor. La marca señala su emplazamiento, de modo que se coloca sobre él o muy cerca. La carta permite conocer su naturaleza y extensión."
+        },
+        {
+          "numero": 17,
+          "bloque": "Balizamiento",
+          "enunciado": "El ritmo de la luz de la Marca de Aguas Navegables es isofase, de ocultaciones, con:",
+          "opciones": [
+            "Un destello largo cada 10 segundos.",
+            "Un destello largo cada 5 segundos.",
+            "Grupos de dos destellos GpD (2), cada 10 segundos.",
+            "Grupos de dos destellos GpD (2), cada 5 segundos."
+          ],
+          "pagina": 78,
+          "id": "per-dgmm-madrid-2026-11-01-17",
+          "respuesta_correcta": 0,
+          "explicacion": "Las marcas de aguas navegables pueden mostrar luz blanca isofase, de ocultaciones, un destello largo cada diez segundos o la letra A en Morse. Aquí se pide reconocer el período del destello largo."
+        },
+        {
+          "numero": 18,
+          "bloque": "RIPA",
+          "enunciado": "De acuerdo con la Regla 32 del RIPA, Definiciones de la Parte D sobre Señales Acústicas y Luminosas, ¿qué se entiende por la palabra «pito»?",
+          "opciones": [
+            "Todo dispositivo mecánico o electrónico capaz de emitir sonidos de socorro según el Anexo IV.",
+            "Todo dispositivo capaz de producir las pitadas reglamentarias y que cumpla con las especificaciones del Anexo III del Reglamento.",
+            "Cualquier equipo sonoro cuya función sea emitir exclusivamente sonidos de una duración aproximada de un segundo.",
+            "Cualquier sistema de campana o gong cuya finalidad sea alertar a otros buques únicamente en condiciones de visibilidad reducida."
+          ],
+          "pagina": 79,
+          "id": "per-dgmm-madrid-2026-11-01-18",
+          "respuesta_correcta": 1,
+          "explicacion": "La definición del RIPA se refiere al dispositivo que produce las señales acústicas reglamentarias. El anexo III establece las características técnicas y la regla 32 distingue la duración de las pitadas."
+        },
+        {
+          "numero": 19,
+          "bloque": "RIPA",
+          "enunciado": "Conforme a la Regla 10 del RIPA, “Dispositivos de separación del tráfico”, un portacontenedores transitando un dispositivo de separación del tráfico, es decir, que no esté cruzando, entrando o saliendo de una vía de circulación:",
+          "opciones": [
+            "No cruzará la línea de separación en ningún caso.",
+            "Podrá cruzar la línea de separación en caso de emergencia para evitar un peligro inmediato.",
+            "Podrá transitar la zona de separación de tráfico si la densidad del tráfico en la vía le impide navegar a máxima velocidad.",
+            "No podrá cruzar la línea de separación, pero sí podrá usar la zona de navegación costera indistintamente."
+          ],
+          "pagina": 79,
+          "id": "per-dgmm-madrid-2026-11-01-19",
+          "respuesta_correcta": 1,
+          "explicacion": "La línea de separación divide corrientes de tráfico de sentido contrario. La regla 10 contempla atravesarla en caso de emergencia para evitar un peligro inmediato, aun cuando el buque estuviera transitando por su propia vía."
+        },
+        {
+          "numero": 20,
+          "bloque": "RIPA",
+          "enunciado": "Conforme a la Regla 9 del RIPA, “Canales angostos”, ¿cuál de los siguientes buques navegando dentro de un canal angosto no estorbará el paso a un buque dedicado a la pesca faenando dentro del canal?",
+          "opciones": [
+            "El buque de pesca no debe estorbar el tránsito de ningún otro buque y no al revés.",
+            "Un buque de vela de eslora igual a 24 metros de eslora.",
+            "Un buque de eslora igual a 24 metros de eslora.",
+            "Un buque que solo pueda navegar con seguridad dentro de un paso o canal angosto."
+          ],
+          "pagina": 79,
+          "id": "per-dgmm-madrid-2026-11-01-20",
+          "respuesta_correcta": 0,
+          "explicacion": "En un canal angosto la regla 9 asigna al buque dedicado a la pesca la obligación de no estorbar el tránsito de los demás buques que naveguen dentro del canal. Identificar quién tiene esa obligación resuelve la pregunta."
+        },
+        {
+          "numero": 21,
+          "bloque": "RIPA",
+          "enunciado": "Según la Regla 3 del RIPA, Definiciones generales, ¿cuál de los siguientes es un “buque sin gobierno”?",
+          "opciones": [
+            "Un buque que, debido a la naturaleza de su trabajo, tiene reducida su capacidad para maniobrar en la forma exigida por el RIPA y, por consiguiente, no puede apartarse de la derrota de otro buque.",
+            "Un buque sin timón convencional.",
+            "Un buque que por cualquier circunstancia excepcional es incapaz de maniobrar en la forma exigida por el RIPA y, por consiguiente, no puede apartarse de la derrota de otro buque.",
+            "Un buque de propulsión mecánica que, por razón de su calado en relación con la profundidad y la anchura disponibles del agua navegable, tiene capacidad muy restringida de apartarse de la derrota que está siguiendo."
+          ],
+          "pagina": 80,
+          "id": "per-dgmm-madrid-2026-11-01-21",
+          "respuesta_correcta": 2,
+          "explicacion": "La definición exige una circunstancia excepcional que impida maniobrar como exige el Reglamento y apartarse de otro buque. Es distinta de una limitación de maniobra inherente al trabajo que realiza el buque."
+        },
+        {
+          "numero": 22,
+          "bloque": "RIPA",
+          "enunciado": "Según lo indicado en la Regla 19 del RIPA, “Conducta de los buques en condiciones de visibilidad reducida”, si nos encontramos navegando en una zona de visibilidad reducida y detectamos, únicamente por medio del radar, la presencia de otro buque, determinando que se está creando una situación de aproximación excesiva y/o un riesgo de abordaje:",
+          "opciones": [
+            "Mantendremos nuestra velocidad máxima para salir de la zona de visibilidad reducida lo antes posible, sin realizar ninguna maniobra.",
+            "Realizaremos siempre un cambio de rumbo a babor, cuando dicho buque se encuentre situado a proa del través.",
+            "Evitaremos, en la medida de lo posible, un cambio de rumbo dirigido hacia un buque situado a popa del través.",
+            "Mantendremos rumbo y velocidad hasta identificar visualmente al otro buque."
+          ],
+          "pagina": 80,
+          "id": "per-dgmm-madrid-2026-11-01-22",
+          "respuesta_correcta": 2,
+          "explicacion": "La detección se produce únicamente por radar y con visibilidad reducida. Al decidir una alteración de rumbo, la regla 19 indica que se evite, en lo posible, caer hacia un buque situado por el través o a popa de este."
+        },
+        {
+          "numero": 23,
+          "bloque": "RIPA",
+          "enunciado": "Conforme a la Regla 12 del RIPA, “buques de vela”, si navegamos en un velero recibiendo el viento por babor, y avistamos a otro velero por barlovento con riesgo de abordaje, en general, ¿cómo se debe proceder?",
+          "opciones": [
+            "En cualquier caso, manteniendo nuestro rumbo y velocidad de manera clara.",
+            "Si el otro velero recibe el viento por babor, este deberá mantenerse apartado de nuestra derrota.",
+            "Si el otro velero recibe el viento por estribor, deberemos mantenernos apartados de su derrota.",
+            "Si no podemos determinar con certeza por qué banda recibe el viento el otro velero, deberemos mantener nuestro rumbo y velocidad."
+          ],
+          "pagina": 80,
+          "id": "per-dgmm-madrid-2026-11-01-23",
+          "respuesta_correcta": 1,
+          "explicacion": "Si ambos veleros reciben el viento por la misma banda, corresponde apartarse al de barlovento. Aquí se pregunta por ese supuesto concreto y el otro velero es el que ocupa esa posición."
+        },
+        {
+          "numero": 24,
+          "bloque": "RIPA",
+          "enunciado": "De acuerdo con la Regla 24 del RIPA “Buques remolcando y empujando”, para la realización de un remolque tradicional de 250 metros de longitud, en horario diurno, con un remolcador de propulsión mecánica haciendo uso de un cabo de remolque sin conexión rígida para trasladar un buque mercante que se encuentra sin propulsión ni gobierno, ¿qué marcas de día deberían exhibirse?",
+          "opciones": [
+            "Dos conos unidos por sus vértices en línea vertical, uno sobre el otro, en el lugar más visible del buque remolcado. El remolcador no debe llevar marca.",
+            "Sendas bicónicas en el lugar más visible del buque remolcador y del remolcado.",
+            "Una bicónica en el lugar más visible del buque remolcador. El remolcado no debe llevar marca.",
+            "Dos conos unidos por sus vértices en línea vertical, uno sobre el otro, en el lugar más visible tanto del buque remolcador como del remolcado."
+          ],
+          "pagina": 81,
+          "id": "per-dgmm-madrid-2026-11-01-24",
+          "respuesta_correcta": 1,
+          "explicacion": "La longitud del remolque se mide desde la popa del remolcador hasta el extremo de popa del último remolcado. Al superar los 200 metros, tanto el remolcador como el remolcado muestran de día una marca bicónica."
+        },
+        {
+          "numero": 25,
+          "bloque": "RIPA",
+          "enunciado": "De conformidad con la Regla 27 del RIPA, “Buques sin gobierno o con capacidad de maniobra restringida”, un buque de más de 12 metros de eslora que se encuentra sin gobierno, sin arrancada y que no esté fondeado, exhibirá en el lugar más visible:",
+          "opciones": [
+            "Tres luces todo horizonte en línea vertical. La más elevada y la más baja de estas luces serán rojas y la luz central será blanca.",
+            "Dos luces rojas todo horizonte en línea vertical.",
+            "Tres luces rojas todo horizonte en línea vertical.",
+            "Dos marcas bicónicas en línea vertical."
+          ],
+          "pagina": 81,
+          "id": "per-dgmm-madrid-2026-11-01-25",
+          "respuesta_correcta": 1,
+          "explicacion": "Dos luces rojas todo horizonte en vertical identifican de noche al buque sin gobierno. El dato «sin arrancada» explica que en este supuesto no se añadan las luces de costado y alcance correspondientes a un buque con arrancada."
+        },
+        {
+          "numero": 26,
+          "bloque": "RIPA",
+          "enunciado": "De conformidad con la Regla 29 del RIPA, “Embarcaciones de práctico”, las embarcaciones en servicio de practicaje exhibirán en la parte superior del palo, o cerca de ella, dos luces todo horizonte en línea vertical:",
+          "opciones": [
+            "Verde la superior y blanca la inferior.",
+            "Roja la superior y blanca la inferior.",
+            "Blanca la superior y roja la inferior.",
+            "Rojas tanto la superior como la inferior."
+          ],
+          "pagina": 81,
+          "id": "per-dgmm-madrid-2026-11-01-26",
+          "respuesta_correcta": 2,
+          "explicacion": "Una embarcación en servicio de practicaje se reconoce por la pareja de luces todo horizonte blanca sobre roja. Conviene memorizar el orden vertical porque invertirlo cambia el significado."
+        },
+        {
+          "numero": 27,
+          "bloque": "RIPA",
+          "enunciado": "Nos encontramos navegando de noche con nuestra embarcación de recreo en una zona próxima a un puerto comercial con gran densidad de tráfico. Observamos maniobrar una unidad que cuenta con la siguiente disposición de luces: una luz de tope, luces de costado, una luz de alcance y una luz roja centelleante todo horizonte de gran intensidad. De acuerdo con la Regla 23 del RIPA, debemos entender que se trata de:",
+          "opciones": [
+            "Un buque dedicado a la pesca que no sea de arrastre, con arrancada y faenando.",
+            "Una nave de vuelo rasante volando cerca de la superficie del mar.",
+            "Un aerodeslizador operando en condición sin desplazamiento.",
+            "Un buque tanque con mercancías peligrosas a bordo."
+          ],
+          "pagina": 81,
+          "id": "per-dgmm-madrid-2026-11-01-27",
+          "respuesta_correcta": 1,
+          "explicacion": "La luz roja centelleante de gran intensidad, todo horizonte, es la pista decisiva. La regla 23 la prescribe para la nave de vuelo rasante al despegar, aterrizar o volar cerca de la superficie."
+        },
+        {
+          "numero": 28,
+          "bloque": "Maniobra y navegación",
+          "enunciado": "El término “arrancada” hace alusión a:",
+          "opciones": [
+            "La velocidad mínima de gobierno de la embarcación.",
+            "La velocidad a la que se desplaza la masa de agua con respecto al fondo.",
+            "El par motor del sistema de propulsión de la embarcación.",
+            "La velocidad que conserva la embarcación como resultado de la acción de los elementos propulsores, así como del viento y la corriente."
+          ],
+          "pagina": 82,
+          "id": "per-dgmm-madrid-2026-11-01-28",
+          "respuesta_correcta": 3,
+          "explicacion": "La arrancada es el movimiento que lleva la embarcación. Por inercia puede conservarlo después de reducir o detener la propulsión, un dato importante para juzgar cuánto espacio necesita la maniobra."
+        },
+        {
+          "numero": 29,
+          "bloque": "Maniobra y navegación",
+          "enunciado": "Encontrándose el barco atracado costado al muelle, el efecto principal conseguido si cobramos del esprín de proa lascando a su vez del resto de amarras es que:",
+          "opciones": [
+            "El barco se desplace avante.",
+            "El barco se desplace atrás.",
+            "No ocurra nada.",
+            "La proa se separe del muelle."
+          ],
+          "pagina": 82,
+          "id": "per-dgmm-madrid-2026-11-01-29",
+          "respuesta_correcta": 1,
+          "explicacion": "El esprín de proa va desde la proa hasta un punto del muelle situado hacia popa. Al cobrarlo mientras se lascan las demás amarras, la tensión tira del barco hacia atrás."
+        },
+        {
+          "numero": 30,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "En caso de producirse una hemorragia en un miembro, ¿cómo se debe actuar?",
+          "opciones": [
+            "Aplicar inmediatamente un torniquete.",
+            "En caso de que se deba a un objeto clavado, retirarlo independientemente de su tamaño y profundidad.",
+            "Realizar compresión manual.",
+            "No elevar el miembro afectado por encima de la altura del corazón."
+          ],
+          "pagina": 82,
+          "id": "per-dgmm-madrid-2026-11-01-30",
+          "respuesta_correcta": 2,
+          "explicacion": "La respuesta de la plantilla es la compresión manual. La presión directa sobre el punto que sangra ayuda a controlar la pérdida de sangre. Una hemorragia abundante requiere además asistencia urgente."
+        },
+        {
+          "numero": 31,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "¿Cómo lograremos socairear un incendio?",
+          "opciones": [
+            "Eliminando completamente el oxígeno.",
+            "Poniendo rumbo a favor del viento y con una velocidad igual a la del viento.",
+            "Aumentando la corriente de aire lo máximo posible para, por exceso de aporte de aire, propiciar su extinción por ahogamiento.",
+            "Procurando orientar la ubicación del fuego en la embarcación a barlovento."
+          ],
+          "pagina": 82,
+          "id": "per-dgmm-madrid-2026-11-01-31",
+          "respuesta_correcta": 1,
+          "explicacion": "Socairear significa reducir el viento que recibe el foco. En el supuesto ideal del examen, al navegar en la dirección del viento y a su misma velocidad, la diferencia entre ambos vectores se aproxima a cero y disminuye el viento aparente."
+        },
+        {
+          "numero": 32,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "Si tiene que abandonar la embarcación, ¿cuál de las siguientes opciones NO es recomendable?",
+          "opciones": [
+            "Haga una llamada de socorro.",
+            "Suelte la driza de la balsa salvavidas antes de lanzarla al agua.",
+            "Active la radiobaliza.",
+            "Póngase el chaleco salvavidas."
+          ],
+          "pagina": 82,
+          "id": "per-dgmm-madrid-2026-11-01-32",
+          "respuesta_correcta": 1,
+          "explicacion": "La pregunta pide identificar la acción desaconsejada. Largar la balsa con su cabo de activación suelto puede hacer que se separe del barco antes de inflarse o de que la tripulación pueda alcanzarla."
+        },
+        {
+          "numero": 33,
+          "bloque": "Meteorología",
+          "enunciado": "Respecto a la circulación del aire y la dinámica atmosférica de una borrasca en el hemisferio norte, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+          "opciones": [
+            "Es un centro de altas presiones donde el aire en superficie diverge en sentido horario y desciende generando cielos despejados.",
+            "Es un área de bajas presiones donde el viento en superficie converge hacia su centro en sentido antihorario.",
+            "El valor de la presión atmosférica en una borrasca aumenta progresivamente conforme nos aproximamos a su núcleo central.",
+            "Es un área de presiones medias donde el viento en superficie converge hacia el exterior en sentido horario."
+          ],
+          "pagina": 83,
+          "id": "per-dgmm-madrid-2026-11-01-33",
+          "respuesta_correcta": 1,
+          "explicacion": "En una borrasca la presión disminuye hacia el centro. En superficie, en el hemisferio norte, el aire tiende a converger girando en sentido contrario a las agujas del reloj."
+        },
+        {
+          "numero": 34,
+          "bloque": "Meteorología",
+          "enunciado": "El Terral:",
+          "opciones": [
+            "Sopla de noche del mar hacia la tierra.",
+            "Se genera durante la noche debido a la diferencia de concentraciones salinas entre la tierra y el mar.",
+            "Es una brisa costera provocada por un calentamiento desigual del mar y de la tierra.",
+            "Se produce de noche, debido a la formación de una baja presión relativa sobre la tierra."
+          ],
+          "pagina": 83,
+          "id": "per-dgmm-madrid-2026-11-01-34",
+          "respuesta_correcta": 2,
+          "explicacion": "El terral es una brisa costera de tierra hacia el mar que suele producirse de noche. La tierra se enfría más rápidamente que el agua y la diferencia térmica sostiene la circulación local."
+        },
+        {
+          "numero": 35,
+          "bloque": "Meteorología",
+          "enunciado": "En relación con el viento, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+          "opciones": [
+            "Un catavientos es un instrumento colocado en el tope del palo mayor que nos da la velocidad del viento.",
+            "Una racha de viento es una desviación brusca y transitoria de la velocidad del viento con respecto a su valor medio.",
+            "El viento aparente es el que percibe la embarcación cuando está parada, siendo el viento que realmente hay.",
+            "La escala de Beaufort se utiliza para medir el estado de la mar y la altura de las olas y se clasifica en 12 grados."
+          ],
+          "pagina": 83,
+          "id": "per-dgmm-madrid-2026-11-01-35",
+          "respuesta_correcta": 1,
+          "explicacion": "Una racha es una variación breve de la velocidad respecto al viento medio. Distinguir la intensidad momentánea de la media ayuda a interpretar los partes y las mediciones del anemómetro."
+        },
+        {
+          "numero": 36,
+          "bloque": "Meteorología",
+          "enunciado": "¿A cuántos milibares equivale una atmósfera de presión?",
+          "opciones": [
+            "996.",
+            "1000.",
+            "1013.",
+            "1024."
+          ],
+          "pagina": 83,
+          "id": "per-dgmm-madrid-2026-11-01-36",
+          "respuesta_correcta": 2,
+          "explicacion": "Una atmósfera estándar equivale a 1013,25 hectopascales. Como un hectopascal equivale a un milibar, al redondear a la unidad el resultado es 1013 milibares."
+        },
+        {
+          "numero": 37,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "La Corrección total es el ángulo formado entre:",
+          "opciones": [
+            "El norte verdadero y el norte de aguja.",
+            "El norte magnético y el norte de aguja.",
+            "El rumbo verdadero y el rumbo magnético.",
+            "La proa del buque y el norte verdadero."
+          ],
+          "pagina": 84,
+          "id": "per-dgmm-madrid-2026-11-01-37",
+          "respuesta_correcta": 0,
+          "explicacion": "La corrección total relaciona directamente el norte de aguja con el verdadero. Se obtiene sumando algebraicamente declinación magnética y desvío, con sus signos."
+        },
+        {
+          "numero": 38,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "A la diferencia de altura entre la pleamar y la bajamar se le conoce como:",
+          "opciones": [
+            "Cero hidrográfico.",
+            "LAT.",
+            "Amplitud.",
+            "Duración."
+          ],
+          "pagina": 84,
+          "id": "per-dgmm-madrid-2026-11-01-38",
+          "respuesta_correcta": 2,
+          "explicacion": "Resta la altura de bajamar a la altura de pleamar para obtener la amplitud o carrera de la marea. La duración mediría tiempo, mientras que aquí se comparan dos alturas."
+        },
+        {
+          "numero": 39,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Indique la afirmación INCORRECTA en relación con la aguja náutica y su desvío.",
+          "opciones": [
+            "El mortero es el recipiente que aloja a la aguja.",
+            "Para una aguja recién compensada el desvío es nulo y la tablilla no debería aportar valores distintos a cero.",
+            "La aguja se ve sometida a perturbaciones debidas al magnetismo terrestre y a las masas de hierro existentes en la embarcación.",
+            "El desvío es el ángulo entre el Norte magnético y el Norte que marca la aguja a bordo."
+          ],
+          "pagina": 84,
+          "id": "per-dgmm-madrid-2026-11-01-39",
+          "respuesta_correcta": 1,
+          "explicacion": "Se busca la afirmación incorrecta. Compensar una aguja reduce el desvío, pero pueden persistir valores residuales que cambian con el rumbo. La tablilla registra precisamente esos valores."
+        },
+        {
+          "numero": 40,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "La Latitud es:",
+          "opciones": [
+            "El arco de ecuador contado desde el meridiano de Greenwich hasta el meridiano del lugar, medido de 0° a 180° hacia el este u oeste.",
+            "El círculo menor paralelo al ecuador que divide a la esfera terrestre en dos hemisferios denominados oriental y occidental.",
+            "El ángulo que forma el plano del meridiano geográfico con la línea de crujía del barco, medido de 0° a 90° en sentido horario.",
+            "El arco de meridiano contado desde el ecuador hasta el paralelo del observador o punto, medido de 0° a 90° hacia el norte o el sur."
+          ],
+          "pagina": 84,
+          "id": "per-dgmm-madrid-2026-11-01-40",
+          "respuesta_correcta": 3,
+          "explicacion": "La latitud se mide a lo largo del meridiano desde el ecuador hasta el paralelo del lugar. Se expresa entre 0° y 90° indicando norte o sur. La longitud se refiere al meridiano de Greenwich."
+        },
+        {
+          "numero": 41,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "En relación con las líneas de posición, indique cuál de las siguientes afirmaciones es INCORRECTA.",
+          "opciones": [
+            "Las demoras pueden ser verdaderas, magnéticas y de aguja, según la clase del meridiano elegido como origen de la medición.",
+            "Se conoce por línea de posición al lugar geométrico sobre el cual está el barco en un momento dado.",
+            "De la intersección de dos o más líneas de posición se obtiene la posición del barco.",
+            "Para que una situación obtenida mediante líneas de posición sea fiable, el ángulo formado por dichas líneas deberá ser inferior a 30º o superior a 150º."
+          ],
+          "pagina": 85,
+          "id": "per-dgmm-madrid-2026-11-01-41",
+          "respuesta_correcta": 3,
+          "explicacion": "Dos líneas casi paralelas delimitan mal el punto de corte, pues un error pequeño de medida produce un gran desplazamiento en la situación. El corte próximo al ángulo recto proporciona mejor geometría que los ángulos extremos de la opción D."
+        },
+        {
+          "numero": 42,
+          "bloque": "Carta náutica",
+          "enunciado": "Navegando por el Estrecho de Gibraltar con Rumbo de aguja 178° y desvío 3°(+), a Hrb= 10:00 se toma marcación al Faro de Punta Carnero = 90° por estribor, distancia al mismo 5´ millas. Situados, damos rumbo para pasar a 2 millas al Sur verdadero del Faro de Isla Tarifa. A Hrb= 10:30 enmendamos el rumbo 20° a babor. Puestos a rumbo el desvío es 4°(+). Se pide calcular la posición de nuestra embarcación cuando Punta Cires nos demora por nuestro través de babor, teniendo en cuenta que la velocidad de máquinas para todo el ejercicio es de 6 nudos y la declinación magnética en la zona es 1°W.",
+          "opciones": [
+            "l= 35° 58,6´N; L= 005° 33,5´W.",
+            "l= 35° 59,7´N; L= 005° 28,0´W.",
+            "l= 35° 58,5´N; L= 005° 28,9´W.",
+            "l= 35° 56,5´N; L= 005° 31,2´W."
+          ],
+          "pagina": 85,
+          "id": "per-dgmm-madrid-2026-11-01-42",
+          "respuesta_correcta": 3,
+          "explicacion": "A las 10:00 la corrección total vale −1° + 3° = +2°. El rumbo verdadero es 180° y la marcación de 90° por estribor da una demora verdadera de 270° a Punta Carnero. Sitúate a 5 millas al este del faro. Traza hacia el punto situado 2 millas al sur de Tarifa y avanza 3 millas en media hora. Desde allí traza la nueva derrota tras la caída a babor, usando la corrección correspondiente si trabajas en rumbos de aguja. Por Punta Cires dibuja la perpendicular a esa derrota. El cruce que deja el faro por babor se lee en 35°56,5′ N, 005°31,2′ W."
+        },
+        {
+          "numero": 43,
+          "bloque": "Carta náutica",
+          "enunciado": "El día 21 de noviembre de 2026, en Gijón, navegando a motor en un punto de sonda en la carta de 6 metros y con una presión atmosférica de 983 milibares, determine la sonda en el momento de la primera bajamar.",
+          "opciones": [
+            "9,87 m.",
+            "7,05 m.",
+            "6,82 m.",
+            "7,65 m."
+          ],
+          "pagina": 85,
+          "id": "per-dgmm-madrid-2026-11-01-43",
+          "respuesta_correcta": 3,
+          "explicacion": "En la tabla de Gijón, busca la primera bajamar del día 21. Su altura es 1,35 m. La presión está 30 mb por debajo de 1013 mb, por lo que la corrección barométrica del ejercicio añade 0,30 m. Sonda del momento = 6,00 + 1,35 + 0,30 = 7,65 m."
+        },
+        {
+          "numero": 44,
+          "bloque": "Carta náutica",
+          "enunciado": "El 21 de noviembre de 2026, siendo Hrb=13:00, navegando en ausencia de viento y corriente, nos encontramos 5 millas al SE del Faro de Punta Europa. Teniendo en cuenta que el desvío es 3º(-) y la declinación magnética la de la carta para la fecha, se pide calcular el rumbo de aguja para situarnos a una distancia de 2 millas al 163º verdadero del Faro de Isla de Tarifa.",
+          "opciones": [
+            "Ra= 247,5º.",
+            "Ra= 256,5º.",
+            "Ra= 250,5º.",
+            "Ra= 075,5º."
+          ],
+          "pagina": 85,
+          "id": "per-dgmm-madrid-2026-11-01-44",
+          "respuesta_correcta": 1,
+          "explicacion": "Marca la salida a 5 millas de Punta Europa sobre la semirrecta de 135° verdaderos. Marca la llegada a 2 millas del faro de Tarifa sobre la semirrecta de 163°. Une salida y llegada en ese orden y mide el rumbo verdadero. Actualiza la declinación de la rosa de la carta a noviembre de 2026 y súmale el desvío de −3°. Al restar esa corrección total del rumbo verdadero se obtiene un rumbo de aguja de 256,5°."
+        },
+        {
+          "numero": 45,
+          "bloque": "Carta náutica",
+          "enunciado": "A Hrb= 18:00 nos encontramos en la oposición Punta Paloma-Punta Malabata con un desvío de aguja de 5°(-). En ese momento tomamos demora de aguja a Isla de Tarifa= 064°. Situados damos rumbo para pasar a 2 millas al Norte verdadero de Punta Cires; puestos a rumbo el desvío es de 4°(-). Cuando Punta Alcazar nos demora por el 211° de aguja, damos rumbo a un punto “p” de coordenadas: l= 36°01,0´N; L= 005°15,0´W. Se pide calcular nuestra posición a Hrb= 21:00, sabiendo que la declinación magnética en la zona para ese día es de 3°E y que nuestra velocidad de máquinas durante toda la navegación es de 6 nudos.",
+          "opciones": [
+            "l= 35°59,9´N; L= 005° 23,6´W.",
+            "l= 35°59,8´N; L= 005° 24,0´W.",
+            "l= 35°56,6´N; L= 005° 21,5´W.",
+            "l= 35°58,8´N; L= 005° 22,4´W."
+          ],
+          "pagina": 86,
+          "id": "per-dgmm-madrid-2026-11-01-45",
+          "respuesta_correcta": 3,
+          "explicacion": "Para la primera situación, CT = +3° − 5° = −2°. La demora verdadera a Tarifa es 062°. Traza desde Tarifa la recíproca 242° y córtala con la oposición Paloma–Malabata. Desde el cruce apunta a un punto 2 millas al norte de Cires. En ese rumbo la CT es −1°, luego la demora de aguja de 211° a Alcázar se convierte en verdadera de 210°. Su recíproca de 030° desde el faro fija el cambio de rumbo. Entre las 18:00 y las 21:00 se navegan 18 millas. Descuenta el primer tramo y lleva el resto hacia el punto p. La lectura final es 35°58,8′ N, 005°22,4′ W."
+        }
+      ],
+      "fuente": {
+        "organismo": "Dirección General de la Marina Mercante, Ministerio de Transportes y Movilidad Sostenible",
+        "cuadernillo": "https://cdn.transportes.gob.es/portal-web-transportes/maritimo/examenes-teoricos/enunciados-examenes-recreo_noviembre-2026.pdf#page=75",
+        "plantilla": "https://cdn.transportes.gob.es/portal-web-transportes/maritimo/examenes-teoricos/plantillas-respuestas-examenes_noviembre-2026.pdf#page=5",
+        "consulta": "2026-12-07",
+        "provisional": false,
+        "atribucion": "Enunciados, opciones y respuestas procedentes de la convocatoria. Explicaciones didácticas de la plataforma.",
+        "paginas_cuadernillo": "75–86"
+      },
+      "fecha_examen": "2026-11-21",
+      "materiales": [
+        {
+          "preguntas": [
+            42,
+            44,
+            45
+          ],
+          "nombre": "Carta de enseñanza del Estrecho de Gibraltar, 105"
+        },
+        {
+          "preguntas": [
+            43
+          ],
+          "nombre": "Tabla de mareas de Gijón de noviembre de 2026",
+          "url": "https://www.puertogijon.es/wp-content/uploads/2026/02/Tablas-de-Mareas-2026_Instituto-Hidrografico-de-la-Marina.pdf#page=5",
+          "datos_para_resolver": "Primera bajamar del 21 de noviembre: 1,35 m. Referencia de presión: 1013 mb."
+        }
+      ]
+    }
+  ]
+}
