@@ -14,8 +14,8 @@
 <meta property="og:image" content="https://telmo-beemine.github.io/carta-estrecho/img/guiado.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="theme.css?v=f9b93dc43dd5">
-<link rel="stylesheet" href="styles.css?v=aeb789c433c1">
-<link rel="stylesheet" href="per/producto.css?v=1449a40469ec">
+<link rel="stylesheet" href="styles.css?v=a195500d6a04">
+<link rel="stylesheet" href="per/producto.css?v=382031d3d047">
 <script src="per/config.js?v=b220bddd76b7" defer>
 </script>
 <script src="per/acceso.js?v=f1cbc95e51dc" defer>
@@ -78,33 +78,13 @@
 <div class="exam-actions"><a class="button" href="examenes-patron-de-yate/">Ver exámenes de Patrón de Yate →</a><a href="examenes-patron-de-yate/#materias">Practicar por materia</a></div>
 </div></article>
 </div></section>
-    <section id="como" class="how-section container" aria-labelledby="how-title">
-      <div class="section-heading how-heading">
-        <p class="eyebrow">Entender cambia la práctica</p>
-        <h2 id="how-title">De demora de aguja a demora verdadera</h2>
-        <p>El modo guiado divide cada ejercicio en pasos. Sabes qué hacer, recibes una pista si te atascas y ves por qué un resultado tiene sentido.</p>
-        <a class="text-link" href="carta/index.html?mision=1#misiones">Aprender con las misiones <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="guide-demo" aria-label="Ejemplo de cómo funciona la ayuda">
-        <div class="demo-topline"><span>Un ejemplo sencillo</span><span>Corrección total</span>
-</div>
-        <div class="demo-tabs" role="tablist" aria-label="Pasos del ejemplo">
-          <button id="demo-tab-0" role="tab" data-demo="0" aria-controls="demo-panel" aria-selected="true">1. Lee los datos</button>
-          <button id="demo-tab-1" role="tab" data-demo="1" aria-controls="demo-panel" aria-selected="false" tabindex="-1">2. Calcula</button>
-          <button id="demo-tab-2" role="tab" data-demo="2" aria-controls="demo-panel" aria-selected="false" tabindex="-1">3. Comprueba</button>
-        </div>
-        <div id="demo-panel" role="tabpanel" aria-labelledby="demo-tab-0" tabindex="0">
-          <p class="demo-label" id="demo-label">De aguja a verdadero</p>
-          <div class="demo-equation" id="demo-equation">Da <strong>098°</strong> <span>→</span> Dv <strong>?</strong>
-</div>
-          <p id="demo-description">Tu compás marca una demora de 098° y la corrección total es +8°. ¿Qué demora debes trazar sobre la carta?</p>
-          <div class="demo-feedback" id="demo-feedback">Primero identifica los datos: Da = 098° y Ct = +8°.</div>
-        </div>
-        <button class="demo-next" id="demo-next">Ver el cálculo <span aria-hidden="true">→</span></button>
-      </div>
-    </section>
-
-
+<section id="como" class="container exercise-feature" aria-labelledby="how-title">
+<div class="exercise-intro"><p>Ejercicio de carta · PER</p><h2 id="how-title">¿Qué demora trazarías?</h2>
+<p>Tu compás marca <strong>098°</strong> hacia un faro. La corrección total es <strong>+8°</strong>. Elige la demora verdadera que llevarías a la carta.</p>
+<a href="ejercicios-carta-nautica-per/correccion-total/">Estudiar la corrección total →</a></div>
+<div class="exercise-console" data-exercise><div class="readings"><div><span>Demora de aguja</span><strong>098°</strong></div><div><span>Corrección total</span><strong>+8°</strong></div></div>
+<h3>Tu demora verdadera</h3><div class="answer-options" role="group" aria-label="Elige tu respuesta"><button type="button" aria-pressed="false" data-feedback="Has restado la corrección. Para pasar de aguja a verdadera se suma con su signo.">090°</button><button type="button" aria-pressed="false" data-feedback="098° es la lectura del compás. Todavía tienes que aplicar la corrección total.">098°</button><button type="button" aria-pressed="false" data-feedback="Correcto. La demora verdadera es 106°." data-correct>106°</button></div><p class="answer-status" role="status" aria-live="polite"></p><details class="answer-solution"><summary>Ver la solución paso a paso</summary><ol><li>Identifica los datos: Da = 098° y Ct = +8°.</li><li>Aplica Dv = Da + Ct. El signo positivo desplaza la dirección ocho grados en sentido horario.</li><li>098° + 8° = 106°. Si trazas desde el faro hacia el observador, usa la recíproca de 286°.</li></ol></details></div></section>
+<section class="per-section container"><h2>Ejercicios resueltos de carta</h2><div class="study-tools"><a href="ejercicios-carta-nautica-per/correccion-total/"><strong>Corrección total y demora verdadera</strong><span>Convierte una demora de aguja en la dirección que vas a trazar.</span></a><a href="ejercicios-carta-nautica-per/situacion-por-dos-demoras/"><strong>Situación por dos demoras simultáneas</strong><span>Sitúa el barco en la intersección de dos líneas de posición.</span></a><a href="ejercicios-carta-nautica-per/rumbo-a-gobernar-con-corriente/"><strong>Rumbo a gobernar con corriente</strong><span>Compensa una corriente transversal para mantener la derrota prevista.</span></a></div></section>
 <section class="per-section container" id="herramientas">
 <h2>Herramientas para repasar</h2>
 <div class="study-tools">
@@ -178,7 +158,8 @@
 </div>
 </section>
 </main>
-<script src="landing.js?v=1a0cdeb3e5cb" defer>
+<script defer src="per/ejercicio.js?v=d0bd2c6b8f16"></script>
+<script src="landing.js?v=57939be47417" defer>
 </script>
 <footer class="per-foot">
 <div class="container">

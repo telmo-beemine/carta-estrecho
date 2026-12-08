@@ -1,0 +1,1 @@
+document.querySelectorAll("[data-exercise]").forEach(e=>{const a=e.querySelectorAll("button[data-feedback]"),r=e.querySelector(".answer-status");a.forEach(t=>t.addEventListener("click",()=>{a.forEach(c=>c.setAttribute("aria-pressed",String(c===t))),r.dataset.correct=String(t.hasAttribute("data-correct")),r.textContent=t.dataset.feedback}))});
