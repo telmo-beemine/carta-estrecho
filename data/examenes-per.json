@@ -1381,6 +1381,2088 @@
           "datos_para_resolver": "Primera bajamar del 21 de noviembre: 1,35 m. Referencia de presión: 1013 mb."
         }
       ]
+    },
+    {
+      "id": "per-dgmm-madrid-2026-11-02",
+      "titulo": "PER · Madrid · 2026-11 · Modelo 02",
+      "modalidad": "PER completo",
+      "convocatoria": "2026-11",
+      "lugar": "Madrid",
+      "modelo": "02",
+      "duracion_minutos": 90,
+      "preguntas": [
+        {
+          "numero": 1,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "La roda es:",
+          "opciones": [
+            "La prolongación del costado de un buque por encima de la cubierta que sirve de protección contra los golpes de mar.",
+            "La pieza estructural que prolonga la quilla por la popa.",
+            "La pieza que prolonga la quilla en dirección inclinada hasta la cubierta, rematando al casco por la proa.",
+            "El elemento estructural que corre de proa a popa, a largo de la línea media más baja del buque, siendo el principal refuerzo longitudinal."
+          ],
+          "pagina": 91,
+          "id": "per-dgmm-madrid-2026-11-02-01",
+          "respuesta_correcta": 2,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción C, «La pieza que prolonga la quilla en dirección inclinada hasta la cubierta, rematando al casco por la proa.»."
+        },
+        {
+          "numero": 2,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "Los guardines son:",
+          "opciones": [
+            "Los brazos sobre los que se apoya el timón.",
+            "Las bisagras sobre las que el timón se apoya en el codaste y permiten su giro.",
+            "Los orificios por donde pasa la mecha del timón a través del caso.",
+            "Los elementos que transmiten los movimientos de giro de la rueda del timón a la caña."
+          ],
+          "pagina": 91,
+          "id": "per-dgmm-madrid-2026-11-02-02",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción D, «Los elementos que transmiten los movimientos de giro de la rueda del timón a la caña.»."
+        },
+        {
+          "numero": 3,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "El barbotén es:",
+          "opciones": [
+            "La rueda acanalada por donde corre el cabo en un motón.",
+            "La rueda o corona dentada con muescas donde encastran los eslabones de la cadena del ancla.",
+            "El artefacto mecánico de eje horizontal para levar y arriar el ancla y su cadena.",
+            "La pieza en forma de tambor que se utiliza para virar cabos, escotas y drizas en faenas de fuerza."
+          ],
+          "pagina": 91,
+          "id": "per-dgmm-madrid-2026-11-02-03",
+          "respuesta_correcta": 1,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción B, «La rueda o corona dentada con muescas donde encastran los eslabones de la cadena del ancla.»."
+        },
+        {
+          "numero": 4,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "El calado medio es:",
+          "opciones": [
+            "La media aritmética de los calados en las diferentes condiciones de carga de la embarcación.",
+            "La semisuma entre el calado de proa y de popa.",
+            "El calado promedio entre la condición de arrufo y quebranto.",
+            "La diferencia entre el calado de proa y el calado de popa."
+          ],
+          "pagina": 91,
+          "id": "per-dgmm-madrid-2026-11-02-04",
+          "respuesta_correcta": 1,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción B, «La semisuma entre el calado de proa y de popa.»."
+        },
+        {
+          "numero": 5,
+          "bloque": "Elementos de amarre y fondeo",
+          "enunciado": "El cabo que une la cruz del ancla a un boyarín para balizar la primera se denomina:",
+          "opciones": [
+            "Candelero.",
+            "Orinque.",
+            "Guardamancebo.",
+            "Línea de vida."
+          ],
+          "pagina": 92,
+          "id": "per-dgmm-madrid-2026-11-02-05",
+          "respuesta_correcta": 1,
+          "explicacion": "Distingue la parte del aparejo, la maniobra y el efecto que se pregunta. La plantilla señala la opción B, «Orinque.»."
+        },
+        {
+          "numero": 6,
+          "bloque": "Elementos de amarre y fondeo",
+          "enunciado": "El nudo en forma de vuelta mordida, fácil de deshacer sólo si no está bajo tensión y que se emplea para colgar defensas se denomina:",
+          "opciones": [
+            "Llano.",
+            "Ballestrinque.",
+            "As de guía.",
+            "Vuelta de rezón."
+          ],
+          "pagina": 92,
+          "id": "per-dgmm-madrid-2026-11-02-06",
+          "respuesta_correcta": 1,
+          "explicacion": "Distingue la parte del aparejo, la maniobra y el efecto que se pregunta. La plantilla señala la opción B, «Ballestrinque.»."
+        },
+        {
+          "numero": 7,
+          "bloque": "Seguridad",
+          "enunciado": "Al navegar con mal tiempo, nunca deberemos:",
+          "opciones": [
+            "Revisar durante la travesía la estiba y el trincaje de los elementos a bordo.",
+            "Atravesarnos a la mar.",
+            "Tomar la mar por la amura.",
+            "Tomar la mar por la aleta."
+          ],
+          "pagina": 92,
+          "id": "per-dgmm-madrid-2026-11-02-07",
+          "respuesta_correcta": 1,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción B, «Atravesarnos a la mar.»."
+        },
+        {
+          "numero": 8,
+          "bloque": "Seguridad",
+          "enunciado": "De acuerdo con la clasificación de los chalecos salvavidas por su flotabilidad y las recomendaciones de Salvamento Marítimo, ¿cuál de las siguientes afirmaciones es la CORRECTA?",
+          "opciones": [
+            "Los chalecos de 50 N son adecuados para esperar un rescate próximo, flotando en aguas calmadas ya que garantizan que el rostro permanezca fuera del agua.",
+            "Los chalecos de 100 N garantizan mantener el rostro fuera del agua en cualquier condición meteorológica.",
+            "Los chalecos de 150 N están homologados para soportar mal tiempo en mar abierto.",
+            "Los chalecos de 275 N no son adecuados si se lleva abundante ropa de abrigo."
+          ],
+          "pagina": 92,
+          "id": "per-dgmm-madrid-2026-11-02-08",
+          "respuesta_correcta": 2,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción C, «Los chalecos de 150 N están homologados para soportar mal tiempo en mar abierto.»."
+        },
+        {
+          "numero": 9,
+          "bloque": "Seguridad",
+          "enunciado": "En relación con la estabilidad de la embarcación, indique cuál de las siguientes respuestas es CORRECTA.",
+          "opciones": [
+            "La estabilidad estática longitudinal es mayor que la estabilidad estática transversal.",
+            "La estabilidad estática transversal mejora desplazando pesos hacia puntos altos más elevados.",
+            "Los movimientos de balance suponen una oscilación de la embarcación según el eje babor-estribor.",
+            "Los movimientos de cabezada se producen cuando la embarcación oscila de costado a costado."
+          ],
+          "pagina": 93,
+          "id": "per-dgmm-madrid-2026-11-02-09",
+          "respuesta_correcta": 0,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción A, «La estabilidad estática longitudinal es mayor que la estabilidad estática transversal.»."
+        },
+        {
+          "numero": 10,
+          "bloque": "Seguridad",
+          "enunciado": "¿Cuál de las siguientes medidas es la más adecuada al navegar por aguas someras?",
+          "opciones": [
+            "Activar el radar de forma inmediata para detectar posibles obstáculos en el fondo.",
+            "Aumentar la velocidad por encima de 6 nudos para mejorar la capacidad de gobierno, al aumentar así el flujo de agua sobre el timón.",
+            "Reducir la velocidad a la mínima de gobierno y comprobar la sonda para mantener un resguardo suficiente bajo la quilla.",
+            "Navegar lo más cerca posible a la costa, ya que en estas aguas reducimos así el riesgo de varada."
+          ],
+          "pagina": 93,
+          "id": "per-dgmm-madrid-2026-11-02-10",
+          "respuesta_correcta": 2,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción C, «Reducir la velocidad a la mínima de gobierno y comprobar la sonda para mantener un resguardo suficiente bajo la quilla.»."
+        },
+        {
+          "numero": 11,
+          "bloque": "Legislación",
+          "enunciado": "Las embarcaciones de recreo:",
+          "opciones": [
+            "Llevarán un número de extintores portátiles prescritos en función de su manga.",
+            "Deberán disponer de una línea de fondeo cuya longitud no podrá ser inferior a cinco veces la eslora de la embarcación.",
+            "De eslora total igual o mayor a 2,5 metros deberán ir dotadas con una bocina de niebla y adicionalmente con una campana de al menos 200 mm de diámetro.",
+            "Deberán llevar como mínimo un chaleco salvavidas por cada dos personas a bordo."
+          ],
+          "pagina": 93,
+          "id": "per-dgmm-madrid-2026-11-02-11",
+          "respuesta_correcta": 1,
+          "explicacion": "Comprueba la zona, el supuesto y las condiciones a las que se aplica la norma. La plantilla señala la opción B, «Deberán disponer de una línea de fondeo cuya longitud no podrá ser inferior a cinco veces la eslora de la embarcación.»."
+        },
+        {
+          "numero": 12,
+          "bloque": "Legislación",
+          "enunciado": "Indique qué consecuencia podría llegar a afrontar el patrón de una embarcación de recreo si, pudiendo hacerlo sin riesgo para su barco, se niega o no acude de forma injustificada a prestar auxilio a personas en peligro:",
+          "opciones": [
+            "Una sanción disciplinaria por parte del Club Náutico al que pertenezca.",
+            "La suspensión temporal de la Licencia de Navegación por un periodo máximo de 30 días.",
+            "Ninguna, salvo que el accidente ocurra a menos de 1 milla náutica de un puerto en cuyo caso se enfrentaría a una sanción.",
+            "Una sanción por una infracción administrativa muy grave."
+          ],
+          "pagina": 93,
+          "id": "per-dgmm-madrid-2026-11-02-12",
+          "respuesta_correcta": 3,
+          "explicacion": "Comprueba la zona, el supuesto y las condiciones a las que se aplica la norma. La plantilla señala la opción D, «Una sanción por una infracción administrativa muy grave.»."
+        },
+        {
+          "numero": 13,
+          "bloque": "Balizamiento",
+          "enunciado": "¿Cuál es la marca de tope de una Marca de Aguas Navegables?",
+          "opciones": [
+            "Una esfera blanca.",
+            "Una esfera roja.",
+            "Dos esferas blancas.",
+            "No lleva marca de tope en ningún caso."
+          ],
+          "pagina": 94,
+          "id": "per-dgmm-madrid-2026-11-02-13",
+          "respuesta_correcta": 1,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción B, «Una esfera roja.»."
+        },
+        {
+          "numero": 14,
+          "bloque": "Balizamiento",
+          "enunciado": "Recalando en la Ría de Vigo durante la noche, observamos que antes de llegar a As Serralleiras, aparece por nuestra proa una luz blanca con un centelleo continuo Q(1). ¿Por dónde deberemos navegar con respecto a dicha Marca?",
+          "opciones": [
+            "Norte.",
+            "Este.",
+            "Oeste.",
+            "Sur."
+          ],
+          "pagina": 94,
+          "id": "per-dgmm-madrid-2026-11-02-14",
+          "respuesta_correcta": 0,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción A, «Norte.»."
+        },
+        {
+          "numero": 15,
+          "bloque": "Balizamiento",
+          "enunciado": "¿Qué características tiene la luz de una Marca Especial?",
+          "opciones": [
+            "Color amarillo y cualquier ritmo siempre que sea distinto de los empleados en las marcas de luz blanca.",
+            "Color verde o rojo coincidiendo con la banda del canal principal.",
+            "Color blanco y centelleos muy rápidos.",
+            "Color amarillo y ritmo de grupos de dos destellos GpD(2) / Fl (2)."
+          ],
+          "pagina": 94,
+          "id": "per-dgmm-madrid-2026-11-02-15",
+          "respuesta_correcta": 0,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción A, «Color amarillo y cualquier ritmo siempre que sea distinto de los empleados en las marcas de luz blanca.»."
+        },
+        {
+          "numero": 16,
+          "bloque": "Balizamiento",
+          "enunciado": "La marca de tope de las Marcas de Peligro Aislado está formada por:",
+          "opciones": [
+            "Una esfera negra con bandas horizontales rojas.",
+            "Dos esferas negras, una encima de la otra.",
+            "Una esfera negra con una o más bandas horizontales rojas anchas.",
+            "Dos esferas negras, puestas en paralelo al nivel del mar."
+          ],
+          "pagina": 94,
+          "id": "per-dgmm-madrid-2026-11-02-16",
+          "respuesta_correcta": 1,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción B, «Dos esferas negras, una encima de la otra.»."
+        },
+        {
+          "numero": 17,
+          "bloque": "Balizamiento",
+          "enunciado": "En relación con las Marcas Laterales, indique cuál de las siguientes afirmaciones es CORRECTA.",
+          "opciones": [
+            "El ritmo de la luz, si tiene, podrá estar formado por un grupo de (2 + 1) destellos.",
+            "Para las Marcas de estribor, la forma de la marca de tope, si tiene, es un cilindro.",
+            "En el punto de bifurcación de un canal se podrá utilizar una Marca Lateral modificada para indicar el canal principal o preferente.",
+            "Deberán ser de forma esférica, y cuando no puedan identificarse por la forma, deberán estar provistas de la marca de tope amarilla."
+          ],
+          "pagina": 94,
+          "id": "per-dgmm-madrid-2026-11-02-17",
+          "respuesta_correcta": 2,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción C, «En el punto de bifurcación de un canal se podrá utilizar una Marca Lateral modificada para indicar el canal principal o preferente.»."
+        },
+        {
+          "numero": 18,
+          "bloque": "RIPA",
+          "enunciado": "De conformidad con la Regla 34 del RIPA, “Señales de maniobra y advertencia”, cuando dos buques se encuentran a la vista uno del otro en un paso o canal angosto, ¿cuál es la señal acústica que debe emitir el buque que va a ser alcanzado para indicar su conformidad con la maniobra del otro buque?",
+          "opciones": [
+            "Dos pitadas largas seguidas de dos cortas.",
+            "Una pitada larga y una corta.",
+            "Una pitada larga, una corta, una larga y una corta, en este orden.",
+            "Al menos cinco pitadas cortas y rápidas."
+          ],
+          "pagina": 95,
+          "id": "per-dgmm-madrid-2026-11-02-18",
+          "respuesta_correcta": 2,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción C, «Una pitada larga, una corta, una larga y una corta, en este orden.»."
+        },
+        {
+          "numero": 19,
+          "bloque": "RIPA",
+          "enunciado": "Según la Regla 12 del RIPA, “buques de vela”, navegando en un velero nos aproximamos a otro con riesgo de abordaje. Si cada uno recibe el viento por bandas contrarias, se mantendrá apartado el que:",
+          "opciones": [
+            "Lo reciba por estribor.",
+            "Lo reciba por babor.",
+            "Esté a barlovento, independientemente de la banda por la que reciba el viento.",
+            "Esté a sotavento, siempre que reciba el viento por estribor."
+          ],
+          "pagina": 95,
+          "id": "per-dgmm-madrid-2026-11-02-19",
+          "respuesta_correcta": 1,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción B, «Lo reciba por babor.»."
+        },
+        {
+          "numero": 20,
+          "bloque": "RIPA",
+          "enunciado": "Conforme a la Regla 6 del RIPA, “Velocidad de seguridad”, si navegamos en una motora, ¿cuál será la velocidad de seguridad?",
+          "opciones": [
+            "La estudiada por el astillero para ese casco y motor.",
+            "La que permita al patrón maniobrar de manera adecuada y eficaz según cada momento.",
+            "Siempre la máxima velocidad que nos dé el motor a máxima potencia ya que nos permitirá ejecutar maniobras rápidamente.",
+            "La mínima de gobierno en todo momento."
+          ],
+          "pagina": 95,
+          "id": "per-dgmm-madrid-2026-11-02-20",
+          "respuesta_correcta": 1,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción B, «La que permita al patrón maniobrar de manera adecuada y eficaz según cada momento.»."
+        },
+        {
+          "numero": 21,
+          "bloque": "RIPA",
+          "enunciado": "De acuerdo con lo previsto en la Regla 20 del RIPA, “Ámbito de aplicación”, de la parte C “Luces y Marcas”:",
+          "opciones": [
+            "Las Reglas relativas a las marcas deberán cumplirse tanto de día como de noche.",
+            "Las Reglas relativas a las luces deberán cumplirse desde la puesta del sol hasta su salida.",
+            "En caso de visibilidad reducida solamente se exhibirán las luces cuando así lo estime el capitán.",
+            "Durante la noche, además de las luces prescritas en el Reglamento, deberá exhibirse la máxima iluminación posible en cubierta para poder ser vistos más fácilmente."
+          ],
+          "pagina": 95,
+          "id": "per-dgmm-madrid-2026-11-02-21",
+          "respuesta_correcta": 1,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción B, «Las Reglas relativas a las luces deberán cumplirse desde la puesta del sol hasta su salida.»."
+        },
+        {
+          "numero": 22,
+          "bloque": "RIPA",
+          "enunciado": "Estamos realizando la guardia de navegación nocturna en nuestra embarcación de recreo a motor y, a unas dos millas de distancia por nuestra proa, avistamos una luz de tope y las dos luces de costado de otra embarcación. Según la Regla 14 del RIPA, “Situación de vuelta encontrada”, ¿cómo debemos proceder para evitar la colisión?",
+          "opciones": [
+            "Debemos caer a estribor, para dejarla por nuestra banda de babor.",
+            "Debemos caer a babor, para dejarla por nuestra banda de estribor.",
+            "Debemos seguir a rumbo.",
+            "Debemos parar la máquina y dar atrás."
+          ],
+          "pagina": 96,
+          "id": "per-dgmm-madrid-2026-11-02-22",
+          "respuesta_correcta": 0,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción A, «Debemos caer a estribor, para dejarla por nuestra banda de babor.»."
+        },
+        {
+          "numero": 23,
+          "bloque": "RIPA",
+          "enunciado": "Nos encontramos navegando con nuestra embarcación de recreo a vela y avistamos por nuestra proa un buque exhibiendo las siguientes luces: tres luces todo horizonte en línea vertical, la más elevada y la más baja rojas y la luz central blanca, luces de costado y luces de tope. Según lo indicado en la Regla 18 del RIPA, “Obligaciones entre categorías de buques”, ¿cómo debemos actuar?",
+          "opciones": [
+            "Maniobraremos con antelación suficiente y de forma clara para mantenernos apartado de su derrota.",
+            "Mantendremos nuestro rumbo y velocidad, ya que tenemos prioridad.",
+            "Maniobraremos siempre cayendo a babor.",
+            "Contactaremos por VHF con el buque para solicitarle que se mantengan alejado de nuestra derrota."
+          ],
+          "pagina": 96,
+          "id": "per-dgmm-madrid-2026-11-02-23",
+          "respuesta_correcta": 0,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción A, «Maniobraremos con antelación suficiente y de forma clara para mantenernos apartado de su derrota.»."
+        },
+        {
+          "numero": 24,
+          "bloque": "RIPA",
+          "enunciado": "De conformidad con la Regla 30 del RIPA, “Buques fondeados y buques varados”, un buque fondeado de eslora superior a 100 metros exhibirá:",
+          "opciones": [
+            "Si se considera conveniente, sus luces para iluminar sus cubiertas.",
+            "En proa una luz blanca todo horizonte y en popa a una altura superior a la de la luz de proa, otra luz blanca todo horizonte.",
+            "Tres bolas en línea vertical.",
+            "Obligatoriamente sus luces de trabajo o equivalentes para iluminar sus cubiertas."
+          ],
+          "pagina": 96,
+          "id": "per-dgmm-madrid-2026-11-02-24",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción D, «Obligatoriamente sus luces de trabajo o equivalentes para iluminar sus cubiertas.»."
+        },
+        {
+          "numero": 25,
+          "bloque": "RIPA",
+          "enunciado": "De acuerdo con la Regla 26 del RIPA “Buques de pesca”, un buque pesquero no de arrastre de 45 metros de eslora, que no se encuentra dedicado a la pesca, pero está en navegación y con arrancada, deberá exhibir la siguiente combinación completa de luces:",
+          "opciones": [
+            "Dos luces todo horizonte en línea vertical, verde la superior y blanca la inferior, una luz de tope a popa más elevada que la luz verde todo horizonte, luces de costado y una luz de alcance.",
+            "Dos luces todo horizonte en línea vertical, roja la superior y blanca la inferior, luces de costado y una luz de alcance.",
+            "Dos luces todo horizonte en línea vertical, blanca la superior y roja la inferior, una luz de tope a proa, luces de costado y una luz de alcance.",
+            "Una luz de tope a proa, luces de costado y una luz de alcance."
+          ],
+          "pagina": 96,
+          "id": "per-dgmm-madrid-2026-11-02-25",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción D, «Una luz de tope a proa, luces de costado y una luz de alcance.»."
+        },
+        {
+          "numero": 26,
+          "bloque": "RIPA",
+          "enunciado": "Conforme a la Regla 13 del RIPA, “Buque que alcanza”, se considerará que estamos alcanzando a otro buque y, por tanto, deberemos mantenernos apartados de su derrota si, navegando de noche, vemos por nuestra proa:",
+          "opciones": [
+            "Una luz blanca, una roja a estribor y una verde a babor.",
+            "Una luz blanca.",
+            "Una luz blanca y una verde.",
+            "Una luz blanca y una roja."
+          ],
+          "pagina": 97,
+          "id": "per-dgmm-madrid-2026-11-02-26",
+          "respuesta_correcta": 1,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción B, «Una luz blanca.»."
+        },
+        {
+          "numero": 27,
+          "bloque": "RIPA",
+          "enunciado": "De conformidad con la Regla 33 del RIPA, “Equipo para señales acústicas”, ¿de qué equipo de señales acústicas debe ir dotado obligatoriamente un buque de 20 metros de eslora o más, pero inferior a 100 metros?",
+          "opciones": [
+            "Únicamente de un pito.",
+            "De un pito y una campana.",
+            "De un pito, una campana y un gong.",
+            "No tiene obligación de llevar ninguno de los dispositivos prescritos, siempre que cuente con otros medios de señales eficaces y de características parecidas."
+          ],
+          "pagina": 97,
+          "id": "per-dgmm-madrid-2026-11-02-27",
+          "respuesta_correcta": 1,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción B, «De un pito y una campana.»."
+        },
+        {
+          "numero": 28,
+          "bloque": "Maniobra y navegación",
+          "enunciado": "Al realizar la maniobra para amarrarnos a una boya, de forma general, ¿cómo debe aproximarse nuestra embarcación y por qué costado se debe dejar la boya al llegar a ella?",
+          "opciones": [
+            "Se debe aproximar llevando el viento o la corriente por la proa, dejando la boya por el costado de sotavento para que el abatimiento mantenga el barco pegado a ella.",
+            "Se debe aproximar llevando el viento o la corriente por la popa, dejando la boya por el costado de barlovento para alejarse rápido.",
+            "Se debe aproximar de través al viento, dejando la boya por la proa para que quede retenida bajo la quilla.",
+            "Se debe aproximar marcha atrás con hélice dextrógira, dejando la boya por el costado de estribor para compensar la presión lateral."
+          ],
+          "pagina": 97,
+          "id": "per-dgmm-madrid-2026-11-02-28",
+          "respuesta_correcta": 0,
+          "explicacion": "Anticipa qué movimiento producirá la fuerza aplicada al casco. La plantilla señala la opción A, «Se debe aproximar llevando el viento o la corriente por la proa, dejando la boya por el costado de sotavento para que el abatimiento mantenga el barco pegado a ella.»."
+        },
+        {
+          "numero": 29,
+          "bloque": "Maniobra y navegación",
+          "enunciado": "En una embarcación con dos hélices gemelas de giro exterior, sin arrancada, con el timón a la vía y sin actuar sobre él, ¿cómo actuaría sobre los motores para conseguir ciabogar la embarcación hacia babor en un espacio reducido?",
+          "opciones": [
+            "Motor de babor avante y motor de estribor atrás.",
+            "Motor de estribor avante y motor de babor atrás.",
+            "Motor de babor avante y motor de estribor parado.",
+            "Motor de estribor atrás y motor de babor parado."
+          ],
+          "pagina": 97,
+          "id": "per-dgmm-madrid-2026-11-02-29",
+          "respuesta_correcta": 1,
+          "explicacion": "Anticipa qué movimiento producirá la fuerza aplicada al casco. La plantilla señala la opción B, «Motor de estribor avante y motor de babor atrás.»."
+        },
+        {
+          "numero": 30,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "En caso de abordaje, si detecta que se ha producido una vía de agua, indique que actuación NO sería recomendable.",
+          "opciones": [
+            "Abrir otra vía en el casco por debajo de la flotación y en el lado opuesto a la vía detectada, para ayudar a equilibrar la escora y facilitar la evacuación del agua embarcada.",
+            "Poner en funcionamiento el sistema de achique.",
+            "Disminuir, en lo posible, la entrada de agua, mediante el taponamiento o variando el asiento o el adrizamiento, trasladando pesos o a la tripulación.",
+            "Si no puede evitar que aumente la entrada de agua a bordo, iniciar los preparativos para el abandono."
+          ],
+          "pagina": 98,
+          "id": "per-dgmm-madrid-2026-11-02-30",
+          "respuesta_correcta": 0,
+          "explicacion": "Fíjate en el peligro concreto y en si se pide la actuación correcta o la incorrecta. La plantilla señala la opción A, «Abrir otra vía en el casco por debajo de la flotación y en el lado opuesto a la vía detectada, para ayudar a equilibrar la escora y facilitar la evacuación del agua embarcada.»."
+        },
+        {
+          "numero": 31,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "¿Cuál de los siguientes tipos de incendio, según la clasificación UNE, se puede extinguir utilizando como agente extintor el agua?",
+          "opciones": [
+            "Fuego clase B.",
+            "Fuego clase F.",
+            "Fuego clase A.",
+            "Fuego clase C."
+          ],
+          "pagina": 98,
+          "id": "per-dgmm-madrid-2026-11-02-31",
+          "respuesta_correcta": 2,
+          "explicacion": "Fíjate en el peligro concreto y en si se pide la actuación correcta o la incorrecta. La plantilla señala la opción C, «Fuego clase A.»."
+        },
+        {
+          "numero": 32,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "En relación con el abandono de la embarcación en caso de emergencia, indique cuál de las siguientes afirmaciones es CORRECTA.",
+          "opciones": [
+            "Si hay que saltar al agua desde varios metros de altura, lo haremos de cabeza.",
+            "Siempre la abandonaremos por el costado de barlovento.",
+            "Dejaremos siempre a bordo la radiobaliza activada para facilitar la localización de la embarcación.",
+            "No abandonaremos la embarcación hasta tener la completa seguridad de que esta se va a hundir."
+          ],
+          "pagina": 98,
+          "id": "per-dgmm-madrid-2026-11-02-32",
+          "respuesta_correcta": 3,
+          "explicacion": "Fíjate en el peligro concreto y en si se pide la actuación correcta o la incorrecta. La plantilla señala la opción D, «No abandonaremos la embarcación hasta tener la completa seguridad de que esta se va a hundir.»."
+        },
+        {
+          "numero": 33,
+          "bloque": "Meteorología",
+          "enunciado": "Entre las siguientes opciones, ¿quién realiza las transmisiones radio en VHF de la previsión meteorológica en España?",
+          "opciones": [
+            "Los Centros de Salvamento Marítimo.",
+            "La Agencia Estatal de Meteorología.",
+            "El Instituto Social de la Marina.",
+            "El Instituto Hidrográfico de la Marina."
+          ],
+          "pagina": 98,
+          "id": "per-dgmm-madrid-2026-11-02-33",
+          "respuesta_correcta": 0,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción A, «Los Centros de Salvamento Marítimo.»."
+        },
+        {
+          "numero": 34,
+          "bloque": "Meteorología",
+          "enunciado": "En relación con el viento, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+          "opciones": [
+            "El anemómetro es un instrumento náutico instalado en la parte más alta del mástil para indicar únicamente la dirección de donde viene el viento.",
+            "Se entiende por refrescar la disminución total o parcial de la fuerza del viento o de la mar.",
+            "El viento aparente es el que percibe la embarcación cuando está en movimiento, siendo la resultante del viento real y del viento originado por el movimiento del barco.",
+            "La escala de Beaufort clasifica el estado de la mar en 10 grados, basándose en la altura de las olas."
+          ],
+          "pagina": 99,
+          "id": "per-dgmm-madrid-2026-11-02-34",
+          "respuesta_correcta": 2,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción C, «El viento aparente es el que percibe la embarcación cuando está en movimiento, siendo la resultante del viento real y del viento originado por el movimiento del barco.»."
+        },
+        {
+          "numero": 35,
+          "bloque": "Meteorología",
+          "enunciado": "En relación con el estado de la mar, ¿cuál de las siguientes afirmaciones es CORRECTA?",
+          "opciones": [
+            "Para determinar la intensidad del viento se utiliza la Escala de Douglas.",
+            "La persistencia es la longitud de la zona o extensión en la que el viento sopla manteniendo la misma dirección e intensidad.",
+            "El tiempo, medido en horas, en que el viento permanece soplando en una misma dirección y con la misma intensidad es el Fetch.",
+            "La intensidad o fuerza del viento, medida por su velocidad, es el factor principal en la formación del oleaje."
+          ],
+          "pagina": 99,
+          "id": "per-dgmm-madrid-2026-11-02-35",
+          "respuesta_correcta": 3,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción D, «La intensidad o fuerza del viento, medida por su velocidad, es el factor principal en la formación del oleaje.»."
+        },
+        {
+          "numero": 36,
+          "bloque": "Meteorología",
+          "enunciado": "¿Qué se entiende por gradiente térmico?",
+          "opciones": [
+            "Es la diferencia entre la lectura del termómetro seco y el húmedo medida con el psicrómetro.",
+            "Es el incremento constante de la temperatura con la altura hasta la tropopausa; su valor medio es de 1ºC por cada 1000 metros.",
+            "Es la variación de temperatura en un intervalo de altura.",
+            "Es la variación horizontal de la temperatura entre la costa y la mar, su valor medio es de 1ºC por cada milla náutica."
+          ],
+          "pagina": 99,
+          "id": "per-dgmm-madrid-2026-11-02-36",
+          "respuesta_correcta": 2,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción C, «Es la variación de temperatura en un intervalo de altura.»."
+        },
+        {
+          "numero": 37,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Indique la afirmación INCORRECTA en relación con la declinación magnética.",
+          "opciones": [
+            "El año en curso se tiene en cuenta para su cálculo.",
+            "No se puede actualizar a bordo, ya que su variación es impredecible.",
+            "Se puede calcular utilizando la información proporcionada en la carta náutica.",
+            "Es el ángulo de desviación entre el meridiano magnético y el meridiano geográfico en un punto determinado de la Tierra."
+          ],
+          "pagina": 99,
+          "id": "per-dgmm-madrid-2026-11-02-37",
+          "respuesta_correcta": 1,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción B, «No se puede actualizar a bordo, ya que su variación es impredecible.»."
+        },
+        {
+          "numero": 38,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Una milla náutica equivale a:",
+          "opciones": [
+            "La longitud de 1 minuto de arco de meridiano.",
+            "La longitud de un arco de 1 minuto de Longitud terrestre.",
+            "1852 metros por hora.",
+            "1609 metros."
+          ],
+          "pagina": 100,
+          "id": "per-dgmm-madrid-2026-11-02-38",
+          "respuesta_correcta": 0,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción A, «La longitud de 1 minuto de arco de meridiano.»."
+        },
+        {
+          "numero": 39,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "En relación con la deriva de una embarcación, indique la respuesta CORRECTA.",
+          "opciones": [
+            "Es un fenómeno causado por la acción del viento sobre su obra muerta.",
+            "Es el ángulo formado entre la derrota y el rumbo de una embarcación por el efecto de la corriente.",
+            "Su efecto es inversamente proporcional al calado de la embarcación.",
+            "Es la desviación de su trayectoria por el efecto de la corriente sobre su obra muerta."
+          ],
+          "pagina": 100,
+          "id": "per-dgmm-madrid-2026-11-02-39",
+          "respuesta_correcta": 1,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción B, «Es el ángulo formado entre la derrota y el rumbo de una embarcación por el efecto de la corriente.»."
+        },
+        {
+          "numero": 40,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "El compás magnético de nuestra embarcación indica que navegamos a un rumbo de N12W, lo que correspondería en el sistema circular a:",
+          "opciones": [
+            "Un rumbo de aguja de 348°.",
+            "Un rumbo verdadero de 012°.",
+            "Un rumbo verdadero de 348°.",
+            "Un rumbo de aguja de 012°."
+          ],
+          "pagina": 100,
+          "id": "per-dgmm-madrid-2026-11-02-40",
+          "respuesta_correcta": 0,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción A, «Un rumbo de aguja de 348°.»."
+        },
+        {
+          "numero": 41,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "¿Cuál de las siguientes lecturas es CORRECTA para enunciar una marcación?",
+          "opciones": [
+            "N272E.",
+            "182ºE.",
+            "002º.",
+            "270º Babor."
+          ],
+          "pagina": 100,
+          "id": "per-dgmm-madrid-2026-11-02-41",
+          "respuesta_correcta": 2,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción C, «002º.»."
+        },
+        {
+          "numero": 42,
+          "bloque": "Carta náutica",
+          "enunciado": "Hallar la sonda en el momento de la segunda bajamar el día 4 de noviembre de 2026 en Gijón, con una presión atmosférica de 1023 mb y una sonda en la carta de 7,2 metros.",
+          "opciones": [
+            "8,33 m.",
+            "8,53 m.",
+            "8,23 m.",
+            "8,63 m."
+          ],
+          "pagina": 100,
+          "id": "per-dgmm-madrid-2026-11-02-42",
+          "respuesta_correcta": 0,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción A, «8,33 m.»."
+        },
+        {
+          "numero": 43,
+          "bloque": "Carta náutica",
+          "enunciado": "A Hrb= 04:00, nos situamos tomando simultáneamente una demora de aguja al Faro de Cabo Trafalgar Da= 093,5º y una demora de aguja al Faro de Cabo Roche Da= 032,5º, siendo el desvío 3ºW. Una vez situados, ponemos rumbo de aguja Ra= 121,5º (desvío 1ºW). Al encontrarnos al Sur verdadero del Faro de Cabo Trafalgar ponemos rumbo al Faro de Torre de Gracia. Finalmente, al encontrarnos a 4 millas de Torre de Gracia, caemos a babor y nos dirigimos hacia el Faro del Puerto de Barbate - Fl (2)WR 7S10/7M. Sabiendo que nuestra velocidad de máquinas durante toda la travesía es de 7,5 nudos y que la declinación magnética es dm= 0,5ºW, ¿cuál será nuestra situación estimada a Hrb= 07:00?",
+          "opciones": [
+            "l = 36º 07,1' N ; L = 005º 55,1' W.",
+            "l = 36º 08,4' N ; L = 005º 54,3' W.",
+            "l = 36º 09,5' N ; L = 005º 54,8' W.",
+            "l = 36º 10,6' N ; L = 005º 55,0' W."
+          ],
+          "pagina": 101,
+          "id": "per-dgmm-madrid-2026-11-02-43",
+          "respuesta_correcta": 3,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción D, «l = 36º 10,6' N ; L = 005º 55,0' W.»."
+        },
+        {
+          "numero": 44,
+          "bloque": "Carta náutica",
+          "enunciado": "El día 21 de noviembre, a Hrb= 12:00, navegando a rumbo de aguja (Ra) 296º, tomamos marcación a Cabo Trafalgar 30º por estribor y demora de aguja a la roja del Puerto de Barbate 051º. Teniendo en cuenta que la declinación magnética en la zona es 1ºE y el desvío 3º(+). Calcular nuestra situación verdadera.",
+          "opciones": [
+            "l= 36º 10,2'N; L= 005º 59,3'W.",
+            "l= 36º 06,6'N; L= 005º 58,7'W.",
+            "l= 36º 08,2'N; L= 006º 00,0'W.",
+            "l= 36º 07,5'N; L= 006º 02,2'W."
+          ],
+          "pagina": 101,
+          "id": "per-dgmm-madrid-2026-11-02-44",
+          "respuesta_correcta": 2,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción C, «l= 36º 08,2'N; L= 006º 00,0'W.»."
+        },
+        {
+          "numero": 45,
+          "bloque": "Carta náutica",
+          "enunciado": "A Hrb= 10:00, nos encontramos en la oposición de los Faros de Cabo Espartel y Punta de Gracia. En ese preciso instante, tomamos una demora de aguja al Faro de Punta Malabata de 100°. Una vez situados, damos rumbo a la luz del espigón norte del Puerto de Tánger, navegando a una velocidad de 6 nudos, en ausencia de viento y corriente. Sabiendo que la declinación magnética de la zona para ese año es dm= 2°W y el desvío del compás magnético de la embarcación es 4°E, ¿cuál será el rumbo de aguja (Ra) para dirigirnos a la luz del espigón norte del Puerto de Tánger y a qué Hora del Reloj de Bitácora (Hrb) llegaremos?",
+          "opciones": [
+            "Ra = 121°; Hrb= 11:08.",
+            "Ra = 125°; Hrb= 11:10.",
+            "Ra = 123°; Hrb= 11:07.",
+            "Ra = 119°; Hrb= 11:04."
+          ],
+          "pagina": 101,
+          "id": "per-dgmm-madrid-2026-11-02-45",
+          "respuesta_correcta": 3,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción D, «Ra = 119°; Hrb= 11:04.»."
+        }
+      ],
+      "fuente": {
+        "organismo": "Madrid",
+        "cuadernillo": "https://cdn.transportes.gob.es/portal-web-transportes/maritimo/examenes-teoricos/enunciados-examenes-recreo_noviembre-2026.pdf#page=91",
+        "plantilla": "https://cdn.transportes.gob.es/portal-web-transportes/maritimo/examenes-teoricos/plantillas-respuestas-examenes_noviembre-2026.pdf#page=6",
+        "consulta": "2026-12-07",
+        "provisional": false,
+        "atribucion": "Enunciados, opciones y respuestas procedentes de la convocatoria. Explicaciones didácticas de la plataforma."
+      }
+    },
+    {
+      "id": "per-gencat-2026-07-b0726pee-1",
+      "titulo": "PER · Cataluña · 2026-07 · Modelo B0726PEE-1",
+      "modalidad": "PER completo",
+      "convocatoria": "2026-07",
+      "lugar": "Cataluña",
+      "modelo": "B0726PEE-1",
+      "duracion_minutos": 90,
+      "preguntas": [
+        {
+          "numero": 1,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "Com s’anomena l’orifici per on l’eix del timó travessa el buc? / ¿Cómo se llama el orificio por dónde el eje del timón atraviesa el casco?",
+          "opciones": [
+            "Embornal. / Imbornal.",
+            "Botzina. / Bocina.",
+            "Timonera. / Timonera.",
+            "Llimera. / Limera."
+          ],
+          "pagina": 1,
+          "id": "per-gencat-2026-07-b0726pee-1-01",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción D, «Llimera. / Limera.»."
+        },
+        {
+          "numero": 2,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "Com s’anomenen les vàlvules fixades al buc que permeten o tallen el pas de l’aigua de mar per a la refrigeració i els serveis? / ¿Cómo se denominan las válvulas fijadas al casco que permiten o cortan el paso del agua de mar para la refrigeración y servicios?",
+          "opciones": [
+            "D’estanquitat. / De estanqueidad.",
+            "De seguretat. / De seguridad.",
+            "De fons. / De fondo.",
+            "De desguàs. / De desagüe."
+          ],
+          "pagina": 1,
+          "id": "per-gencat-2026-07-b0726pee-1-02",
+          "respuesta_correcta": 2,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción C, «De fons. / De fondo.»."
+        },
+        {
+          "numero": 3,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "¿Quina és la banda de sobrevent d’una embarcació si, navegant al rumb 270º, està afectada per un vent del sud i per què? / ¿Cuál es la banda de barlovento de una embarcación si, navegando al rumbo 270º, está afectada por un viento del sur y por qué?",
+          "opciones": [
+            "La banda d’estribord, perquè és la banda contrària d’on rep el vent. / La banda de estribor, porque es la banda contraria de donde recibe el viento.",
+            "La banda de babord, perquè és la banda contrària d’on rep el vent. / La banda de babor, porque es la banda contraria de donde recibe el viento.",
+            "La banda de babord, perquè és la banda per on rep el vent. / La banda de babor, porque es la banda por donde recibe el viento.",
+            "La banda d’estribord, perquè és la banda per on rep el vent. / La banda de estribor, porque es la banda por donde recibe el viento."
+          ],
+          "pagina": 2,
+          "id": "per-gencat-2026-07-b0726pee-1-03",
+          "respuesta_correcta": 2,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción C, «La banda de babord, perquè és la banda per on rep el vent. / La banda de babor, porque es la banda por donde recibe el viento.»."
+        },
+        {
+          "numero": 4,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "Quines són les parts de l’hèlice? / ¿Cuáles son las partes de una hélice?",
+          "opciones": [
+            "Botzina, pales, nucli i canya / Bocina, palas, núcleo y caña.",
+            "Llimera, pales, nucli i eix / Limera, palas, núcleo y eje.",
+            "Nucli, pales, i cabasset / Núcleo, palas y capacete.",
+            "Botzina, pales, roda i nucli / Bocina, palas, roda y núcleo. (5-6)"
+          ],
+          "pagina": 2,
+          "id": "per-gencat-2026-07-b0726pee-1-04",
+          "respuesta_correcta": 2,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción C, «Nucli, pales, i cabasset / Núcleo, palas y capacete.»."
+        },
+        {
+          "numero": 5,
+          "bloque": "Elementos de amarre y fondeo",
+          "enunciado": "Per a què és convenient prendre demores d’elements significatius de terra quan hem fondejat? / ¿Para qué es conveniente tomar demoras de elementos significativos de tierra cuando hemos fondeado?",
+          "opciones": [
+            "Per a conèixer la latitud i longitud / Para conocer la latitud y longitud",
+            "Per a saber si podem arribar nedant a terra / Para saber si podemos llegar nadando a tierra",
+            "Per a conèixer la profunditat / Para conocer la profundidad",
+            "Per a saber si l’àncora llaura / Para saber si el ancla garrea"
+          ],
+          "pagina": 2,
+          "id": "per-gencat-2026-07-b0726pee-1-05",
+          "respuesta_correcta": 3,
+          "explicacion": "Distingue la parte del aparejo, la maniobra y el efecto que se pregunta. La plantilla señala la opción D, «Per a saber si l’àncora llaura / Para saber si el ancla garrea»."
+        },
+        {
+          "numero": 6,
+          "bloque": "Elementos de amarre y fondeo",
+          "enunciado": "Què haurem de fer per saber on queda fondejada l’àncora? / ¿Qué deberemos hacer para saber dónde queda fondeada el ancla?",
+          "opciones": [
+            "Orincar-la / Orincarla",
+            "Arrelar-la. / Arraigarla.",
+            "Mesurar la fondària. / Medir la sonda.",
+            "Contar les baules. / Contar los eslabones."
+          ],
+          "pagina": 3,
+          "id": "per-gencat-2026-07-b0726pee-1-06",
+          "respuesta_correcta": 0,
+          "explicacion": "Distingue la parte del aparejo, la maniobra y el efecto que se pregunta. La plantilla señala la opción A, «Orincar-la / Orincarla»."
+        },
+        {
+          "numero": 7,
+          "bloque": "Seguridad",
+          "enunciado": "Per a que serveix el reflector de radar que portem instal·lat a la nostra embarcació? / ¿Para qué sirve el reflector de radar que llevamos instalado en nuestra embarcación?",
+          "opciones": [
+            "Per indicar la presència d’altres embarcacions / Para indicar la presencia de otras embarcaciones.",
+            "Per poder ser detectats pel radar d’altres embarcacions / Para poder ser detectados por el radar de otras embarcaciones.",
+            "Per evitar ser detectats per altres embarcacions / Para evitar ser detectados por otras embarcaciones.",
+            "Per emetre senyals d’auxili / Para emitir señales de socorro."
+          ],
+          "pagina": 3,
+          "id": "per-gencat-2026-07-b0726pee-1-07",
+          "respuesta_correcta": 1,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción B, «Per poder ser detectats pel radar d’altres embarcacions / Para poder ser detectados por el radar de otras embarcaciones.»."
+        },
+        {
+          "numero": 8,
+          "bloque": "Seguridad",
+          "enunciado": "Per a què serveix la funció MOB (man over board) del GPS? / ¿Para qué sirve la función MOB (man over board) del GPS?",
+          "opciones": [
+            "Marcar el vaixells que operen a la nostra zona de navegació. / Marcar los barcos que operan en nuestra zona de navegación.",
+            "Emmagatzemar la trajectòria navegada pel vaixell. / Almacenar la trayectoria navegada por el barco.",
+            "Emmagatzemar la posició i la hora de l’embarcació. / Almacenar la posición y la hora de la embarcación.",
+            "Ens fa visibles als altres vaixells. / Nos hace visibles a los otros barcos."
+          ],
+          "pagina": 3,
+          "id": "per-gencat-2026-07-b0726pee-1-08",
+          "respuesta_correcta": 2,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción C, «Emmagatzemar la posició i la hora de l’embarcació. / Almacenar la posición y la hora de la embarcación.»."
+        },
+        {
+          "numero": 9,
+          "bloque": "Seguridad",
+          "enunciado": "Quines accions inicials calen fer en el cas d’home a l’aigua? / ¿Qué acciones iniciales hemos de realizar en caso de hombre al agua?",
+          "opciones": [
+            "Cridar “Home a l’aigua”, posar el timó a la banda contraria de caiguda del nàufrag, llençar un cèrcol salvavides i no perdre´l de vista. / Gritar “Hombre al agua”, poner el timón a la banda contraria de caída del náufrago, lanzar un aro salvavidas y no perderlo de vista.",
+            "Cridar “Home a l’aigua” i posar el timó a la via. / Gritar “Hombre al agua” y poner el timón a la vía.",
+            "Aturar l’embarcació i fer enrere./ Detener la embarcación y dar atrás.",
+            "Cridar “Home a l’aigua”, posar el timó a la banda de caiguda del nàufrag, llençar un cèrcol salvavides i no perdre´l de vista. / Gritar “Hombre al agua”, poner el timón a la banda de caída del náufrago, lanzar un aro salvavidas y no perderlo de vista."
+          ],
+          "pagina": 4,
+          "id": "per-gencat-2026-07-b0726pee-1-09",
+          "respuesta_correcta": 3,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción D, «Cridar “Home a l’aigua”, posar el timó a la banda de caiguda del nàufrag, llençar un cèrcol salvavides i no perdre´l de vista. / Gritar “Hombre al agua”, poner el timón a la banda de caída del náufrago, lanzar un aro salvavidas y no perderlo de vista.»."
+        },
+        {
+          "numero": 10,
+          "bloque": "Seguridad",
+          "enunciado": "De quines formes podem connectar amb Salvament Marítim? / ¿De qué formas podemos conectar con Salvamento Marítimo?",
+          "opciones": [
+            "Exclusivament per radio (Canal 16 VHF o canal 70 en LSD). / Exclusivamente por radio (Canal 16 VHF o canal 70 en LSD).",
+            "Només mitjançant radiobalises. / Solo mediante radiobalizas.",
+            "Sempre per telèfon mòbil al números 900 202 202 o 112. / Siempre por teléfono móvil a los números 900 202 202 o 112.",
+            "Per qualssevol d’aquest mitjans. / Por cualquiera de estos medios."
+          ],
+          "pagina": 4,
+          "id": "per-gencat-2026-07-b0726pee-1-10",
+          "respuesta_correcta": 3,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción D, «Per qualssevol d’aquest mitjans. / Por cualquiera de estos medios.»."
+        },
+        {
+          "numero": 11,
+          "bloque": "Legislación",
+          "enunciado": "On haurà de trucar qualsevol tripulant si albira un vessament d’hidrocarburs? / ¿Dónde deberá llamar cualquier tripulante si avista un derrame de hidrocarburos?",
+          "opciones": [
+            "Als bombers o la policia local / A los bomberos o a la policía local.",
+            "A Salvament Marítim / A Salvamento Marítimo",
+            "A l’ajuntament de la població que li corresponen les aigües marines / Al ayuntamiento de la población que le corresponden las aguas marítimas",
+            "Al club nàutic / Al club náutico"
+          ],
+          "pagina": 4,
+          "id": "per-gencat-2026-07-b0726pee-1-11",
+          "respuesta_correcta": 1,
+          "explicacion": "Comprueba la zona, el supuesto y las condiciones a las que se aplica la norma. La plantilla señala la opción B, «A Salvament Marítim / A Salvamento Marítimo»."
+        },
+        {
+          "numero": 12,
+          "bloque": "Legislación",
+          "enunciado": "Excepte l’embarcació de recolzament als capbussadors, quin reguard hauran de mantenir la resta d’embarcacions a una balisa amb una bandera Alfa o amb una bandera Bravo modificada? / Excepto la embarcación de apoyo a los buceadores, que resguardo deberán mantener el resto de las embarcaciones a una boya con una bandera Alfa o con la bandera Bravo modificada?",
+          "opciones": [
+            "Un resguard d’un radi de 5 metres a la balisa. / Un resguardo de un radio de 5 metros a la baliza.",
+            "Un resguard d’un radi de 25 metres a la balisa. / Un resguardo de un radio de 25 metros a la baliza.",
+            "Un resguard d’un radi de 50 metres a la balisa. / Un resguardo de un radio de 50 metros a la baliza.",
+            "Un resguard d’un radi de 75 metres a la balisa. / Un resguardo de un radio de 75 metros a la baliza."
+          ],
+          "pagina": 5,
+          "id": "per-gencat-2026-07-b0726pee-1-12",
+          "respuesta_correcta": 2,
+          "explicacion": "Comprueba la zona, el supuesto y las condiciones a las que se aplica la norma. La plantilla señala la opción C, «Un resguard d’un radi de 50 metres a la balisa. / Un resguardo de un radio de 50 metros a la baliza.»."
+        },
+        {
+          "numero": 13,
+          "bloque": "Balizamiento",
+          "enunciado": "De quin color és el llum de la marca cardinal del quadrant NE-SE? / ¿De qué color es la luz de la marca cardinal del cuadrante NE-SE?",
+          "opciones": [
+            "Blanc. / Blanca.",
+            "Negre / Negra.",
+            "Groc. / Amarilla.",
+            "Verd. / Verde."
+          ],
+          "pagina": 5,
+          "id": "per-gencat-2026-07-b0726pee-1-13",
+          "respuesta_correcta": 0,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción A, «Blanc. / Blanca.»."
+        },
+        {
+          "numero": 14,
+          "bloque": "Balizamiento",
+          "enunciado": "Quina marca de cap del sistema cardinal ens indica “aigües navegables al quadrant NE-SE”? / ¿Qué marca de tope del sistema cardinal nos indica “aguas navegables en el NE-SE”?",
+          "opciones": [
+            "Dos cons amb els vèrtexs cap avall. / Dos conos con los vértices hacia abajo.",
+            "Dos cons amb els vèrtexs oposats. / Dos conos con los vértices opuestos.",
+            "Dos cons amb els vèrtexs cap amunt. / Dos conos con los vértices hacia arriba.",
+            "Dos cons oposats per les seves bases. / Dos conos opuestos por sus bases."
+          ],
+          "pagina": 5,
+          "id": "per-gencat-2026-07-b0726pee-1-14",
+          "respuesta_correcta": 3,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción D, «Dos cons oposats per les seves bases. / Dos conos opuestos por sus bases.»."
+        },
+        {
+          "numero": 15,
+          "bloque": "Balizamiento",
+          "enunciado": "Què ens indica la balisa de franges vermelles i blanques verticals amb una esfera vermella de marca de cap? /¿Qué nos indica la baliza de franjas rojas y blancas verticales con una esfera roja de marca de tope?",
+          "opciones": [
+            "Un perill nou. / Un peligro nuevo.",
+            "Un perill aïllat. / Un peligro aislado.",
+            "Aigües navegables al voltant de la balisa. / Aguas navegables alrededor de la baliza.",
+            "Balisa on puc amarrar-me. / Baliza donde puedo amarrarme."
+          ],
+          "pagina": 6,
+          "id": "per-gencat-2026-07-b0726pee-1-15",
+          "respuesta_correcta": 2,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción C, «Aigües navegables al voltant de la balisa. / Aguas navegables alrededor de la baliza.»."
+        },
+        {
+          "numero": 16,
+          "bloque": "Balizamiento",
+          "enunciado": "On es troba el perill respecte d’una marca cardinal Nord? / ¿Dónde se encuentra el peligro respecto de una marca cardinal Norte?",
+          "opciones": [
+            "Al nord de la marca. / Al norte de la marca.",
+            "Al sud de la marca. / Al sur de la marca.",
+            "A l’est de la marca. / Al este de la marca.",
+            "A l’oest de la marca. / Al oeste de la marca."
+          ],
+          "pagina": 6,
+          "id": "per-gencat-2026-07-b0726pee-1-16",
+          "respuesta_correcta": 1,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción B, «Al sud de la marca. / Al sur de la marca.»."
+        },
+        {
+          "numero": 17,
+          "bloque": "Balizamiento",
+          "enunciado": "Entrant a un port situat a la regió A, observem per la proa una balisa que té un con verd com a marca de topall. Per quin costat la passem per entrar a port? / Entrando a un puerto situado en la región A, observamos por la proa una baliza que tiene un cono verde como marca de tope. ¿Por qué lado la pasamos para entrar a puerto?",
+          "opciones": [
+            "La deixarem pel nostre estribord. / La dejaremos a nuestro estribor.",
+            "La deixarem pel nostre babord. / La dejaremos por nuestro babor.",
+            "La deixarem pel nostre babor o estribord indistintament. / La dejaremos por nuestro babor o estribor indistintamente",
+            "Aquesta marca està indicant que no està permesa l’entrada a port / Esta marca indica que no está permitida la entrada a puerto."
+          ],
+          "pagina": 6,
+          "id": "per-gencat-2026-07-b0726pee-1-17",
+          "respuesta_correcta": 0,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción A, «La deixarem pel nostre estribord. / La dejaremos a nuestro estribor.»."
+        },
+        {
+          "numero": 18,
+          "bloque": "RIPA",
+          "enunciado": "Quin tipus de vigilància hem d’efectuar quan estem fondejats amb boira, segons el RIPA? / ¿Qué tipo de vigilancia debemos de efectuar cuando estamos fondeados con niebla, según el RIPA?",
+          "opciones": [
+            "Només farem atenció de la pantalla del radar. / Solo prestaremos atención a la pantalla del radar.",
+            "Visual i auditiva. / Visual y auditiva.",
+            "Només auditiva. / Solo auditiva.",
+            "No fa falta efectuar cap tipus de vigilància. / No hace falta efectuar ningún tipo de vigilancia."
+          ],
+          "pagina": 6,
+          "id": "per-gencat-2026-07-b0726pee-1-18",
+          "respuesta_correcta": 1,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción B, «Visual i auditiva. / Visual y auditiva.»."
+        },
+        {
+          "numero": 19,
+          "bloque": "RIPA",
+          "enunciado": "A i B representen dues embarcacions de propulsió mecànica en una situació d’encreuament amb risc d’abordatge. Quina maniobra, d’acord amb el RIPA, farà l’embarcació A? / A y B representan dos embarcaciones de propulsión mecánica en una situación de cruce con riesgo de abordaje. ¿Qué maniobra, de acuerdo con el RIPA, hará la embarcación A?",
+          "opciones": [
+            "Mantindrà el seu rumb i la seva velocitat. / Mantendrá su rumbo y su velocidad.",
+            "Només maniobrarà quan B sigui un vaixell de vela. / Solo maniobrará cuando B sea un barco de vela.",
+            "Emetrà cinc xiulades curtes per cridar l’atenció de B. / Emitirá cinco pitadas cortas para llamar la atención de B.",
+            "Es mantindrà apartada de la derrota de B. / Se mantendrá apartada de la derrota de B."
+          ],
+          "pagina": 7,
+          "id": "per-gencat-2026-07-b0726pee-1-19",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción D, «Es mantindrà apartada de la derrota de B. / Se mantendrá apartada de la derrota de B.»."
+        },
+        {
+          "numero": 20,
+          "bloque": "RIPA",
+          "enunciado": "A i B representen dues embarcacions de propulsió mecànica en navegació. Com es considera segons el RIPA la situació que apareix en el dibuix? / A y B representan dos embarcaciones de propulsión mecánica en navegación. ¿Cómo se considera según el RIPA la situación que aparece en el dibujo?",
+          "opciones": [
+            "De rumbs enfrontats. / De vuelta encontrada.",
+            "Embarcació que abasta. / Embarcación que alcanza.",
+            "Embarcació que segueix a rumb. / Embarcación que sigue a rumbo.",
+            "Situació d’encreuament. / Situación de cruce."
+          ],
+          "pagina": 7,
+          "id": "per-gencat-2026-07-b0726pee-1-20",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción D, «Situació d’encreuament. / Situación de cruce.»."
+        },
+        {
+          "numero": 21,
+          "bloque": "RIPA",
+          "enunciado": "Què significa dins un pas o canal angost dues xiulades llargues seguides d’una curta? / ¿Qué significa dentro de un paso o canal angosto dos pitadas largas seguidas de una corta?",
+          "opciones": [
+            "Pretenc abastar-lo per la seva banda d’estribord. / Pretendo alcanzarle por su banda de estribor.",
+            "Caic a babord. / Caigo a babor.",
+            "Expressa conformitat en l’avançament / Expresa conformidad con el adelantamiento.",
+            "Mantinc rumb i la velocitat. / Mantengo rumbo y velocidad."
+          ],
+          "pagina": 7,
+          "id": "per-gencat-2026-07-b0726pee-1-21",
+          "respuesta_correcta": 0,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción A, «Pretenc abastar-lo per la seva banda d’estribord. / Pretendo alcanzarle por su banda de estribor.»."
+        },
+        {
+          "numero": 22,
+          "bloque": "RIPA",
+          "enunciado": "Navegant en un vaixell de propulsió mecànica se’ns apropa pel costat de babord, amb risc d’abordatge, un vaixell que exhibeix únicament la marca del dibuix. Qui haurà de maniobrar? / Navegando en un buque de propulsión mecánica se nos acerca por el costado de babor, con riesgo de abordaje, un buque que exhibe únicamente la marca del dibujo. ¿Quién deberá maniobrar?",
+          "opciones": [
+            "Nosaltres, ja que l’altre és un vaixell remolcant. / Nosotros, ya que el otro es un buque remolcando.",
+            "Nosaltres, ja que l’altre és de capacitat de maniobra restringida. / Nosotros ya que el otro es de capacidad de maniobra restringida.",
+            "Nosaltres, ja que l’altre és un vaixell dedicat a la pesca d’arrossegament. / Nosotros, porque el otro es un buque dedicado a la pesca de arrastre.",
+            "El vaixell que porta la marca, perquè ens creua per babord. / El buque que lleva la marca, porque nos cruza por babor."
+          ],
+          "pagina": 8,
+          "id": "per-gencat-2026-07-b0726pee-1-22",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción D, «El vaixell que porta la marca, perquè ens creua per babord. / El buque que lleva la marca, porque nos cruza por babor.»."
+        },
+        {
+          "numero": 23,
+          "bloque": "RIPA",
+          "enunciado": "Com anomena el RIPA a el vaixell que, per qualsevol circumstància excepcional, és incapaç de maniobrar en la forma exigida pel Reglament i que, per tant, no pot apartar-se de la derrota d’un altre vaixell? / ¿Cómo denomina el RIPA a todo buque que, por cualquier circunstancia excepcional, es incapaz de maniobrar en la forma exigida por el Reglamento y, por tanto, no puede apartarse de la derrota de otro buque?",
+          "opciones": [
+            "Vaixell de propulsió mecànica. / Buque de propulsión mecánica.",
+            "Vaixell sense govern. / Buque sin gobierno.",
+            "Vaixell restringit pel seu calat. / Buque restringido por su calado.",
+            "Vaixell amb capacitat de maniobra restringida. / Buque con capacidad de maniobra restringida."
+          ],
+          "pagina": 8,
+          "id": "per-gencat-2026-07-b0726pee-1-23",
+          "respuesta_correcta": 1,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción B, «Vaixell sense govern. / Buque sin gobierno.»."
+        },
+        {
+          "numero": 24,
+          "bloque": "RIPA",
+          "enunciado": "Què han de fer els vaixells de vela respecte dels vaixells que només puguin navegar amb seguretat dins d’un pas o canal angost? / ¿Qué deberán hacer los buques de vela respecto a los buques que solo puedan navegar con seguridad dentro de un paso o canal angosto?",
+          "opciones": [
+            "No destorbar-los el trànsit. / No estorbar su tránsito.",
+            "Abastar-los sempre pel seu babord. / Alcanzarlos siempre por su babor.",
+            "Abastar-los sempre per les aigües de menys profunditat. / Alcanzarlos siempre por las aguas de menor sonda.",
+            "No abastar-los dins del pas o canal. / No alcanzarlos dentro del paso o canal."
+          ],
+          "pagina": 8,
+          "id": "per-gencat-2026-07-b0726pee-1-24",
+          "respuesta_correcta": 0,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción A, «No destorbar-los el trànsit. / No estorbar su tránsito.»."
+        },
+        {
+          "numero": 25,
+          "bloque": "RIPA",
+          "enunciado": "Què ens indica una embarcació que porta hissada una reproducció en material rígid de la bandera «A» del Codi internacional de senyals? / ¿Qué nos indica una embarcación que lleva izada una reproducción en material rígido de la bandera «A» del Código Internacional de Señales?",
+          "opciones": [
+            "Que és una embarcació fondejada. / Que es una embarcación fondeada.",
+            "Que és una embarcació embarrancada. / Que es una embarcación varada.",
+            "Que és un vaixell restringit pel seu calat. / Que es un buque restringido por su calado.",
+            "Que és una embarcació dedicada a operacions de busseig. / Que es una embarcación dedicada a operaciones de buceo."
+          ],
+          "pagina": 9,
+          "id": "per-gencat-2026-07-b0726pee-1-25",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción D, «Que és una embarcació dedicada a operacions de busseig. / Que es una embarcación dedicada a operaciones de buceo.»."
+        },
+        {
+          "numero": 26,
+          "bloque": "RIPA",
+          "enunciado": "Què ens està indicant un vaixell mercant quan, a l’interior d’un port, emet dues xiulades curtes? / ¿Qué nos está indicando un buque mercante cuando, en el interior de un puerto, emite dos pitadas cortas?",
+          "opciones": [
+            "Que està fent enrere. / Que está dando atrás.",
+            "Que cau a estribord. / Que cae a estribor.",
+            "Que està fent avant. / Que está dando avante.",
+            "Que cau a babord. / Que cae a babor."
+          ],
+          "pagina": 9,
+          "id": "per-gencat-2026-07-b0726pee-1-26",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción D, «Que cau a babord. / Que cae a babor.»."
+        },
+        {
+          "numero": 27,
+          "bloque": "RIPA",
+          "enunciado": "Com s’ha de dur a terme la maniobra que s’efectua per tal d’evitar un abordatge? / ¿Cómo debe llevarse a cabo una maniobra efectuada para evitar un abordaje?",
+          "opciones": [
+            "Amb petits canvis de rumb. / Con pequeños cambios de rumbo.",
+            "Amb petits canvis de velocitat. / Con pequeños cambios de velocidad.",
+            "De forma clara i amb antelació. / De forma clara y con antelación.",
+            "Amb la velocitat de maniobra. / Con la velocidad de maniobra."
+          ],
+          "pagina": 9,
+          "id": "per-gencat-2026-07-b0726pee-1-27",
+          "respuesta_correcta": 2,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción C, «De forma clara i amb antelació. / De forma clara y con antelación.»."
+        },
+        {
+          "numero": 28,
+          "bloque": "Maniobra y navegación",
+          "enunciado": "Quines són les fases de la corba d’evolució? / ¿Cuáles son las fases de la curva de evolución?",
+          "opciones": [
+            "Cueig de la popa, uniforme i trasllat. / Rabeo de la popa, uniforme y traslado.",
+            "De maniobra, uniforme i cueig de la popa. / De maniobra, uniforme y rabeo de la popa.",
+            "De maniobra, variable i uniforme. / De maniobra, variable y uniforme.",
+            "De maniobra, variable i avançament. / De maniobra, variable y avance."
+          ],
+          "pagina": 10,
+          "id": "per-gencat-2026-07-b0726pee-1-28",
+          "respuesta_correcta": 2,
+          "explicacion": "Anticipa qué movimiento producirá la fuerza aplicada al casco. La plantilla señala la opción C, «De maniobra, variable i uniforme. / De maniobra, variable y uniforme.»."
+        },
+        {
+          "numero": 29,
+          "bloque": "Maniobra y navegación",
+          "enunciado": "Una embarcació, parada i sense arrencada, disposa d’una hèlice que gira a la dreta en màquina enrere. Cap a quina banda caurà la popa si donem enrere en una maniobra amb el timó a la via? / Una embarcación, parada y sin arrancada, dispone de una hélice que gira a la derecha en máquina atrás. ¿Hacia qué banda caerá la popa si damos atrás en una maniobra con el timón a la vía?",
+          "opciones": [
+            "A babord. / A babor.",
+            "A estribord. / A estribor.",
+            "El gir de l’hèlice no provoca cap efecte. / El giro de la hélice no provoca ningún efecto.",
+            "Al posar el timó al mig, no caurà cap a cap banda. / Al poner el timón a la vía, no caerá hacia ninguna banda."
+          ],
+          "pagina": 10,
+          "id": "per-gencat-2026-07-b0726pee-1-29",
+          "respuesta_correcta": 1,
+          "explicacion": "Anticipa qué movimiento producirá la fuerza aplicada al casco. La plantilla señala la opción B, «A estribord. / A estribor.»."
+        },
+        {
+          "numero": 30,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "Quan ha de donar-se l’ordre d’abandonament del vaixell? / ¿Cuándo debe darse la orden de abandono del buque?",
+          "opciones": [
+            "Després de comprovar que cap tripulant ha sofert danys. / Después de comprobar que ningún tripulante ha sufrido daños.",
+            "Quan tothom es trobi a bord del bot salvavides. / Cuando todo el mundo se halle a bordo del bote salvavidas.",
+            "Quan hàgim comprovat que és impossible arrencar el motor. / Cuando hayamos comprobado que es imposible arrancar el motor.",
+            "Quan aquest ofereixi menys garantia de protecció que qualsevol altre mitjà de supervivència. / Cuando este ofrezca menos garantía de protección que cualquier otro medio de supervivencia."
+          ],
+          "pagina": 10,
+          "id": "per-gencat-2026-07-b0726pee-1-30",
+          "respuesta_correcta": 3,
+          "explicacion": "Fíjate en el peligro concreto y en si se pide la actuación correcta o la incorrecta. La plantilla señala la opción D, «Quan aquest ofereixi menys garantia de protecció que qualsevol altre mitjà de supervivència. / Cuando este ofrezca menos garantía de protección que cualquier otro medio de supervivencia.»."
+        },
+        {
+          "numero": 31,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "Quins procediments bàsics cal seguir en la lluita contra incendis? / ¿Qué procedimientos básicos se deben seguir en la lucha contra incendios?",
+          "opciones": [
+            "Refredament, localització i sufocació. / Enfriamiento, localización y sofocación",
+            "Localització, confinament i extinció. / Localización, confinamiento y extinción.",
+            "Sufocació, confinament i refredament. / Sofocación, confinamiento y enfriamiento.",
+            "Extinció, refredament i localització. / Extinción, enfriamiento y localización."
+          ],
+          "pagina": 11,
+          "id": "per-gencat-2026-07-b0726pee-1-31",
+          "respuesta_correcta": 1,
+          "explicacion": "Fíjate en el peligro concreto y en si se pide la actuación correcta o la incorrecta. La plantilla señala la opción B, «Localització, confinament i extinció. / Localización, confinamiento y extinción.»."
+        },
+        {
+          "numero": 32,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "¿Quina mesura de prevenció, entre d’altres, hem de tenir amb les aixetes de fons per mantenir-les operatives? / ¿Qué medida de prevención, entre otras, debemos tener con los grifos de fondo para mantenerlos operativos?",
+          "opciones": [
+            "Deixar-les sempre obertes. / Dejarlos siempre abiertos.",
+            "No tancar-les mai del tot. / No cerrarlos nunca del todo.",
+            "Obrir-les i tancar-les freqüentment. / Abrirlos y cerrarlos frecuentemente.",
+            "Les aixetes de fons només es poden moure en presència del perit de la Inspecció Marítima. / Los grifos de fondo solo se pueden mover en presencia del perito de la Inspección Marítima."
+          ],
+          "pagina": 11,
+          "id": "per-gencat-2026-07-b0726pee-1-32",
+          "respuesta_correcta": 2,
+          "explicacion": "Fíjate en el peligro concreto y en si se pide la actuación correcta o la incorrecta. La plantilla señala la opción C, «Obrir-les i tancar-les freqüentment. / Abrirlos y cerrarlos frecuentemente.»."
+        },
+        {
+          "numero": 33,
+          "bloque": "Meteorología",
+          "enunciado": "Què interpretem observant un mapa meteorològic d’una zona marítima on les isòbares estan molt juntes? / ¿Qué interpretamos observando un mapa meteorológico de una zona marítima donde las isobaras están muy juntas?",
+          "opciones": [
+            "Que pujarà la temperatura. / Que subirá la temperatura.",
+            "Que hi ha un anticicló. / Que hay un anticiclón.",
+            "Que el vent caurà. / Que el viento caerá.",
+            "Que en aquesta zona hi ha un vent fort. / Que en esta zona hay un viento fuerte."
+          ],
+          "pagina": 11,
+          "id": "per-gencat-2026-07-b0726pee-1-33",
+          "respuesta_correcta": 3,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción D, «Que en aquesta zona hi ha un vent fort. / Que en esta zona hay un viento fuerte.»."
+        },
+        {
+          "numero": 34,
+          "bloque": "Meteorología",
+          "enunciado": "Què és una borrasca? / ¿Qué es una borrasca?",
+          "opciones": [
+            "Una àrea de baixes pressions./ Un área de bajas presiones.",
+            "Una àrea de altes pressions./ Un área de altas presiones.",
+            "Una àrea on les isòbares estan molt separades. / Un área donde las isóbaras están muy separadas.",
+            "Una àrea de gran extensió, on no hi ha vent./ Un área de gran extensión, donde no hay viento"
+          ],
+          "pagina": 11,
+          "id": "per-gencat-2026-07-b0726pee-1-34",
+          "respuesta_correcta": 0,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción A, «Una àrea de baixes pressions./ Un área de bajas presiones.»."
+        },
+        {
+          "numero": 35,
+          "bloque": "Meteorología",
+          "enunciado": "Quan i cap a quina direcció bufa el terral? / ¿Cuándo y en qué dirección sopla el terral?",
+          "opciones": [
+            "Durant la nit i de terra cap a la mar. / Durante la noche y de tierra hacia la mar.",
+            "Durant la nit i de la mar cap a terra. / Durante la noche y de la mar hacia tierra.",
+            "Durant el dia i de la mar cap a terra. / Durante el día y de la mar hacia tierra.",
+            "Durant el dia i de terra cap a la mar. / Durante el día y de tierra hacia la mar."
+          ],
+          "pagina": 12,
+          "id": "per-gencat-2026-07-b0726pee-1-35",
+          "respuesta_correcta": 0,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción A, «Durant la nit i de terra cap a la mar. / Durante la noche y de tierra hacia la mar.»."
+        },
+        {
+          "numero": 36,
+          "bloque": "Meteorología",
+          "enunciado": "Amb quins instruments podrem conèixer la direcció i sentit del vent? / ¿Con qué instrumentos podemos conocer la dirección y sentido del viento?",
+          "opciones": [
+            "Amb l’anemòmetre / Con el anemómetro",
+            "Amb el penell i el catavents / Con la veleta y el catavientos",
+            "Amb el baròmetre / Con el barómetro",
+            "Amb la corredora de barqueta / Con la corredera de barquilla"
+          ],
+          "pagina": 12,
+          "id": "per-gencat-2026-07-b0726pee-1-36",
+          "respuesta_correcta": 1,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción B, «Amb el penell i el catavents / Con la veleta y el catavientos»."
+        },
+        {
+          "numero": 37,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Què és l’arc de meridià comprés entre l’Equador i el lloc on ens trobem? / ¿Qué es el arco de meridiano comprendido entre el Ecuador y el punto dónde nos encontramos?",
+          "opciones": [
+            "Un paral·lel / Un paralelo",
+            "La Longitud del lloc / La Longitud del lugar",
+            "La latitud del lloc/ La latitud del lugar",
+            "La diferència de Longitud i latitud / La diferencia de Longitud y latitud."
+          ],
+          "pagina": 12,
+          "id": "per-gencat-2026-07-b0726pee-1-37",
+          "respuesta_correcta": 2,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción C, «La latitud del lloc/ La latitud del lugar»."
+        },
+        {
+          "numero": 38,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Quina declinació magnètica tindrem l’any 2026 si la declinació magnètica que figura a la carta és 2º 50’ W per l’any 2014 i la variació anual és 7’E? / ¿Qué declinación magnética tendremos el año 2026 si la declinación que figura en la carta es 2º 50’W para el año 2014 y la variación anual es 7’E?",
+          "opciones": [
+            "1º 24' W",
+            "1º 43' W",
+            "1º 26’ W",
+            "1,43º E"
+          ],
+          "pagina": 12,
+          "id": "per-gencat-2026-07-b0726pee-1-38",
+          "respuesta_correcta": 2,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción C, «1º 26’ W»."
+        },
+        {
+          "numero": 39,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "A quin rumb circular correspon el rumb quadrantal N24W? / ¿A qué rumbo circular corresponde el rumbo cuadrantal N24W?",
+          "opciones": [
+            "24º",
+            "204º",
+            "276º",
+            "336º"
+          ],
+          "pagina": 13,
+          "id": "per-gencat-2026-07-b0726pee-1-39",
+          "respuesta_correcta": 3,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción D, «336º»."
+        },
+        {
+          "numero": 40,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Durant la navegació, ¿quan canvia el valor del desviament? / Durante la navegación, ¿cuándo cambia el valor del desvío?",
+          "opciones": [
+            "Quan es canvia el rumb. / Cuando se cambia el rumbo.",
+            "Quan canvia la pressió atmosfèrica. / Cuando cambia la presión atmosférica.",
+            "Quan es canvia la velocitat. / Cuando se cambia la velocidad.",
+            "Mai. / Nunca."
+          ],
+          "pagina": 13,
+          "id": "per-gencat-2026-07-b0726pee-1-40",
+          "respuesta_correcta": 0,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción A, «Quan es canvia el rumb. / Cuando se cambia el rumbo.»."
+        },
+        {
+          "numero": 41,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Com s’anomena l’angle que formen les direccions del nord vertader i del nord magnètic? / ¿Cómo se llama el ángulo que forman las direcciones del norte verdadero y del norte magnético?",
+          "opciones": [
+            "Desviament. / Desvío.",
+            "Declinació magnètica. / Declinación magnética.",
+            "Correcció total. / Corrección total.",
+            "Marcació. / Marcación."
+          ],
+          "pagina": 13,
+          "id": "per-gencat-2026-07-b0726pee-1-41",
+          "respuesta_correcta": 1,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción B, «Declinació magnètica. / Declinación magnética.»."
+        },
+        {
+          "numero": 42,
+          "bloque": "Carta náutica",
+          "enunciado": "El dia 18 de juliol de 2026 a bord de l’embarcació “ARREVEURE” ens trobem en la situació latitud = 35º 58,0' N – Longitud = 005º 45,0'W. Quin rumb d’agulla (Ra) haurem de posar, si volem passar a tres milles nàutiques de la marca cardinal d’Est, que es troba al sud del far de Barbate? Correcció total, CT= +7º, ¿El día 18 de julio, a bordo de la embarcación “HASTA LUEGO” nos encontramos en la situación latitud = 35º 58,0' N – Longitud = 005º 45,0' W. ¿Qué rumbo de aguja (Ra) deberemos poner, si queremos pasar a 3 millas náuticas de la marca cardinal Este que se encuentra al sur del faro de Barbate? Corrección total CT=+7º.",
+          "opciones": [
+            "Ra = 295º",
+            "Ra = 303º",
+            "Ra = 310º",
+            "Ra = 298º"
+          ],
+          "pagina": 14,
+          "id": "per-gencat-2026-07-b0726pee-1-42",
+          "respuesta_correcta": 1,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción B, «Ra = 303º»."
+        },
+        {
+          "numero": 43,
+          "bloque": "Carta náutica",
+          "enunciado": "El dia 10 de juliol de 2026, a HRB= 1517, estem navegant al rumb vertader (Rv) = 250º i veient el far de PUNTA CARNERO, prenem simultàniament distància a aquest far (d) = 3,2 milles i distància al far de PUNTA EUROPA (d) = 6 milles nàutiques. Quina serà la nostra situació a HRB=1517? El día 10 de julio de 2026, a HRB= 1517, estamos navegando al rumbo verdadero (Rv) = 250º y viendo el faro de PUNTA CARNERO, tomamos simultáneamente distancia a este faro, (d) = 3,2 millas y distancia al faro de PUNTA EUROPA (d) = 6 millas náuticas. ¿Cuál será nuestra situación a HRB= 1517?",
+          "opciones": [
+            "l = 36º 01,8’ N – L = 005º 27,2' W",
+            "l = 36º 01,6’ N – L = 005º 24,6' W",
+            "l = 36º 02,2’ N – L = 005º 25,6' W",
+            "l = 36º 01,6’ N – L = 005º 29,6' W"
+          ],
+          "pagina": 15,
+          "id": "per-gencat-2026-07-b0726pee-1-43",
+          "respuesta_correcta": 1,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción B, «l = 36º 01,6’ N – L = 005º 24,6' W»."
+        },
+        {
+          "numero": 44,
+          "bloque": "Carta náutica",
+          "enunciado": "El dia 10 de juliol de 2026 a bord de l’embarcació “THE LAST” estem navegant al rumb d’agulla Ra=295º. Prenem demora d’agulla del far del Cap Trafalgar Da=319º alhora que ens trobem en la oposició dels fars de Punta Gracia i Cap Espartel. Quina situació obtindrem (latitud – Longitud)? Desviament per a aquest rumb ∆=+3,5º. Declinació magnètica= - 0,5º El día 10 de julio de 2026 a bordo de la embarcación “THE LAST” estamos navegando al rumbo de aguja Ra= 295º. Tomamos demora de aguja del faro del Cabo Trafalgar Da=319º a la vez que nos encontramos en la oposición de los faros de Punta Gracia y Cabo Espartel. ¿Qué situación obtendremos (latitud – Longitud)? Desvío para este rumbo ∆=+3,5º. Variación local= - 0,5º",
+          "opciones": [
+            "l = 36º 02,8’ N – L = 005º 57,0’ W",
+            "l = 36º 00,8’ N – L = 005º 57,0’ W",
+            "l = 35º 59,8’ N – L = 005º 50,8’ W",
+            "l = 36º 00,8’ N – L = 005º 03,0’ W"
+          ],
+          "pagina": 16,
+          "id": "per-gencat-2026-07-b0726pee-1-44",
+          "respuesta_correcta": 2,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción C, «l = 35º 59,8’ N – L = 005º 50,8’ W»."
+        },
+        {
+          "numero": 45,
+          "bloque": "Carta náutica",
+          "enunciado": "¿Quina és la distància navegada si, navegant al rumb vertader (Rv) = 270º, hem passat del meridià 005º 31,0' W al meridià 005º 44,0’ W? ¿Cuál es la distancia navegada si, navegando al rumbo verdadero (Rv) = 270º, hemos pasado del meridiano 005º 31,0' W al meridiano 005º 44,0’ W?",
+          "opciones": [
+            "d = 11,4’ Mn",
+            "d = 10,6’ Mn",
+            "d = 13,0’ Mn",
+            "d = 14,6’ Mn"
+          ],
+          "pagina": 17,
+          "id": "per-gencat-2026-07-b0726pee-1-45",
+          "respuesta_correcta": 1,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción B, «d = 10,6’ Mn»."
+        }
+      ],
+      "fuente": {
+        "organismo": "Cataluña",
+        "cuadernillo": "https://agricultura.gencat.cat/web/.content/10-nautica-busseig/nautica-esbarjo/noticies/2026-07-convocatoria/questionari-B0726PEE-1.pdf",
+        "plantilla": "https://agricultura.gencat.cat/web/.content/10-nautica-busseig/nautica-esbarjo/noticies/2026-07-convocatoria/solucions-B0726PEE-1.pdf",
+        "consulta": "2026-12-07",
+        "provisional": true,
+        "atribucion": "Enunciados, opciones y respuestas procedentes de la convocatoria. Explicaciones didácticas de la plataforma."
+      }
+    },
+    {
+      "id": "per-gencat-2026-07-b0726pee-2",
+      "titulo": "PER · Cataluña · 2026-07 · Modelo B0726PEE-2",
+      "modalidad": "PER completo",
+      "convocatoria": "2026-07",
+      "lugar": "Cataluña",
+      "modelo": "B0726PEE-2",
+      "duracion_minutos": 90,
+      "preguntas": [
+        {
+          "numero": 1,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "Com s’anomena la diferència entre els calats de popa i proa? / ¿Cómo se denomina la diferencia entre los calados de popa y proa?",
+          "opciones": [
+            "Rufa. / Arrufo.",
+            "Calat mitjà / Calado medio",
+            "Alteració. / Alteración",
+            "Assentament /Asiento"
+          ],
+          "pagina": 1,
+          "id": "per-gencat-2026-07-b0726pee-2-01",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción D, «Assentament /Asiento»."
+        },
+        {
+          "numero": 2,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "Com s’anomenen les vàlvules fixades al buc, que permeten o tallen els pas de l’aigua de mar per a la refrigeració i serveis? / ¿Cómo se llaman las válvulas fijadas al casco que permiten o cortan el paso de agua de mar para la refrigeración y los servicios?",
+          "opciones": [
+            "D’estanquitat. / De estanqueidad.",
+            "De seguretat. / De seguridad.",
+            "De fons. / De fondo.",
+            "De desguàs. / De desagüe."
+          ],
+          "pagina": 1,
+          "id": "per-gencat-2026-07-b0726pee-2-02",
+          "respuesta_correcta": 2,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción C, «De fons. / De fondo.»."
+        },
+        {
+          "numero": 3,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "Per a què serveix l’embragament del molinet? / ¿Para qué sirve el embrague del molinete?",
+          "opciones": [
+            "Per a bloquejar el barbotí. / Para bloquear el barbotén.",
+            "Per acoblar o desacoblar el barbotí a l’eix motor. / Para acoplar o desacoplar el barbotén al eje motor.",
+            "Per evitar la pèrdua de l’ancora. / Para evitar la pérdida del ancla.",
+            "Per frenar l’ancora en la maniobra de fondeig. / Para frenar el ancla en la maniobra de fondeo."
+          ],
+          "pagina": 2,
+          "id": "per-gencat-2026-07-b0726pee-2-03",
+          "respuesta_correcta": 1,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción B, «Per acoblar o desacoblar el barbotí a l’eix motor. / Para acoplar o desacoplar el barbotén al eje motor.»."
+        },
+        {
+          "numero": 4,
+          "bloque": "Nomenclatura náutica",
+          "enunciado": "Com s’anomena la peça d’acer o fusta que prolonga la quilla en direcció vertical o inclinada per la seva part de proa? / ¿Cómo se llama la pieza de acero o de madera que prolonga la quilla en dirección vertical o inclinada por su parte de proa?",
+          "opciones": [
+            "Trancanell. / Trancanil.",
+            "Codast. / Codaste.",
+            "Orsa. / Orza.",
+            "Roda. / Roda. UT2 Elementos de amarre y fondeo (5-6)"
+          ],
+          "pagina": 2,
+          "id": "per-gencat-2026-07-b0726pee-2-04",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la pieza o el movimiento descrito y sitúalo en el barco. La plantilla señala la opción D, «Roda. / Roda. UT2 Elementos de amarre y fondeo (5-6)»."
+        },
+        {
+          "numero": 5,
+          "bloque": "Elementos de amarre y fondeo",
+          "enunciado": "Com s’anomena la peça que es mostra en el dibuix? / ¿Cómo se llama la pieza que se muestra en el dibujo?",
+          "opciones": [
+            "Norai. / Noray.",
+            "Bita. / Bita.",
+            "Bol·lard. / Bolardo.",
+            "Cornamusa. / Cornamusa"
+          ],
+          "pagina": 2,
+          "id": "per-gencat-2026-07-b0726pee-2-05",
+          "respuesta_correcta": 3,
+          "explicacion": "Distingue la parte del aparejo, la maniobra y el efecto que se pregunta. La plantilla señala la opción D, «Cornamusa. / Cornamusa»."
+        },
+        {
+          "numero": 6,
+          "bloque": "Elementos de amarre y fondeo",
+          "enunciado": "Com s’anomena el nus que es mostra al dibuix? /¿Cómo se denomina el nudo que se muestra en el dibujo?",
+          "opciones": [
+            "Volta de ruixó. / Vuelta de rezón.",
+            "Nus de pardal. / Ballestrinque.",
+            "Pla. / Llano.",
+            "As de guia. / As de guía."
+          ],
+          "pagina": 2,
+          "id": "per-gencat-2026-07-b0726pee-2-06",
+          "respuesta_correcta": 0,
+          "explicacion": "Distingue la parte del aparejo, la maniobra y el efecto que se pregunta. La plantilla señala la opción A, «Volta de ruixó. / Vuelta de rezón.»."
+        },
+        {
+          "numero": 7,
+          "bloque": "Seguridad",
+          "enunciado": "Com s’anomena el dispositiu que permet l’alliberament automàtic del rai salvavides en cas d’enfonsament de l’embarcació? / ¿Cómo se llama el mecanismo que permite la liberación automática de la balsa salvavidas en caso de hundimiento de la embarcación?",
+          "opciones": [
+            "Cap d’amarrament./ Cabo de amarre",
+            "Cap disparador / Cabo disparador",
+            "Ganxo automàtic./ Gancho automático",
+            "Safa hidrostàtica / Zafa hidrostática"
+          ],
+          "pagina": 3,
+          "id": "per-gencat-2026-07-b0726pee-2-07",
+          "respuesta_correcta": 3,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción D, «Safa hidrostàtica / Zafa hidrostática»."
+        },
+        {
+          "numero": 8,
+          "bloque": "Seguridad",
+          "enunciado": "Per a què serveix la funció MOB (man over board) del GPS? / ¿Para qué sirve la función MOB (man over board) del GPS?",
+          "opciones": [
+            "Marcar el vaixells que operen a la nostra zona de navegació. / Marcar los barcos que operan en nuestra zona de navegación.",
+            "Emmagatzemar la trajectòria navegada pel vaixell. / Almacenar la trayectoria navegada por el barco.",
+            "Emmagatzemar la posició i l’hora de l’embarcació. / Almacenar la posición y la hora de la embarcación.",
+            "Ens fa visibles als altres vaixells. / Nos hace visibles a los otros barcos."
+          ],
+          "pagina": 3,
+          "id": "per-gencat-2026-07-b0726pee-2-08",
+          "respuesta_correcta": 2,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción C, «Emmagatzemar la posició i l’hora de l’embarcació. / Almacenar la posición y la hora de la embarcación.»."
+        },
+        {
+          "numero": 9,
+          "bloque": "Seguridad",
+          "enunciado": "On s’han d’instal·lar els extintors portàtils? / ¿Dónde deben ir instalados los extintores portátiles?",
+          "opciones": [
+            "A prop d’un focus de foc. / Cerca de un foco de fuego.",
+            "En llocs de fàcil accés. / En lugares de fácil acceso.",
+            "Dins la cambra del motor. / Dentro de la cámara del motor.",
+            "En un lloc tancat per evitar els robatoris. / En un lugar cerrado para evitar los robos."
+          ],
+          "pagina": 3,
+          "id": "per-gencat-2026-07-b0726pee-2-09",
+          "respuesta_correcta": 1,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción B, «En llocs de fàcil accés. / En lugares de fácil acceso.»."
+        },
+        {
+          "numero": 10,
+          "bloque": "Seguridad",
+          "enunciado": "De quines formes ens podem connectar amb Salvament Marítim? ¿De qué formas nos podemos conectar con Salvamento Marítimo?",
+          "opciones": [
+            "Exclusivament per radio (Canal 16 VHF o canal 70 en LSD). / Exclusivamente por radio (Canal 16 VHF o canal 70 en LSD).",
+            "Només mitjançant radiobalises. / Solo mediante radiobalizas.",
+            "Sempre per telèfon mòbil al números 900 202 202 o 112./ Siempre por teléfono móvil a los números 900 202 202 o 112.",
+            "Per qualsevol d’aquest mitjans. / Por cualquiera de estos medios."
+          ],
+          "pagina": 3,
+          "id": "per-gencat-2026-07-b0726pee-2-10",
+          "respuesta_correcta": 3,
+          "explicacion": "Localiza el riesgo mencionado y la medida que la pregunta pide identificar. La plantilla señala la opción D, «Per qualsevol d’aquest mitjans. / Por cualquiera de estos medios.»."
+        },
+        {
+          "numero": 11,
+          "bloque": "Legislación",
+          "enunciado": "A quina distància de la terra més pròxima es pot efectuar la descàrrega d’aigües brutes si el vaixell disposa de l’equip adequat per esmicolar i desinfectar prèviament l’aigua? / ¿A qué distancia de la tierra más próxima se puede efectuar la descarga de aguas sucias si el buque dispone del equipo adecuado para desmenuzar y desinfectar previamente el agua?",
+          "opciones": [
+            "A partir de 3 milles nàutiques. / A partir de 3 millas náuticas.",
+            "A partir de 4 milles nàutiques. / A partir de 4 millas náuticas.",
+            "A partir de 12 milles nàutiques. / A partir de 12 millas náuticas.",
+            "Es pot fer la descàrrega a qualsevol distància de la costa si la velocitat del vaixell supera els 4 nusos. / Se puede efectuar la descarga a cualquier distancia de la costa si la velocidad del buque supera los 4 nudos."
+          ],
+          "pagina": 4,
+          "id": "per-gencat-2026-07-b0726pee-2-11",
+          "respuesta_correcta": 0,
+          "explicacion": "Comprueba la zona, el supuesto y las condiciones a las que se aplica la norma. La plantilla señala la opción A, «A partir de 3 milles nàutiques. / A partir de 3 millas náuticas.»."
+        },
+        {
+          "numero": 12,
+          "bloque": "Legislación",
+          "enunciado": "Com s’anomenen, d’acord amb el Conveni MARPOL, les aigües procedents de la tassa del vàter? / ¿Cómo se llaman, de acuerdo con el Convenio MARPOL, las aguas procedentes de la taza del inodoro?",
+          "opciones": [
+            "Aigües tòxiques. / Aguas tóxicas.",
+            "Aigües brutes. / Aguas sucias.",
+            "Aigües contaminants. / Aguas contaminantes.",
+            "Aigües residuals. / Aguas residuales."
+          ],
+          "pagina": 4,
+          "id": "per-gencat-2026-07-b0726pee-2-12",
+          "respuesta_correcta": 1,
+          "explicacion": "Comprueba la zona, el supuesto y las condiciones a las que se aplica la norma. La plantilla señala la opción B, «Aigües brutes. / Aguas sucias.»."
+        },
+        {
+          "numero": 13,
+          "bloque": "Balizamiento",
+          "enunciado": "Quina forma té i de quin color és la marca de cap de la boia del sistema lateral regió \"A\" que hem de deixar pel costat de babord en entrar a port? / ¿De qué forma y color es la marca de tope de la boya del sistema lateral región \"A\" que debemos dejar por el costado de babor al entrar a puerto?",
+          "opciones": [
+            "Cònica vermella. / Cónica roja.",
+            "Cilíndrica vermella. / Cilíndrica roja.",
+            "Cilíndrica verda. / Cilíndrica verde.",
+            "Cònica verda. / Cónica verde."
+          ],
+          "pagina": 4,
+          "id": "per-gencat-2026-07-b0726pee-2-13",
+          "respuesta_correcta": 1,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción B, «Cilíndrica vermella. / Cilíndrica roja.»."
+        },
+        {
+          "numero": 14,
+          "bloque": "Balizamiento",
+          "enunciado": "Quin és el ritme i el color de la llum de la marca de “perill aïllat”? / ¿Cuál es el ritmo y el color de la luz de la marca de “peligro aislado”?",
+          "opciones": [
+            "Grups de 2 llampades blanques. / Grupos de 2 destellos blancos.",
+            "Grups compostos de 2+1 llampades vermelles. / Grupos compuestos de 2+1 destellos rojos.",
+            "Grups de 2 llampades vermelles. / Grupos de 2 destellos rojos.",
+            "Grups compostos d’1+2 llampades blanques. / Grupos compuestos de 1+2 destellos blancos."
+          ],
+          "pagina": 5,
+          "id": "per-gencat-2026-07-b0726pee-2-14",
+          "respuesta_correcta": 0,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción A, «Grups de 2 llampades blanques. / Grupos de 2 destellos blancos.»."
+        },
+        {
+          "numero": 15,
+          "bloque": "Balizamiento",
+          "enunciado": "Què ens indica la balisa de franges vermelles i blanques verticals amb una esfera vermella de marca de cap? / ¿Qué nos indica la baliza de franjas rojas y blancas verticales con una esfera roja de tope?",
+          "opciones": [
+            "Un perill nou. / Un peligro nuevo.",
+            "Un perill aïllat. / Un peligro aislado.",
+            "Aigües navegables al voltant de la balisa. / Aguas navegables alrededor de la baliza.",
+            "Balisa on puc amarrar-me. / Baliza donde puedo amarrarme."
+          ],
+          "pagina": 5,
+          "id": "per-gencat-2026-07-b0726pee-2-15",
+          "respuesta_correcta": 2,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción C, «Aigües navegables al voltant de la balisa. / Aguas navegables alrededor de la baliza.»."
+        },
+        {
+          "numero": 16,
+          "bloque": "Balizamiento",
+          "enunciado": "On es troba el perill respecte d’una marca cardinal N? / ¿Dónde se encuentra el peligro respecto de una marca cardinal N?",
+          "opciones": [
+            "Al nord de la marca. / Al norte de la marca.",
+            "Al sud de la marca. / Al sur de la marca.",
+            "A l’est de la marca. / Al este de la marca.",
+            "A l’oest de la marca. / Al oeste de la marca."
+          ],
+          "pagina": 5,
+          "id": "per-gencat-2026-07-b0726pee-2-16",
+          "respuesta_correcta": 1,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción B, «Al sud de la marca. / Al sur de la marca.»."
+        },
+        {
+          "numero": 17,
+          "bloque": "Balizamiento",
+          "enunciado": "Entrant a un port situat a la regió A, observem per la proa una balisa que té un con verd com a marca de topall. Per quin costat la passem per entrar a port? / Entrando a un puerto situado en la región A, observamos por la proa una baliza que tiene un cono verde como marca de tope. ¿Por qué lado la pasamos para entrar a puerto?",
+          "opciones": [
+            "La deixarem pel nostre estribord. / La dejaremos a nuestro estribor.",
+            "La deixarem pel nostre babor. / La dejaremos por nuestro babor.",
+            "La deixarem pel nostre babor o estribord indistintament. / La dejaremos por nuestro babor o estribor indistintamente",
+            "Aquesta marca està indicant que no està permesa l’entrada a port / Esta marca indica que no está permitida la entrada a puerto."
+          ],
+          "pagina": 6,
+          "id": "per-gencat-2026-07-b0726pee-2-17",
+          "respuesta_correcta": 0,
+          "explicacion": "Relaciona la forma, el color y el ritmo de luz con el tipo de marca. La plantilla señala la opción A, «La deixarem pel nostre estribord. / La dejaremos a nuestro estribor.»."
+        },
+        {
+          "numero": 18,
+          "bloque": "RIPA",
+          "enunciado": "Entre dos vaixells de vela es produeix una situació d’abast, ¿quin dels dos haurà de maniobrar? / Entre dos buques de vela se produce una situación de alcance, ¿cuál de ellos deberá maniobrar?",
+          "opciones": [
+            "El que rebi el vent per babord. / El que reciba el viento por babor.",
+            "El que es trobi a sobrevent. / El que se encuentre a barlovento.",
+            "L'abastat. / El alcanzado.",
+            "El que abasta. / El que alcanza."
+          ],
+          "pagina": 6,
+          "id": "per-gencat-2026-07-b0726pee-2-18",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción D, «El que abasta. / El que alcanza.»."
+        },
+        {
+          "numero": 19,
+          "bloque": "RIPA",
+          "enunciado": "Segons el RIPA, qui pot quedar exempt de les conseqüències d’una negligència? / Según el RIPA, ¿quién puede quedar exento de las consecuencias de una negligencia?",
+          "opciones": [
+            "El capità, si compleix parcialment el reglament. / El capitán, si cumple parcialmente el reglamento.",
+            "El propietari del buc, però no la tripulació. / El propietario del buque, pero no la tripulación.",
+            "Ningú queda exempt per negligència en el compliment del reglament o de la pràctica marinera. / Nadie queda exento por negligencia en el cumplimiento del reglamento o de la práctica marinera.",
+            "Només queda exempt el buc que navega amb poca visibilitat. / Solo queda exento el buque que navega con poca visibilidad."
+          ],
+          "pagina": 6,
+          "id": "per-gencat-2026-07-b0726pee-2-19",
+          "respuesta_correcta": 2,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción C, «Ningú queda exempt per negligència en el compliment del reglament o de la pràctica marinera. / Nadie queda exento por negligencia en el cumplimiento del reglamento o de la práctica marinera.»."
+        },
+        {
+          "numero": 20,
+          "bloque": "RIPA",
+          "enunciado": "Quin tipus de vigilància hem d’efectuar quan estem fondejats, segons el RIPA? / ¿Qué tipo de vigilancia debemos de efectuar cuando estamos fondeados, según el RIPA?",
+          "opciones": [
+            "Visual i, en cas de boira, auditiva. / Visual y, en caso de niebla, auditiva.",
+            "Només visual. / Solo visual.",
+            "Visual i auditiva. / Visual y auditiva.",
+            "No fa falta efectuar cap tipus de vigilància. / No hace falta efectuar ningún tipo de vigilancia."
+          ],
+          "pagina": 7,
+          "id": "per-gencat-2026-07-b0726pee-2-20",
+          "respuesta_correcta": 2,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción C, «Visual i auditiva. / Visual y auditiva.»."
+        },
+        {
+          "numero": 21,
+          "bloque": "RIPA",
+          "enunciado": "Què ens indica un vaixell que porta hissada, a la part de proa, la marca que es mostra en el dibuix? / ¿Qué nos indica un buque que lleva izada, en la parte de proa, la marca que se muestra en el dibujo?",
+          "opciones": [
+            "Que és un vaixell sense govern i sense arrencada. / Que es un buque sin gobierno y sin arrancada.",
+            "Que és una embarcació embarrancada d’eslora inferior a 12 metres. / Que es una embarcación varada de eslora inferior a 12 metros.",
+            "Que és un vaixell fondejat. / Que es un buque fondeado.",
+            "Que és un vaixell amb pràctic/a a bord. / Que es un buque con practico a bordo."
+          ],
+          "pagina": 7,
+          "id": "per-gencat-2026-07-b0726pee-2-21",
+          "respuesta_correcta": 2,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción C, «Que és un vaixell fondejat. / Que es un buque fondeado.»."
+        },
+        {
+          "numero": 22,
+          "bloque": "RIPA",
+          "enunciado": "Quin tipus de vaixell porta hissada la marca del dibuix? / ¿Qué tipo de buque lleva izada la marca del dibujo?",
+          "opciones": [
+            "El dedicat a la pesca. / El dedicado a la pesca.",
+            "Amb capacitat de maniobra restringida. / Con capacidad de maniobra restringida.",
+            "El restringit pel seu calat. / El restringido por su calado.",
+            "El remolcador amb longitud de remolc superior a 200 m. / El remolcador con longitud de remolque superior a 200 m."
+          ],
+          "pagina": 7,
+          "id": "per-gencat-2026-07-b0726pee-2-22",
+          "respuesta_correcta": 0,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción A, «El dedicat a la pesca. / El dedicado a la pesca.»."
+        },
+        {
+          "numero": 23,
+          "bloque": "RIPA",
+          "enunciado": "Què ens està indicant un vaixell mercant quan a l’interior d’un port emet tres xiulades curtes? / ¿Qué nos está indicando un buque mercante cuando en el interior de un puerto emite tres pitadas cortas?",
+          "opciones": [
+            "Que està fent enrere. / Que está dando atrás.",
+            "Que cau a estribord. / Que cae a estribor.",
+            "Que està fent avant. / Que está dando avante.",
+            "Que cau a babord. / Que cae a babor."
+          ],
+          "pagina": 7,
+          "id": "per-gencat-2026-07-b0726pee-2-23",
+          "respuesta_correcta": 0,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción A, «Que està fent enrere. / Que está dando atrás.»."
+        },
+        {
+          "numero": 24,
+          "bloque": "RIPA",
+          "enunciado": "Navegant en un vaixell de propulsió mecànica observem pel nostre babord un vaixell navegant a motor, i com mostra el dibuix, està creuant amb risc d’abordatge sense intenció de maniobrar. Quina maniobra haurem d’efectuar si les circumstàncies del cas ho permeten? Navegando en un buque de propulsión mecánica observamos por nuestro babor un buque navegando a motor, y como aparece en el dibujo, está cruzando con riesgo de abordaje sin intención de maniobrar. ¿Qué maniobra deberemos efectuar si las circunstancias del caso lo permiten?",
+          "opciones": [
+            "Mantindrem el nostre rumb i la velocitat, ja que tenim preferència. / Mantendremos nuestro rumbo y la velocidad, ya que tenemos preferència.",
+            "Canviarem el nostre rumb a babord per tal d’evitar l’abordatge. / Cambiaremos nuestro rumbo a babor a fin de evitar el abordaje.",
+            "Canviarem el nostre rumb a babord o a estribord per tal d’evitar l’abordatge. / Cambiaremos nuestro rumbo a babor o a estribor a fin de evitar el abordaje.",
+            "Canviarem el nostre rumb a estribord per tal d’evitar l’abordatge. / Cambiaremos nuestro rumbo a estribor a fin de evitar el abordaje."
+          ],
+          "pagina": 8,
+          "id": "per-gencat-2026-07-b0726pee-2-24",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción D, «Canviarem el nostre rumb a estribord per tal d’evitar l’abordatge. / Cambiaremos nuestro rumbo a estribor a fin de evitar el abordaje.»."
+        },
+        {
+          "numero": 25,
+          "bloque": "RIPA",
+          "enunciado": "Quin tipus de vaixell porta hissada una marca bicònica negra (dos cons units per la base)? / ¿Qué tipo de buque lleva izada una marca bicónica negra (dos conos unidos por la base)?",
+          "opciones": [
+            "Remolcador amb longitud de remolc superior a 200 metres. / Remolcador con longitud de remolque superior a 200 metros.",
+            "Remolcador que remolca més d’un vaixell. / Remolcador remolcando a más de un buque.",
+            "Pesquer d’encerclament amb l’art estès a més de 150 metres del vaixell. / Pesquero de cerco con el arte extendido a más de 150 metros del buque.",
+            "Restringit pel seu calat. / Restringido por su calado."
+          ],
+          "pagina": 8,
+          "id": "per-gencat-2026-07-b0726pee-2-25",
+          "respuesta_correcta": 0,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción A, «Remolcador amb longitud de remolc superior a 200 metres. / Remolcador con longitud de remolque superior a 200 metros.»."
+        },
+        {
+          "numero": 26,
+          "bloque": "RIPA",
+          "enunciado": "De quin color és el llum de topall? / ¿De qué color es la luz de tope?",
+          "opciones": [
+            "Verd. / Verde.",
+            "Groc. / Amarilla.",
+            "Blanc. / Blanca.",
+            "Vermell. / Roja."
+          ],
+          "pagina": 8,
+          "id": "per-gencat-2026-07-b0726pee-2-26",
+          "respuesta_correcta": 2,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción C, «Blanc. / Blanca.»."
+        },
+        {
+          "numero": 27,
+          "bloque": "RIPA",
+          "enunciado": "¿Quina marca haurem d’hissar, a proa al lloc més visible, si estem navegant de dia amb un veler i decidim engegar el motor dièsel per navegar alhora a motor i vela? / ¿Qué marca deberemos izar, a proa en el lugar más visible, si estamos navegando de día con un velero y decidimos arrancar el motor diésel para navegar simultáneamente a motor y vela?",
+          "opciones": [
+            "Un cistell. / Un cesto.",
+            "Una bola negra. / Una bola negra.",
+            "Dos cons negres oposats pels vèrtexs. / Dos conos negros opuestos por los vértices.",
+            "Un con negre amb el vèrtex cap a baix. / Un cono negro con el vértice hacía abajo."
+          ],
+          "pagina": 9,
+          "id": "per-gencat-2026-07-b0726pee-2-27",
+          "respuesta_correcta": 3,
+          "explicacion": "Identifica la regla, los tipos de buque y las condiciones de visibilidad del supuesto. La plantilla señala la opción D, «Un con negre amb el vèrtex cap a baix. / Un cono negro con el vértice hacía abajo.»."
+        },
+        {
+          "numero": 28,
+          "bloque": "Maniobra y navegación",
+          "enunciado": "En un vaixell atracat la codera és? / En un barco atracado la codera es?",
+          "opciones": [
+            "La protecció que porta la roba d’aigua per a evitar el desgast. / La protección que lleva la ropa de agua para evitar el desgaste.",
+            "La prolongació de la quilla. / La prolongación de la quilla.",
+            "El cap que amarrem a una boia perquè ens mantingui el vaixell separat del moll. / El cabo que amarramos a una boya para que nos mantenga el barco separado del muelle",
+            "Una defensa en forma de colze per a protegir la proa. / Una defensa en forma de codo para protegir la proa."
+          ],
+          "pagina": 9,
+          "id": "per-gencat-2026-07-b0726pee-2-28",
+          "respuesta_correcta": 2,
+          "explicacion": "Anticipa qué movimiento producirá la fuerza aplicada al casco. La plantilla señala la opción C, «El cap que amarrem a una boia perquè ens mantingui el vaixell separat del moll. / El cabo que amarramos a una boya para que nos mantenga el barco separado del muelle»."
+        },
+        {
+          "numero": 29,
+          "bloque": "Maniobra y navegación",
+          "enunciado": "Cap a quin costat hem de posar la pala del timó amb l’embarcació en arrencada enrere si volem que la proa a caigui a estribord? / ¿Hacia qué costado debemos poner la pala del timón con la embarcación en arrancada atrás si queremos que la proa caiga a estribor?",
+          "opciones": [
+            "Estribord. / Estribor.",
+            "Sobrevent. / Barlovento.",
+            "Babord. / Babor.",
+            "Sotavent. / Sotavento."
+          ],
+          "pagina": 9,
+          "id": "per-gencat-2026-07-b0726pee-2-29",
+          "respuesta_correcta": 2,
+          "explicacion": "Anticipa qué movimiento producirá la fuerza aplicada al casco. La plantilla señala la opción C, «Babord. / Babor.»."
+        },
+        {
+          "numero": 30,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "Quines són les característiques que tenen les hemorràgies venoses en quant al color de la sang i la forma de sagnar? / ¿Qué características tienen las hemorragias venosas en cuanto al color de la sangre y la forma de sangrar?",
+          "opciones": [
+            "Vermell viu i a batzegades. / Rojo vivo y a borbotones.",
+            "Vermell viu i de forma continua. / Rojo vivo y de forma continua.",
+            "Vermell fosc i a batzegades. / Rojo oscuro y a borbotones.",
+            "Vermell fosc i de forma continua. / Rojo oscuro y de forma continua."
+          ],
+          "pagina": 10,
+          "id": "per-gencat-2026-07-b0726pee-2-30",
+          "respuesta_correcta": 3,
+          "explicacion": "Fíjate en el peligro concreto y en si se pide la actuación correcta o la incorrecta. La plantilla señala la opción D, «Vermell fosc i de forma continua. / Rojo oscuro y de forma continua.»."
+        },
+        {
+          "numero": 31,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "Si utilitzem aigua per apagar un incendi de classe A dins d’un pallol. Quin mètode principal d’extinció estem aplicant? / Si utilizamos agua para apagar un incendio de clase A dentro de un pañol. ¿Qué método principal de extinción estamos aplicando?",
+          "opciones": [
+            "Refredament. / Enfriamiento.",
+            "Inhibició de la reacció en cadena. / Inhibición de la reacción en cadena.",
+            "Aïllament del combustible. / Aislamiento del combustible.",
+            "Dilució. / Dilución."
+          ],
+          "pagina": 10,
+          "id": "per-gencat-2026-07-b0726pee-2-31",
+          "respuesta_correcta": 0,
+          "explicacion": "Fíjate en el peligro concreto y en si se pide la actuación correcta o la incorrecta. La plantilla señala la opción A, «Refredament. / Enfriamiento.»."
+        },
+        {
+          "numero": 32,
+          "bloque": "Emergencias en la mar",
+          "enunciado": "A qui hem de demanar ajuda per ràdio en cas d’urgència mèdica a bord? / ¿A quién debemos pedir ayuda por radio en caso de urgencia médica a bordo?",
+          "opciones": [
+            "A la patrullera de la Guàrdia Civil. / A la patrullera de la Guardia Civil.",
+            "A Capitania Marítima. / A Capitanía Marítima.",
+            "Al consultori del Servei Català de Salut del port més proper. / Al consultorio del Servei Català de Salut del puerto más cercano.",
+            "Al Servei Radiomèdic de l’Institut Social de la Marina. / Al Servicio Radiomédico del Instituto Social de la Marina."
+          ],
+          "pagina": 10,
+          "id": "per-gencat-2026-07-b0726pee-2-32",
+          "respuesta_correcta": 3,
+          "explicacion": "Fíjate en el peligro concreto y en si se pide la actuación correcta o la incorrecta. La plantilla señala la opción D, «Al Servei Radiomèdic de l’Institut Social de la Marina. / Al Servicio Radiomédico del Instituto Social de la Marina.»."
+        },
+        {
+          "numero": 33,
+          "bloque": "Meteorología",
+          "enunciado": "Què significa l’expressió “calmar el vent”? / ¿Qué significa la expresión “calmar el viento”?",
+          "opciones": [
+            "Disminuir la intensitat del vent. / Disminuir la intensidad del viento.",
+            "Augmentar la temperatura ambient. / Aumentar la temperatura ambiente.",
+            "Disminuir la pressió atmosfèrica. / Disminuir la presión atmosférica.",
+            "Posar la popa al vent. / Poner la popa al viento."
+          ],
+          "pagina": 11,
+          "id": "per-gencat-2026-07-b0726pee-2-33",
+          "respuesta_correcta": 0,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción A, «Disminuir la intensitat del vent. / Disminuir la intensidad del viento.»."
+        },
+        {
+          "numero": 34,
+          "bloque": "Meteorología",
+          "enunciado": "Com s’anomena l’instrument que hem d’utilitzar per determinar la direcció del vent? / ¿Cómo se denomina el instrumento que debemos utilizar para determinar la dirección del viento?",
+          "opciones": [
+            "Anemòmetre. / Anemómetro.",
+            "Clinòmetre. / Clinómetro.",
+            "Ventímetre. / Ventímetro.",
+            "Penell. / Veleta."
+          ],
+          "pagina": 11,
+          "id": "per-gencat-2026-07-b0726pee-2-34",
+          "respuesta_correcta": 3,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción D, «Penell. / Veleta.»."
+        },
+        {
+          "numero": 35,
+          "bloque": "Meteorología",
+          "enunciado": "Com s’anomena el vent que notem a bord quan el vaixell està sense arrencada? / ¿Cómo se llama el viento que notamos a bordo cuando el barco que está sin arrancada?",
+          "opciones": [
+            "Aparent. / Aparente.",
+            "Agulla. / Aguja.",
+            "Real. / Real.",
+            "Suposat. / Supuesto."
+          ],
+          "pagina": 11,
+          "id": "per-gencat-2026-07-b0726pee-2-35",
+          "respuesta_correcta": 2,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción C, «Real. / Real.»."
+        },
+        {
+          "numero": 36,
+          "bloque": "Meteorología",
+          "enunciado": "Quin baròmetre fonamenta el seu mètode de mesura en la deformació que la pressió atmosfèrica produeix sobre una caixa o tub metàl·lic perfectament tancat? / ¿Qué barómetro basa su método de medida en la deformación que la presión atmosférica produce sobre una caja o tubo metálico perfectamente cerrado?",
+          "opciones": [
+            "Isobàric. / Isobárico.",
+            "Alcohòlic. / Alcohólico.",
+            "De mercuri. / De mercurio.",
+            "Aneroide. / Aneroide."
+          ],
+          "pagina": 11,
+          "id": "per-gencat-2026-07-b0726pee-2-36",
+          "respuesta_correcta": 3,
+          "explicacion": "Distingue el fenómeno descrito, su dirección, su intensidad y sus unidades. La plantilla señala la opción D, «Aneroide. / Aneroide.»."
+        },
+        {
+          "numero": 37,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Com s’anomena el cercle màxim perpendicular a l’eix de la Terra? / ¿Cómo se denomina el círculo máximo perpendicular al eje de la Tierra?",
+          "opciones": [
+            "Tròpic. / Trópico.",
+            "Equador. / Ecuador.",
+            "Meridià. / Meridiano.",
+            "Paral·lel. / Paralelo."
+          ],
+          "pagina": 12,
+          "id": "per-gencat-2026-07-b0726pee-2-37",
+          "respuesta_correcta": 1,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción B, «Equador. / Ecuador.»."
+        },
+        {
+          "numero": 38,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "El far d’El Xarf té les següents característiques: Oc(3)WRG.12s16-11M. De quin color o colors és el llum d’aquest far? / El faro de El Xarf tiene las siguientes características: Oc(3)WRG12s16-11M. ¿De qué color o colores es la luz de este faro?",
+          "opciones": [
+            "Blanc, vermell i verd. / Blanca, roja y verde.",
+            "Verd i vermell. / Verde y roja.",
+            "Blanc, groc i verd. / Blanca, amarilla y verde.",
+            "Blanc. / Blanca."
+          ],
+          "pagina": 12,
+          "id": "per-gencat-2026-07-b0726pee-2-38",
+          "respuesta_correcta": 0,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción A, «Blanc, vermell i verd. / Blanca, roja y verde.»."
+        },
+        {
+          "numero": 39,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "A la rosa de declinació magnètica d’una carta hi ha la inscripció 2° 50' W 2006 (3’E). Quina variació local tindrem pel 2026? / En la rosa de declinación magnética de una carta pone 2° 50' W 2006 (3'E). ¿Qué variación local tendremos en 2026?",
+          "opciones": [
+            "2º 51’W",
+            "3º 02’W",
+            "2° 08' E",
+            "1º50’ W"
+          ],
+          "pagina": 12,
+          "id": "per-gencat-2026-07-b0726pee-2-39",
+          "respuesta_correcta": 3,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción D, «1º50’ W»."
+        },
+        {
+          "numero": 40,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Com s'anomena l'angle que forma el nord vertader amb la visual d'un objecte quan estem navegant a un rumb de superfície? / ¿Cómo se denomina el ángulo que forma el norte verdadero con la visual de un objeto cuando estamos navegando a un rumbo de superficie?",
+          "opciones": [
+            "Demora de superfície. / Demora de superficie.",
+            "Marcació vertadera. / Marcación verdadera.",
+            "Marcació de superfície. / Marcación de superficie.",
+            "Demora vertadera. / Demora verdadera."
+          ],
+          "pagina": 12,
+          "id": "per-gencat-2026-07-b0726pee-2-40",
+          "respuesta_correcta": 3,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción D, «Demora vertadera. / Demora verdadera.»."
+        },
+        {
+          "numero": 41,
+          "bloque": "Teoría de la navegación",
+          "enunciado": "Quin rumb circular correspon al rumb quadrantal S23W? / ¿Qué rumbo circular corresponde al rumbo cuadrantal S23W?",
+          "opciones": [
+            "312º",
+            "217º",
+            "203º",
+            "132º"
+          ],
+          "pagina": 13,
+          "id": "per-gencat-2026-07-b0726pee-2-41",
+          "respuesta_correcta": 2,
+          "explicacion": "Determina la referencia de la medida y los signos de las correcciones. La plantilla señala la opción C, «203º»."
+        },
+        {
+          "numero": 42,
+          "bloque": "Carta náutica",
+          "enunciado": "El dia 18 de juliol, a les 12:00 h TU (temps universal), ens trobem atracats al port de Tarifa en un lloc on el sondatge segons la carta és de 3,50 metres. Volem salpar amb la propera plenamar. Quin serà el sondatge en el moment de la plenamar si la pressió atmosfèrica prevista és de 1028 mil·libars? El día 18 de julio, a las 12:00 h TU (tiempo universal), nos encontramos atracados en el puerto de Tarifa en un lugar donde la sonda en carta es de 3,50 metros. Queremos zarpar con la próxima pleamar. ¿Cuál será la sonda en el momento de la pleamar si la presión atmosférica prevista es de 1028 milibares?",
+          "opciones": [
+            "5,23m",
+            "4,03m",
+            "6,00m",
+            "4,59m"
+          ],
+          "pagina": 13,
+          "id": "per-gencat-2026-07-b0726pee-2-42",
+          "respuesta_correcta": 3,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción D, «4,59m»."
+        },
+        {
+          "numero": 43,
+          "bloque": "Carta náutica",
+          "enunciado": "Demà, 19 de juliol de 2026, a bord de l’embarcació “EXIT”, voldrem navegar de Punta Cires a Punta Carnero. Quin rumb d’agulla haurem de posar si tenim un desviament de 4,5ºW? Utilitzar la declinació magnética de la carta nàutica. / Mañana, 19 de julio de 2026, a bordo de la embarcación “EXIT”, queremos navegar de Punta Cires a Punta Carnero. ¿Qué rumbo de aguja deberemos de poner si tenemos un desvío de 4,5ºW? Utilizar la declinación magnética de la carta náutica.",
+          "opciones": [
+            "Ra=20º",
+            "Ra=23º",
+            "Ra=15º",
+            "Ra=25º"
+          ],
+          "pagina": 14,
+          "id": "per-gencat-2026-07-b0726pee-2-43",
+          "respuesta_correcta": 0,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción A, «Ra=20º»."
+        },
+        {
+          "numero": 44,
+          "bloque": "Carta náutica",
+          "enunciado": "El 4 de juliol passat, a HRB=1700, estàvem navegant a bord de l’embarcació “DESCANS” per la zona de l’Estret de Gibraltar. Per situar-nos, vam utilitzar el radar. Vam prendre distància al far de Punta Paloma, d= 4 milles nàutiques i, simultàniament, distància al far d’Illa, Tarifa d=5 milles nàutiques. En quina latitud i Longitud ens trobàvem el 4 de juliol de 2026 a les disset hores? El 4 de julio pasado, a HRB=1700, estábamos navegando a bordo de la embarcación “DESCANSO” por la zona del Estrecho de Gibraltar. Para situarnos, utilizamos el radar. Tomamos distancia al faro de Punta Paloma, d=4 millas náuticas y, simultáneamente, distancia al faro de Isla Tarifa, d=5 millas náuticas. ¿En qué latitud y Longitud nos encontrábamos el 4 de julio de 2026 a las diecisiete horas?",
+          "opciones": [
+            "l = 36º 00,0 N L= 005º 42,8’W",
+            "l = 36º 04,2 N L= 005º 52,6’W",
+            "l = 35º 57,8 N L= 005º 40,6’W",
+            "l = 36º 02,0 N L= 005º 40,0’W"
+          ],
+          "pagina": 15,
+          "id": "per-gencat-2026-07-b0726pee-2-44",
+          "respuesta_correcta": 0,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción A, «l = 36º 00,0 N L= 005º 42,8’W»."
+        },
+        {
+          "numero": 45,
+          "bloque": "Carta náutica",
+          "enunciado": "Any 2026. Quina correcció total (CT) tindrem si ens trobem a l’oposició dels fars de Cap Espartel i Punta Gracia i en aquest moment prenem demora d’agulla del far de Punta Gracia, Da= 26º? / Año 2026. ¿Qué corrección total (CT) tendremos si nos encontramos en la oposición de los faros de Cabo Espartel y Punta Gracia y en este momento tomamos demora de aguja del faro de Punta Gracia, Da= 26º?",
+          "opciones": [
+            "CT= -12º",
+            "CT= -3º",
+            "CT= -9º",
+            "CT= -6º"
+          ],
+          "pagina": 16,
+          "id": "per-gencat-2026-07-b0726pee-2-45",
+          "respuesta_correcta": 2,
+          "explicacion": "Anota los datos con sus unidades y comprueba la referencia de rumbos, distancias o sondas. La plantilla señala la opción C, «CT= -9º»."
+        }
+      ],
+      "fuente": {
+        "organismo": "Cataluña",
+        "cuadernillo": "https://agricultura.gencat.cat/web/.content/10-nautica-busseig/nautica-esbarjo/noticies/2026-07-convocatoria/questionari-B0726PEE-2.pdf",
+        "plantilla": "https://agricultura.gencat.cat/web/.content/10-nautica-busseig/nautica-esbarjo/noticies/2026-07-convocatoria/solucions-B0726PEE-2.pdf",
+        "consulta": "2026-12-07",
+        "provisional": true,
+        "atribucion": "Enunciados, opciones y respuestas procedentes de la convocatoria. Explicaciones didácticas de la plataforma."
+      }
     }
   ]
 }
