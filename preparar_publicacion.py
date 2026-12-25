@@ -18,7 +18,7 @@ DIRECTORIES = ['img', 'fonts', 'carta', 'estabilidad', 'ejercicios-carta-per', '
                'examenes-patron-de-yate', 'capitan-de-yate-loxodromica', 'per', 'temario-per',
                'test-per-madrid', 'test-per-andalucia', 'test-per-cataluna', 'test-per-valencia',
                'test-per-baleares', 'ejercicios-carta-nautica-per',
-               'estudiar-per-por-libre', 'fallos-examen-per', 'test-per-murcia', 'test-per-gratis']
+               'practicar-per', 'estudiar-per-por-libre', 'fallos-examen-per', 'test-per-murcia', 'test-per-gratis']
 EXTENSIONS = {'.html', '.css', '.js', '.json', '.jpg', '.png', '.ttf', '.txt'}
 
 

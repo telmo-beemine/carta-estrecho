@@ -1,5 +1,5 @@
 // PER completo, anexo II del RD 875/2014. Las respuestas se indexan por id.
-const materias = [
+export const materias = [
   ['Nomenclatura náutica', 4], ['Elementos de amarre y fondeo', 2],
   ['Seguridad', 4], ['Legislación', 2], ['Balizamiento', 5, 2],
   ['RIPA', 10, 5], ['Maniobra y navegación', 2], ['Emergencias en la mar', 3],

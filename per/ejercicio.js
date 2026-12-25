@@ -20,3 +20,27 @@ if (quizScore) {
     });
   }
 }
+
+const review = document.getElementById('quiz-review');
+if (review) {
+  const subjects = [...document.querySelectorAll('[data-exercise]')];
+  for (const section of subjects) {
+    section.addEventListener('click', event => {
+      if (!event.target.closest('button[data-feedback]')) return;
+      review.replaceChildren();
+      const missed = subjects.filter(s => s.querySelector('button[aria-pressed=true]:not([data-correct])'));
+      if (!missed.length) return;
+      const title = document.createElement('h2');
+      title.textContent = 'Refuerza estas materias';
+      const links = document.createElement('div');
+      links.className = 'subject-links';
+      for (const item of missed) {
+        const a = document.createElement('a');
+        a.href = '../practicar-per/?tema=' + (subjects.indexOf(item)+1);
+        a.textContent = item.querySelector('h2').textContent + ' →';
+        links.append(a);
+      }
+      review.append(title,links);
+    });
+  }
+}

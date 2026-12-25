@@ -38,18 +38,33 @@ function catalog() {
   const documents = booklets.filter(e => !region || e.lugar === region);
   const nav = el('nav', '', root);
   nav.setAttribute('aria-label', 'Filtrar por comunidad');
-  link('Todas', './', nav);
+  const all = link('Todas', './', nav);
+  if (!region) all.setAttribute('aria-current','page');
   for (const zone of new Set([...bank, ...booklets].map(e => e.lugar))) {
     const item = link(zone, '?zona=' + encodeURIComponent(zone), nav);
     if (zone === region) item.setAttribute('aria-current','page');
   }
+  const guias = {'Madrid':'madrid','Cataluña':'cataluna','Andalucía':'andalucia','Comunitat Valenciana':'valencia','Baleares':'baleares','Murcia':'murcia'};
+  if (Object.hasOwn(guias, region)) link('Guía del PER en ' + region + ' →', '../test-per-' + guias[region] + '/');
   if (!locales.length && !documents.length) el('p', 'Todavía no hay modelos de esta comunidad en el catálogo.');
   if (locales.length) el('h2','Test online');
   for (const e of locales) {
     const card = el('article', '', root, 'per-card');
     el('h2', e.titulo, card);
     el('p', '45 preguntas · 90 minutos · Corrección gratuita' + (e.fuente.provisional ? ' · Plantilla provisional' : ''), card);
-    link(attempts[e.id] ? 'Abrir mi intento →' : 'Abrir examen →', '?modelo=' + encodeURIComponent(e.id), card, 'button');
+    const actual = attempts[e.id];
+    let action = 'Abrir examen →';
+    if (actual?.terminado) {
+      action = 'Ver corrección →';
+      try {
+        const score = corregirPER(e,actual.respuestas);
+        el('strong',(score.aprobado ? 'Aprobado' : 'No aprobado') + ' · ' + score.aciertos + '/45',card);
+      } catch { /* La convocatoria puede haber cambiado. */ }
+    } else if (actual?.respuestas) {
+      action = actual.fin > Date.now() ? 'Continuar examen →' : 'Ver corrección →';
+      el('strong',Object.keys(actual.respuestas).length+' de 45 contestadas',card);
+    }
+    link(action, '?modelo=' + encodeURIComponent(e.id), card, 'button');
   }
   if (documents.length) el('h2', 'Cuadernillos oficiales con hoja de práctica');
   for (const doc of documents) {
@@ -121,7 +136,7 @@ function question() {
     if (confirm(blancos ? 'Quedan ' + blancos + ' preguntas en blanco. ¿Terminar y corregir?' : '¿Entregar el examen para corregirlo?')) finish();
   }, root, attempt.indice === 44);
 }
-function finish() { attempt.terminado = true; save(); result(); }
+function finish() { attempt.terminado = true; attempt.entrega = Date.now(); save(); result(); }
 function result() {
   reset();
   const r = corregirPER(exam, attempt.respuestas);
@@ -130,12 +145,46 @@ function result() {
   el('p', r.aciertos + ' aciertos de 45 · ' + r.errores + ' respuestas incorrectas · ' + r.enBlanco + ' en blanco.', root, 'per-source');
   for (const motivo of r.motivos) el('p', motivo);
   if (exam.fuente.provisional) el('p', 'Simulación basada en una plantilla provisional.');
+  const pendientes = Object.entries(r.porBloque).filter(([,v])=>v.fallos);
+  const prioridad = ([,v]) => (v.maxFallos !== null && v.fallos > v.maxFallos ? 1 : 0) + v.fallos / v.total;
+  pendientes.sort((a,b) => prioridad(b) - prioridad(a));
+  if (pendientes.length) {
+    const [tema,v] = pendientes[0];
+    const consejo = el('div','',root,'study-advice');
+    el('strong','Empieza por ' + tema,consejo);
+    el('p',v.aciertos + ' de ' + v.total + ' aciertos.' +
+      (v.maxFallos !== null && v.fallos > v.maxFallos ? ' Para superar este bloque necesitas al menos ' + (v.total-v.maxFallos) + '.' : ' Es la materia con menor proporción de aciertos.'),consejo);
+    const indice = Object.keys(r.porBloque).indexOf(tema)+1;
+    const recurso = {5:'temario-per/balizamiento/',11:'ejercicios-carta-nautica-per/'}[indice] || 'temario-per/#tema-'+indice;
+    link('Repasar la teoría →','../'+recurso,consejo);
+  }
+  if (r.fallos) link('Practicar fallos y blancos →', '../practicar-per/?repaso=1&modelo=' + encodeURIComponent(exam.id), root, 'button');
   el('h2', 'Resultados por materia');
-  for (const [bloque,v] of Object.entries(r.porBloque)) el('p', bloque + ' · ' + v.aciertos + ' de ' + v.total);
+  const rows = el('div', '', root, 'score-list');
+  Object.entries(r.porBloque).forEach(([bloque,v],i) => {
+    const row = el('div', '', rows);
+    const label = el('span', bloque, row);
+    if (v.maxFallos !== null && v.fallos > v.maxFallos) el('small','Superas el límite de fallos',label);
+    el('strong',v.aciertos + '/' + v.total,row);
+    const a = link(v.fallos ? 'Practicar →' : 'Teoría →', v.fallos ? '../practicar-per/?tema=' + (i+1) : '../temario-per/#tema-' + (i+1),row);
+    a.setAttribute('aria-label',a.textContent + ' ' + bloque);
+  });
   el('h2','Revisar las 45 preguntas');
+  const filter = el('nav');
+  const mostrar = (tipo) => {
+    for (const d of root.querySelectorAll('[data-estado]')) d.hidden = tipo !== 'Todas' && d.dataset.estado !== tipo;
+    for (const btn of filter.children) btn.setAttribute('aria-pressed',String(btn.dataset.tipo === tipo));
+  };
+  for (const [tipo,n] of [['Todas',45],['Incorrectas',r.errores],['En blanco',r.enBlanco],['Correctas',r.aciertos]]) {
+    const btn = button(tipo+' ('+n+')',()=>mostrar(tipo),filter);
+    btn.dataset.tipo = tipo;
+    btn.disabled = !n;
+    btn.setAttribute('aria-pressed',String(tipo === 'Todas'));
+  }
   for (const q of exam.preguntas) {
     const d = el('details'); el('summary', q.numero + '. ' + q.enunciado, d);
     const n = attempt.respuestas[q.id];
+    d.dataset.estado = n == null ? 'En blanco' : n === q.respuesta_correcta ? 'Correctas' : 'Incorrectas';
     el('p', 'Tu respuesta · ' + (n == null ? 'En blanco' : q.opciones[n]), d);
     el('p', 'Respuesta correcta · ' + q.opciones[q.respuesta_correcta], d);
     el('p', q.explicacion, d);
