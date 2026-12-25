@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://telmo-beemine.github.io/carta-estrecho/sitemap.xml
