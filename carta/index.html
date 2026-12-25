@@ -3,17 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carta del Estrecho PY</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>Carta del Estrecho L105 interactiva | Simulador de carta náutica</title>
+<meta name="description" content="Traza rumbos sobre la carta L105, mide con compás y transportador en Modo papel o abre el cuaderno de ejercicios de navegación.">
+<link rel="canonical" href="https://telmo-beemine.github.io/carta-estrecho/carta/">
 <link rel="stylesheet" href="../theme.css">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="papel.css?v=20261129-ux2">
 <script src="loxodromica.js"></script>
+<script src="papel.js?v=20261129-ux2"></script>
+<link rel="stylesheet" href="../per/producto.css">
+<script src="../per/config.js"></script>
+<script src="../per/acceso.js"></script>
+<meta property="og:title" content="Carta del Estrecho">
+<meta property="og:description" content="Traza rumbos sobre la carta L105, mide con compás y transportador en Modo papel o abre el cuaderno de ejercicios de navegación.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://telmo-beemine.github.io/carta-estrecho/carta/">
+<meta property="og:image" content="https://telmo-beemine.github.io/carta-estrecho/img/guiado.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "url": "https://telmo-beemine.github.io/carta-estrecho/carta/", "name": "Carta del Estrecho", "description": "Traza rumbos sobre la carta L105, mide con compás y transportador en Modo papel o abre el cuaderno de ejercicios de navegación.", "inLanguage": "es", "isAccessibleForFree": true, "isPartOf": {"@type": "WebSite", "url": "https://telmo-beemine.github.io/carta-estrecho/", "name": "Carta del Estrecho"}, "applicationCategory": "EducationalApplication", "operatingSystem": "Navegador web"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://telmo-beemine.github.io/carta-estrecho/"}, {"@type": "ListItem", "position": 2, "name": "Carta del Estrecho", "item": "https://telmo-beemine.github.io/carta-estrecho/carta/"}]}]}</script>
 </head>
 <body data-tema="color">
 <header>
-  <a class="brand" href="../index.html" title="Volver al inicio"><b>Carta del <i>Estrecho</i></b><span>← Inicio · práctica de Patrón de Yate</span></a>
+  <a class="brand" href="../index.html" title="Volver al inicio"><h1>Carta del <i>Estrecho</i></h1><span>← Inicio · carta de enseñanza</span></a>
   <div class="readout" id="readout" aria-live="off"><i>l</i>—&nbsp;&nbsp;<i>L</i>—</div>
   <button class="chip rank" id="chipRank" title="Tu rango en la travesía"></button>
   <div class="conds" id="conds" role="group" aria-label="Condiciones de navegación">
@@ -23,8 +33,10 @@
   </div>
   <div class="hbtns">
     <div class="seg" id="tema" role="group" aria-label="Aspecto de la carta">
-      <button data-tema="color" aria-pressed="true">Color</button><button data-tema="papel" aria-pressed="false">Papel</button><button data-tema="noche" aria-pressed="false">Noche</button>
+      <button data-tema="color" aria-pressed="true">Color</button><button data-tema="papel" aria-pressed="false">B/N</button><button data-tema="noche" aria-pressed="false">Noche</button>
     </div>
+    <button id="paperToggle" aria-pressed="false" title="Practicar con útiles manuales y escalas impresas">Modo papel</button>
+    <button id="openTutorial" type="button" aria-haspopup="dialog" aria-controls="chartTutorial">Guía rápida</button>
     <button id="togglePanel" title="Mostrar u ocultar el cuaderno">Cuaderno</button>
   </div>
 </header>
@@ -77,6 +89,19 @@
     <button id="clear" title="Borrar todos los trazados"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Limpiar</button>
   </nav>
 
+  <nav class="rail paper-rail" id="paperRail" aria-label="Útiles manuales">
+    <button data-paper-tool="mover" aria-pressed="true"><span aria-hidden="true">↔</span>Mover<kbd>V</kbd></button>
+    <button data-paper-tool="compas" aria-pressed="false"><span aria-hidden="true">⋀</span>Compás<kbd>C</kbd></button>
+    <button data-paper-tool="escuadra" aria-pressed="false" title="Escuadra de 45° y 90°"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16L4 4zM8 16h5l-5-5z"/></svg>Escuadra<kbd>E</kbd></button>
+    <button data-paper-tool="cartabon" aria-pressed="false" title="Cartabón de 30°, 60° y 90°"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h20L2 6zM7 15h6L7 11z"/></svg>Cartabón<kbd>A</kbd></button>
+    <button data-paper-tool="transportador" aria-pressed="false"><span aria-hidden="true">◉</span>Transportador<kbd>T</kbd></button>
+    <button data-paper-tool="recta" aria-pressed="false"><span aria-hidden="true">╱</span>Recta<kbd>R</kbd></button>
+    <button data-paper-tool="punto" aria-pressed="false"><span aria-hidden="true">⊕</span>Punto<kbd>P</kbd></button>
+    <button data-paper-tool="borrar" aria-pressed="false"><span aria-hidden="true">⌫</span>Borrar<kbd>X</kbd></button>
+    <hr>
+    <button data-paper-action="undo" title="Deshacer trazo (Ctrl+Z)"><span aria-hidden="true">↶</span>Deshacer</button>
+    <button data-paper-action="clear" title="Limpiar lápiz; se puede deshacer"><span aria-hidden="true">×</span>Limpiar</button>
+  </nav>
   <div id="stage">
     <div id="map">
       <img id="base" src="base_dia.jpg" alt="" draggable="false">
@@ -84,6 +109,52 @@
       <img id="ink" src="tinta.jpg" alt="Carta L105 del Estrecho de Gibraltar" draggable="false">
     </div>
     <canvas id="ov"></canvas>
+    <svg id="paperSurface" class="paper-surface" aria-label="Carta con útiles de dibujo manuales" hidden></svg>
+    <section id="paperControls" class="paper-controls glass" aria-label="Modo papel" hidden>
+      <div class="paper-heading"><span class="paper-badge">Modo papel</span><button class="paper-dismiss" data-paper-action="dismiss" aria-label="Guardar útil y volver a mover" title="Guardar útil (Esc)" hidden><span>Guardar útil</span><b aria-hidden="true">×</b></button><span>Sin imán · Sin medidas automáticas</span><details class="paper-help"><summary>Cómo usarlo</summary><div>
+        <p><b>Elegir y guardar útiles.</b> Al elegir otro útil se guarda el anterior. Pulsa de nuevo el útil seleccionado, «Guardar útil» o Esc para retirarlo. Los triángulos solo se mantienen juntos cuando eliges «Usar con…» o «Apoyar». Al sacar un útil se recupera en la zona visible, conservando su orientación.</p><p><b>1. Prepara la carta.</b> Acerca con la rueda, los botones + y − o dos dedos. Arrastra el fondo para desplazarte; con un útil de dibujo seleccionado, usa Alt + arrastrar.</p>
+        <p><b>2. Lee el rumbo.</b> Coloca el centro del transportador sobre el origen. Alinea el eje discontinuo del aro con un meridiano usando el asa gris. Gira la regla azul y lee su cruce con la graduación. Los grados aumentan en sentido horario desde el norte.</p>
+        <p><b>3. Traslada distancias.</b> Abre el compás sobre los dos puntos, fija su apertura y arrástralo por el puente a la escala de latitudes de esa zona. Lee las millas en la carta: 1′ de latitud = 1 M. La escala de longitudes no sirve para medir millas.</p>
+        <p><b>4. Escuadra y cartabón.</b> Sácalos juntos, coloca uno como apoyo y elige su borde pulsándolo. En el otro útil elige el borde de trazo y pulsa «Apoyar»: el borde siguiente se coloca en contacto con el primero. Arrastra el asa central para deslizar manteniendo la dirección; puedes trazar el borde azul o prolongarlo. «Soltar apoyo» permite mover libremente. Girar, redimensionar, voltear o recolocar un apoyo suelta el contacto. Este ajuste une los útiles; no se imanta a la carta ni calcula rumbos.</p>
+        <p><b>5. Traza y comprueba.</b> Usa la regla, marca puntos o dibuja círculos y arcos con el compás. «Marcar puntas» deja las marcas A y B como puntos de lápiz. Las divisiones de los triángulos son referencias sin unidad: las millas se leen en la escala de latitudes. En «Cuaderno» puedes abrir una pregunta y comprobar tu respuesta al terminar. Convierte tú los datos de aguja con la Ct del enunciado.</p>
+        <p>Los trazos se guardan aparte de los del modo asistido. Las asas también se pueden mover con las flechas del teclado; Mayús da un paso mayor. «Limpiar» se puede deshacer.</p>
+      </div></details></div>
+      <div class="paper-tool-tip"><strong data-paper-title>Mover</strong><p data-paper-tip></p></div>
+      <div class="paper-actions" data-kit-actions>
+        <button class="btn" data-paper-action="triangle-pair">Sacar escuadra y cartabón</button>
+        <button class="btn alt" data-paper-tool="compas">Sacar compás</button>
+      </div>
+      <div data-pro-actions hidden>
+        <div class="paper-actions"><button class="btn" data-paper-action="rule">Trazar por la regla</button></div>
+        <details class="paper-more" data-more-options><summary>Más opciones</summary><div class="paper-actions"><button class="btn alt" data-paper-action="bring">Traer al centro</button></div></details>
+      </div>
+      <div data-compass-actions hidden>
+        <div class="paper-actions">
+          <button class="btn alt" data-paper-action="lock" aria-pressed="false">Fijar apertura</button>
+          <button class="btn" data-paper-action="compass-marks">Marcar puntas</button>
+        </div>
+        <details class="paper-more" data-more-options><summary>Círculos y más opciones</summary><div class="paper-actions">
+          <button class="btn alt" data-paper-action="circle">Trazar círculo</button>
+          <button class="btn alt" data-paper-action="arc" aria-pressed="false">Trazar arco</button>
+          <button class="btn alt" data-paper-action="compass-swap">Cambiar punta fija</button>
+          <button class="btn alt" data-paper-action="bring">Traer al centro</button>
+        </div></details>
+      </div>
+      <div class="paper-triangle-controls" data-triangle-actions hidden>
+        <label class="paper-edge-select">Borde <select data-triangle-edge aria-label="Borde de trazo"></select></label>
+        <div class="paper-actions">
+          <button class="btn" data-paper-action="triangle-draw">Trazar borde</button>
+          <button class="btn alt" data-paper-action="triangle-pair-toggle" aria-pressed="false">Usar con el otro útil</button>
+          <button class="btn alt" data-paper-action="triangle-support" data-primary-support aria-pressed="false" hidden>Apoyar en el otro útil</button>
+        </div>
+        <details class="paper-more" data-more-options><summary>Más opciones</summary><div class="paper-actions">
+          <button class="btn alt" data-paper-action="triangle-extend">Prolongar línea</button>
+          <button class="btn alt" data-paper-action="triangle-flip">Voltear</button>
+          <button class="btn alt" data-paper-action="bring">Traer al centro</button>
+        </div><p class="paper-instrument-note" data-triangle-note></p></details>
+      </div>
+      <span class="paper-save" data-paper-status role="status" aria-live="polite"></span>
+    </section>
     <section class="strip glass" id="strip" aria-live="polite" hidden></section>
     <section class="boatbar glass" id="boatbar" aria-label="Barco" hidden></section>
     <div class="zoomctl glass" role="group" aria-label="Zoom"><button id="zIn" title="Acercar" aria-label="Acercar">+</button><button id="zOut" title="Alejar" aria-label="Alejar">−</button><button id="zFit" title="Ver la carta entera" aria-label="Ver la carta entera"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
@@ -94,6 +165,7 @@
   <section id="loxWorkspace" class="lox-workspace" aria-labelledby="lox-title" hidden></section>
 
   <aside id="panel">
+    <div class="paper-notebook"><b>Resuelve sobre el papel</b><p>Elige una pregunta y trabaja con las escalas y los útiles manuales. Comprueba tu respuesta al terminar. Las misiones guiadas están en el modo asistido. Las preguntas de loxodrómica abren su hoja de cálculo fuera de Modo papel.</p></div>
     <div class="tabs" role="tablist">
       <button role="tab" data-tab="trazados" aria-selected="false">Trazados</button>
       <button role="tab" data-tab="calculos" aria-selected="false">Cálculos</button>
@@ -172,14 +244,14 @@
           <p>Resuelve preguntas oficiales o elige un tema para practicar por tu cuenta. La ayuda y las soluciones están disponibles cuando las necesites.</p>
         </div>
         <div class="practice-modes" role="group" aria-label="Modalidad de práctica">
-          <button data-practice="examen" aria-pressed="true">Exámenes oficiales</button>
+          <button data-practice="examen" aria-pressed="true">Bloques de carta</button>
           <button data-practice="libre" aria-pressed="false">Práctica libre</button>
         </div>
         <div class="exercise-picker">
           <div id="examFields" class="picker-field">
             <label for="examSel">Convocatoria</label>
             <select id="examSel"></select>
-            <p class="hint">Bloque de carta: 10 preguntas con cuatro opciones. Sin cronómetro y con corrección al responder.</p>
+            <p class="hint">10 preguntas de carta de Patrón de Yate con trazado y corrección. Exámenes completos: <a href="../examenes-patron-de-yate/">Patrón de Yate</a> · <a href="../examenes-per/">PER</a>.</p>
           </div>
           <div id="practiceFields" class="picker-field" hidden>
             <label for="exSel">Qué quieres practicar</label>
@@ -195,6 +267,30 @@
     <div class="foot">Carta de enseñanza, no válida para la navegación. Situaciones referidas a la carta (datum europeo). Tolerancia al comprobar: 0,3' · 2° · 0,3 M.</div>
   </aside>
 </main>
+<dialog id="chartTutorial" class="chart-tutorial" aria-labelledby="tourTitle">
+  <div class="tour-top"><span>Guía rápida de la carta</span><button type="button" class="x" id="tourClose" aria-label="Cerrar guía">×</button></div>
+  <div class="tour-map">
+    <div class="tour-example" id="tourExample" hidden>
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="25" y1="68" x2="73" y2="31"/></svg>
+      <button type="button" id="tourA" aria-label="Marcar salida A">A</button>
+      <button type="button" id="tourB" aria-label="Marcar llegada B" disabled>B</button>
+    </div>
+  </div>
+  <div class="tour-content">
+    <p id="tourProgress"></p>
+    <h2 id="tourTitle" tabindex="-1"></h2>
+    <div id="tourSteps">
+      <section><p>Elige <strong>Mover</strong> y arrastra la carta para recorrer la costa. Acércate con <strong>+</strong> y usa el botón de las cuatro esquinas para <strong>ver la carta entera</strong>.</p></section>
+      <section hidden><p>Con <strong>Rumbo</strong>, marca la salida y después la llegada. Prueba en el mapa de arriba.</p><p id="tourHint" role="status"></p></section>
+      <section hidden><p>En <strong>Cuaderno → Ejercicios</strong> puedes elegir cualquiera de las 13 misiones, practicar por libre o resolver un bloque de examen.</p><p>Para medir a mano con el compás y el transportador, abre <strong>Modo papel</strong>.</p></section>
+    </div>
+    <div class="tour-actions">
+      <button type="button" class="tour-quiet" id="tourSkip">Saltar guía</button>
+      <button type="button" class="tour-quiet" id="tourBack" hidden>Atrás</button>
+      <button type="button" class="btn" id="tourNext">Siguiente →</button>
+    </div>
+  </div>
+</dialog>
 
 <script>
 (function(){
@@ -313,10 +409,11 @@ const Ct=()=>S.ctx?S.ctx.ct:S.dm+S.dv;
 const TMAX=160;
 const stage=$('#stage'),mapEl=$('#map'),cv=$('#ov'),ctx=cv.getContext('2d');
 let SW=0,SH=0,DPR=1,dirty=true,fitK=.2;
+let paper=null,paperSaved=null;
 const draw=()=>{dirty=true;};
 
 function push(){S.undo.push(JSON.stringify(S.objs));if(S.undo.length>60)S.undo.shift();}
-function save(){try{localStorage.setItem('cartaEstrechoPY.v3',JSON.stringify({objs:S.objs,dm:S.dm,dv:S.dv,ctx:S.ctx||null,nid:S.nid,tema:S.tema,exam:S.exam,game:S.game,cond:S.cond,stripMin:S.stripMin,simPar:S.simPar}))}catch(e){}}
+function save(){try{localStorage.setItem('cartaEstrechoPY.v3',JSON.stringify({objs:S.objs,dm:S.dm,dv:S.dv,ctx:S.ctx||null,nid:S.nid,tema:paper?.active&&paperSaved?paperSaved.tema:S.tema,exam:S.exam,game:S.game,cond:S.cond,stripMin:S.stripMin,simPar:S.simPar}));window.PER?.guardar()}catch(e){}}
 function changed(){save();renderList();draw();guideCheck();}
 function add(o){o.id=S.nid++;S.objs.push(o);return o;}
 const ptName=()=>{const used=new Set(S.objs.filter(o=>o.t==='pt').map(o=>o.label));for(let i=0;i<26;i++){const c=String.fromCharCode(65+i);if(!used.has(c))return c}return 'P'+S.nid;};
@@ -368,10 +465,10 @@ function isLand(p){if(!MASK)return false;const [x,y]=plane2px(p),i=Math.floor(x/
 /* ---------- Vista: límites, inercia y zoom suave ---------- */
 const scrOf=p=>{const [x,y]=plane2px(p);return [x*S.view.k+S.view.tx,y*S.view.k+S.view.ty];};
 const planeAt=(sx,sy)=>px2plane((sx-S.view.tx)/S.view.k,(sy-S.view.ty)/S.view.k);
-function clampView(){const v=S.view,k=v.k,l=v.tx+327*k,r=v.tx+4684*k,t=v.ty+220*k,b=v.ty+3282*k,mx=SW*.5,my=SH*.5;
+function clampView(){const v=S.view,k=v.k,manual=paper?.active,l=v.tx+(manual?0:327)*k,r=v.tx+(manual?4961:4684)*k,t=v.ty+(manual?0:220)*k,b=v.ty+(manual?3508:3282)*k,mx=SW*.5,my=SH*.5;
   if(r<mx)v.tx+=mx-r;if(l>SW-mx)v.tx-=l-(SW-mx);if(b<my)v.ty+=my-b;if(t>SH-my)v.ty-=t-(SH-my);}
-function applyView(){clampView();mapEl.style.transform=`matrix(${S.view.k},0,0,${S.view.k},${S.view.tx},${S.view.ty})`;draw();}
-function fit(){const x0=327,y0=220,w=4357,h=3062,ml=58,mt=30,m=8;const k=Math.min((SW-ml-m)/w,(SH-mt-m)/h);fitK=k;
+function applyView(){clampView();mapEl.style.transform=`matrix(${S.view.k},0,0,${S.view.k},${S.view.tx},${S.view.ty})`;paper?.render();draw();}
+function fit(){const manual=paper?.active,x0=manual?0:327,y0=manual?0:220,w=manual?4961:4357,h=manual?3508:3062,ml=manual?8:58,mt=manual?Math.min(180,SH*.3):30,m=8;const k=Math.max(.01,Math.min((SW-ml-m)/w,(SH-mt-m)/h));fitK=k;
   S.view={k,tx:ml+(SW-ml-m-w*k)/2-x0*k,ty:mt+(SH-mt-m-h*k)/2-y0*k};zt=null;inert=null;applyView();}
 const clampK=k=>Math.min(6,Math.max(fitK*.7,k));
 function zoomAt(sx,sy,f){const k=clampK(S.view.k*f);f=k/S.view.k;S.view.tx=sx-(sx-S.view.tx)*f;S.view.ty=sy-(sy-S.view.ty)*f;S.view.k=k;applyView();}
@@ -514,6 +611,7 @@ function drawLights(t){
 }
 function render(t){
   ctx.setTransform(DPR,0,0,DPR,0,0);ctx.clearRect(0,0,SW,SH);
+  if(paper?.active)return;
   const c=tickCfg();
   drawGrid(c);drawCurrent(t);drawLights(t);
   S.objs.forEach(o=>{if(o.id!==S.sel)drawObj(o,false)});
@@ -813,6 +911,8 @@ function setTema(t){S.tema=t;T=TH[t];document.body.dataset.tema=t;syncAppearance
   if(t==='noche'&&!$('#baseN').src)$('#baseN').src='base_noche.jpg';save();draw();}
 $('#tema').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setTema(b.dataset.tema);});
 document.addEventListener('keydown',e=>{
+  if($('#chartTutorial').open)return;
+  if(paper?.active){paper.key(e);return;}
   if(e.target.matches('input,select,textarea'))return;
   if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();undo();return;}
   if(e.ctrlKey||e.metaKey||e.altKey)return;
@@ -1136,7 +1236,7 @@ const loxTopics=['loxDir','loxCourse','loxDistance'];
 $('#exSel').innerHTML='<optgroup label="Cálculo · loxodrómica">'+loxTopics.map(k=>`<option value="g:${k}">${GN[k]}</option>`).join('')+'</optgroup><optgroup label="Carta · ejercicios aleatorios">'+Object.keys(GEN).filter(k=>!loxTopics.includes(k)).map(k=>`<option value="g:${k}">${GN[k]}</option>`).join('')+'</optgroup><optgroup label="Ejemplos de los apuntes · UT-4">'+FIX.map((f,i)=>`<option value="f:${i}">${f[0]}</option>`).join('')+'</optgroup>';
 
 /* Learning tabs only change the view. Opening an activity is an explicit action. */
-const learning={tab:'misiones',mode:'examen',catalogOpen:false};
+const learning={tab:'misiones',mode:'examen',catalogOpen:true};
 function setLearningTab(tab,focus=false){
   if(!['misiones','practica'].includes(tab))return;
   learning.tab=tab;
@@ -1304,7 +1404,6 @@ const MIS=[['La corrección total',()=>GEN.ct()],['Rumbo de aguja entre dos faro
  ['Situación por distancias',()=>GEN.distancias()],['Oposición y demora',()=>GEN.lineas()],['Marcaciones',()=>GEN.marc()],['Traslado de demora',()=>GEN.traslado()],['Estima gráfica',()=>GEN.estima()],
  ['Viento y corriente',()=>GEN.estimaC()],['Rumbo efectivo con corriente',()=>GEN.corrRef()],['Rumbo a gobernar con corriente',()=>GEN.corrRumbo()],['La corriente desconocida',()=>GEN.corrDesc()]];
 const stars=n=>'★'.repeat(n)+'☆'.repeat(3-n),starsH=n=>'★'.repeat(n)+`<i>${'★'.repeat(3-n)}</i>`;
-const misOpen=i=>S.game.open||i===0||S.game.st[i-1]>0;
 function renderQuest(){const gm=S.game,r=rankOf(gm.xp),nx=RANKS[r+1],done=MIS.filter((m,i)=>gm.st[i]>0).length;
   let next=MIS.findIndex((m,i)=>!gm.st[i]);if(next<0)next=MIS.length-1;
   const active=S.guide&&S.guide.mis!=null?S.guide:null;
@@ -1314,20 +1413,19 @@ function renderQuest(){const gm=S.game,r=rankOf(gm.xp),nx=RANKS[r+1],done=MIS.fi
    <div class="xpbar" role="progressbar" aria-valuenow="${done}" aria-valuemin="0" aria-valuemax="${MIS.length}" aria-label="Misiones completadas"><i style="width:${done/MIS.length*100}%"></i></div>
    <div class="quest-rank"><span>${RANKS[r][1]} · ${gm.xp} XP</span><span>${nx?`${nx[0]-gm.xp} XP para ${nx[1]}`:'Rango máximo'}</span></div>
    ${active?'':`<div class="mission-next"><span class="eyebrow">${done===MIS.length?'Recorrido completado':'Tu siguiente misión · '+(next+1)+' de '+MIS.length}</span><strong>${MIS[next][0]}</strong><button class="btn" data-mis="${next}">${done===0?'Empezar primera misión':done===MIS.length?'Repetir última misión':'Continuar recorrido'} <span aria-hidden="true">→</span></button></div>`}
-   <p class="hint">Completa cada misión para desbloquear la siguiente. Las estrellas reflejan tu resultado y los XP hacen subir tu rango.</p>
+   <p class="hint">Elige cualquiera de las 13 misiones. Tus estrellas y puntos se guardan en este navegador.</p>
    </div>
    <details class="mission-catalog" id="missionCatalog" ${learning.catalogOpen?'open':''}>
      <summary>Las ${MIS.length} misiones <span>Temario y progreso</span></summary>
      <ol class="mission-list">${MIS.map((m,i)=>{
-       const completed=gm.st[i]>0,current=active&&active.mis===i,available=misOpen(i);
-       const status=current?(active.done?'Completada':'En curso'):completed?'Completada':available?(i===next?'Siguiente':'Disponible'):'Completa la misión '+i;
-       return `<li><button data-mis="${i}" class="mission-item ${completed?'is-complete ':''}${current?'is-current':i===next?'is-next':''}" ${available?'':'disabled'} ${current?'aria-current="step"':''}>
+       const completed=gm.st[i]>0,current=active&&active.mis===i;
+       const status=current?(active.done?'Completada':'En curso'):completed?'Completada':i===next?'Siguiente sugerida':'Disponible';
+       return `<li><button data-mis="${i}" class="mission-item ${completed?'is-complete ':''}${current?'is-current':i===next?'is-next':''}" ${current?'aria-current="step"':''}>
         <span class="mission-number" aria-hidden="true">${completed?'✓':String(i+1).padStart(2,'0')}</span>
         <span class="mission-copy"><strong>${m[0]}</strong><small>${status}</small></span>
-        ${completed?`<span class="stars" aria-label="${gm.st[i]} de 3 estrellas">${starsH(gm.st[i])}</span>`:available?'<span class="mission-arrow" aria-hidden="true">→</span>':''}
+        ${completed?`<span class="stars" aria-label="${gm.st[i]} de 3 estrellas">${starsH(gm.st[i])}</span>`:'<span class="mission-arrow" aria-hidden="true">→</span>'}
        </button></li>`;
      }).join('')}</ol>
-     ${gm.open||done===MIS.length?'':`<div class="mission-unlock"><button class="btn alt" id="misOpen">Desbloquear todas</button><p class="hint">¿Ya tienes experiencia? Accede a cualquier misión sin seguir el orden.</p></div>`}
    </details>`;
   $('#chipRank').innerHTML=`<span class="k">${RANKS[r][1]}</span>${gm.xp} XP`;}
 function startMission(i){const spec=MIS[i][1]();if(!spec){flash('No se ha podido preparar la misión. Prueba otra vez.');return;}
@@ -1417,6 +1515,7 @@ function setWorkspace(mode){
 }
 function openLoxSheet(x=S.ex){
   if(!isLoxExercise(x))return;
+  if(paper?.active)setPaper(false);
   if(!loxSheet)loxSheet=Loxodromica.mount($('#loxWorkspace'),{onReturn:()=>setWorkspace('carta')});
   loxSheet.setExercise(x);setWorkspace('lox');
   if(matchMedia('(max-width:860px)').matches)$('#panel').hidden=true;
@@ -1455,8 +1554,8 @@ function renderEx(){const x=S.ex;
      <div class="row">${x.guia&&x.guia.length?'<button class="btn alt" id="exGuide">Resolver paso a paso</button>':''}<button class="btn alt" id="exShow">${x.shown?'Ocultar solución':'Ver solución explicada'}</button>${x.draw().length?'<button class="btn alt" id="exDraw">Trazar solución</button><button class="btn alt" id="exUndraw">Quitar trazado de solución</button>':''}${x.sim?'<button class="btn alt" id="exSim">Navegar con el barco</button>':''}</div>
    ${x.shown?`<ol class="steps">${x.pasos.map(p=>`<li>${p}</li>`).join('')}</ol><div class="solres">${mc?`Clave oficial: ${L[mc.key]}) ${mc.opts[mc.key]}<br>Sobre esta carta: `:''}${x.res}</div>`:''}
    </details></div>
-   ${/\b(Da|Ra|Za)\b|aguja/.test(x.html)?`<div class="note">Este ejercicio da datos <b>de aguja</b>. Los útiles los convierten con la Ct de Condiciones, que ahora es <b id="exCtNow">${sg(Ct())||'0'}°</b>. Ponle la Ct del ejercicio antes de trazar con Da o Ra, o conviértelos tú y traza con Dv y Rv. <button class="btn alt" id="exCt" style="padding:1px 8px;margin-left:4px">Ajustar Ct</button></div>`:''}
-   <p class="hint">${analytic?'Ejercicio de cálculo por latitud media. Trabaja en la hoja; no necesitas situar estos puntos en la carta L105.':mc?'Preguntas oficiales de Patrón de Yate. Este modo permite consultar ayuda; el bloque de carta admite hasta 3 fallos.':'Resuelve sobre la carta y escribe tu resultado. La solución se calcula sobre esta misma carta y puede diferir unas décimas de la impresa en los apuntes.'}</p>
+   ${/\b(Da|Ra|Za)\b|aguja/.test(x.html)?paper?.active?'<div class="note">Datos de aguja: aplica tú la Ct del enunciado antes de trazar. Verdadero = aguja + Ct, con su signo. En Modo papel no hay conversiones automáticas.</div>':`<div class="note">Este ejercicio da datos <b>de aguja</b>. Los útiles los convierten con la Ct de Condiciones, que ahora es <b id="exCtNow">${sg(Ct())||'0'}°</b>. Ponle la Ct del ejercicio antes de trazar con Da o Ra, o conviértelos tú y traza con Dv y Rv. <button class="btn alt" id="exCt" style="padding:1px 8px;margin-left:4px">Ajustar Ct</button></div>`:''}
+   <p class="hint">${paper?.active?'Lee las escalas y resuelve con los útiles manuales. Comprueba tu respuesta al terminar. Las ayudas y soluciones vuelven al salir de Modo papel.':analytic?'Ejercicio de cálculo por latitud media. Trabaja en la hoja; no necesitas situar estos puntos en la carta L105.':mc?'Preguntas oficiales de Patrón de Yate. Este modo permite consultar ayuda; el bloque de carta admite hasta 3 fallos.':'Resuelve sobre la carta y escribe tu resultado. La solución se calcula sobre esta misma carta y puede diferir unas décimas de la impresa en los apuntes.'}</p>
    ${mc?'<button class="text-button" id="exReset">Reiniciar respuestas de este examen</button>':''}`;
    syncPracticeControls();}
 const mark=(el,ok)=>{el.textContent=ok?'✓ correcto':'✗ revisa';el.className=ok?'ok':'ko';};
@@ -1484,7 +1583,7 @@ $('#pane-ejercicios').addEventListener('click',e=>{const x=S.ex;if(!x)return;
 });
 $('#quest').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.mis!=null){if(S.guide&&S.guide.mis===+b.dataset.mis){$('#pane-ejercicios').scrollTop=0;return;}startMission(+b.dataset.mis);}
-  if(b.id==='misOpen'){S.game.open=true;save();renderQuest();}});
+});
 $('#chipRank').onclick=()=>{$('#panel').hidden=false;showTab('ejercicios');setLearningTab('misiones');$('#pane-ejercicios').scrollTop=0;requestAnimationFrame(resize);};
 $('#exLoad').onclick=()=>{
   if(learning.mode==='examen'){
@@ -1509,26 +1608,116 @@ function loop(ts){const dt=Math.min(.1,(ts-lastTs)/1000||0);lastTs=ts;
   requestAnimationFrame(loop);}
 
 /* ---------- Arranque ---------- */
-try{const s=JSON.parse(localStorage.getItem('cartaEstrechoPY.v3')||'null');if(s&&Array.isArray(s.objs)){S.objs=s.objs;S.dm=s.dm||0;S.dv=s.dv||0;S.ctx=s.ctx||null;S.nid=s.nid||1000;S.exam=s.exam||{};if(TH[s.tema])S.tema=s.tema;Object.assign(S.cond,s.cond||{});S.stripMin=!!s.stripMin;Object.assign(S.simPar,s.simPar||{});if(s.game&&s.game.st)S.game=s.game;}else throw 0;}
+function setPaper(active){
+  if(active===paper.active)return;
+  inert=null;zt=null;sim.run=false;S.pend=[];S.snap=null;S.cur=null;pop.hidden=true;
+  if(active){
+    paperSaved={tema:S.tema,guide:S.guide,ex:S.ex,panel:$('#panel').hidden,workspace:document.body.dataset.workspace||'carta',hash:location.hash};
+    S.guide=null;setTool('mover');setWorkspace('carta');
+    document.body.dataset.practice='paper';paper.setActive(true);setTema('papel');
+    $('#rail').inert=true;showTab('ejercicios');setLearningTab('practica');$('#panel').hidden=true;
+  }else{
+    paper.setActive(false);delete document.body.dataset.practice;$('#rail').inert=false;
+    if(paperSaved){setTema(paperSaved.tema);if(S.ex===paperSaved.ex){S.guide=paperSaved.guide;setWorkspace(paperSaved.workspace);}$('#panel').hidden=paperSaved.panel;}
+    setTool('mover');
+  }
+  $('#paperToggle').setAttribute('aria-pressed',active);$('#paperToggle').textContent=active?'Salir de Modo papel':'Modo papel';
+  const hash=active?'#papel':paperSaved?.hash==='#papel'?'':paperSaved?.hash||'';
+  history.replaceState(null,'',location.pathname+location.search+hash);
+  $$('#exSel option').forEach(o=>{const v=o.value,analytic=v.startsWith('g:')?loxTopics.includes(v.slice(2)):['loxDir','loxInv'].includes(FIX[+v.slice(2)]?.[1]);o.disabled=active&&analytic;o.hidden=active&&analytic;});
+  $$('#exSel optgroup').forEach(g=>g.hidden=[...g.children].every(o=>o.hidden));
+  if(active&&$('#exSel').selectedOptions[0]?.disabled)$('#exSel').value='g:ct';
+  $('#hud').textContent='';renderEx();renderQuest();renderGbar();resize();fit();
+}
+paper=Papel.mount({svg:$('#paperSurface'),rail:$('#paperRail'),controls:$('#paperControls'),getView:()=>S.view,
+  panBy:(x,y)=>{S.view.tx+=x;S.view.ty+=y;applyView();},zoomAt,
+  stopMotion:()=>{inert=null;zt=null;}});
+$('#paperToggle').onclick=()=>setPaper(!paper.active);
+try{const s=JSON.parse(localStorage.getItem('cartaEstrechoPY.v3')||'null');if(s&&Array.isArray(s.objs)){S.objs=s.objs;S.dm=s.dm||0;S.dv=s.dv||0;S.ctx=s.ctx||null;S.nid=s.nid||1000;S.exam=s.exam||{};if(location.hash&&TH[s.tema])S.tema=s.tema;Object.assign(S.cond,s.cond||{});S.stripMin=!!s.stripMin;Object.assign(S.simPar,s.simPar||{});if(s.game&&s.game.st)S.game=s.game;}else throw 0;}
 catch(e){const d={demo:true},P=interLL(LM.almina.p,24,LM.carnero.p,113);
   [mkRay(LM.almina.p,24,'Punta Almina',d),mkRay(LM.carnero.p,113,'Punta Carnero',d),mkPt(P,'S',d)].forEach(add);}
 writeCond();trInputs();condChanged();setTool('mover');setTema(S.tema);renderList();renderQuest();syncPracticeControls();
-// Landing links open the requested section without starting or clearing an activity.
+// A mission number starts that activity. Section links open the corresponding tools.
 const entry=location.hash.slice(1);
+if(!entry&&matchMedia('(max-width:860px)').matches)$('#panel').hidden=true;
 if(['misiones','examenes','practica'].includes(entry)){
   $('#panel').hidden=false;showTab('ejercicios');
   setLearningTab(entry==='misiones'?'misiones':'practica');
-  if(entry!=='misiones')setPracticeMode(entry==='examenes'?'examen':'libre');
+  const params=new URLSearchParams(location.search);
+  if(entry==='misiones'&&params.has('mision')){
+    const numero=Number(params.get('mision'));
+    if(Number.isInteger(numero)&&numero>=1&&numero<=MIS.length)startMission(numero-1);
+  }else if(entry==='misiones'){
+    $('#missionCatalog').open=true;
+  }else if(entry==='examenes'){
+    const examIndex=EXAM.findIndex(ex=>ex.id===params.get('convocatoria'));
+    if(examIndex>=0)$('#examSel').value=String(examIndex);
+    setPracticeMode('examen');
+  }else if(entry==='practica'){
+    const topic=params.get('tema');
+    $('#exSel').value='g:'+(Object.hasOwn(GEN,topic)?topic:'rumbo');
+    setPracticeMode('libre');
+  }
 }else if(entry==='loxodromica'){loadEx('f:'+FIX.findIndex(f=>f[1]==='loxDir'));}
 else if(entry==='barco'){$('#panel').hidden=true;setTool('barco');}
 new ResizeObserver(resize).observe(stage);resize();
+if(entry==='papel')setPaper(true);
 // The mobile notebook leaves the header and bottom tool rail available.
 const layoutObserver=new ResizeObserver(()=>{
   document.body.style.setProperty('--header-height',$('header').getBoundingClientRect().height+'px');
-  document.body.style.setProperty('--rail-height',$('#rail').getBoundingClientRect().height+'px');
+  document.body.style.setProperty('--rail-height',($('#rail').getBoundingClientRect().height||$('#paperRail').getBoundingClientRect().height)+'px');
 });
-layoutObserver.observe($('header'));layoutObserver.observe($('#rail'));
+layoutObserver.observe($('header'));layoutObserver.observe($('#rail'));layoutObserver.observe($('#paperRail'));
 new ResizeObserver(updBarH).observe(bar);
+const tutorial=$('#chartTutorial'), tourButton=$('#openTutorial');
+const tourTitles=['Muévete por el Estrecho','Traza tu primer rumbo','Elige cómo practicar'];
+const tourKey='cartaEstrechoPY.guia.v1';
+let tourIndex=0;
+function renderTour(index){
+  tourIndex=index;
+  $('#tourTitle').textContent=tourTitles[index];
+  $('#tourProgress').textContent='Paso '+(index+1)+' de '+tourTitles.length;
+  $$('#tourSteps > section').forEach((section,i)=>section.hidden=i!==index);
+  $('#tourExample').hidden=index!==1;
+  $('#tourSkip').hidden=index!==0;
+  $('#tourBack').hidden=index===0;
+  $('#tourNext').textContent=index===tourTitles.length-1?'Volver a la carta':'Siguiente →';
+  if(tutorial.open)$('#tourTitle').focus();
+}
+function openTour(){
+  $('#tourExample').classList.remove('has-route');
+  $('#tourA').disabled=false;
+  $('#tourB').disabled=true;
+  $('#tourHint').textContent='Toca A para marcar la salida.';
+  renderTour(0);
+  tutorial.showModal();
+  $('#tourTitle').focus();
+}
+$('#tourA').onclick=()=>{
+  $('#tourB').disabled=false;
+  $('#tourHint').textContent='Ahora toca B para marcar la llegada.';
+  $('#tourB').focus();
+  $('#tourA').disabled=true;
+};
+$('#tourB').onclick=()=>{
+  $('#tourExample').classList.add('has-route');
+  $('#tourHint').textContent='Tramo trazado. En la carta verás su rumbo y su distancia en millas.';
+  $('#tourNext').focus();
+  $('#tourB').disabled=true;
+};
+$('#tourNext').onclick=()=>tourIndex===tourTitles.length-1?tutorial.close():renderTour(tourIndex+1);
+$('#tourBack').onclick=()=>renderTour(tourIndex-1);
+$('#tourSkip').onclick=$('#tourClose').onclick=()=>tutorial.close();
+tutorial.addEventListener('close',()=>{
+  try{localStorage.setItem(tourKey,'1');}catch{}
+  tourButton.focus({preventScroll:true});
+});
+tourButton.onclick=openTour;
+if(!entry){
+  let seen=false;
+  try{seen=localStorage.getItem(tourKey)==='1';}catch{}
+  if(!seen)openTour();
+}
 requestAnimationFrame(loop);
 window.__carta={S,LM,brg,dist,dest,PL,fPos,EX,GEN,FIX,EXAM,interLL,plane2px,px2plane,tri,click,setTool,scrOf,loadEx,sim,simSet,setTema,isLand};
 })();

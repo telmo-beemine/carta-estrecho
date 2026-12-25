@@ -1,0 +1,7 @@
+{
+  "name": "carta-del-estrecho",
+  "private": true,
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

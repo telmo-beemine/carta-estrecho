@@ -30,7 +30,7 @@ button {
   touch-action: manipulation;
 }
 
-button: disabled {
+button:disabled {
   opacity: .45;
   cursor: default;
 }
@@ -72,14 +72,15 @@ header {
   color: var(--accent);
 }
 
-.brand b {
+.brand h1 {
+  margin: 0;
   font-family: var(--f-ui);
   font-size: 20px;
   font-weight: 600;
   letter-spacing: -.04em;
 }
 
-.brand b i {
+.brand h1 i {
   font-style: normal;
   color: inherit;
 }
@@ -1440,7 +1441,7 @@ ol.glog li.cur {
   background: var(--field);
 }
 
-input: hover,select:hover {
+input:hover,select:hover {
   border-color: var(--rule-hover);
 }
 
@@ -1448,7 +1449,7 @@ input[type=radio],input[type=checkbox] {
   flex-shrink: 0;
 }
 
-button: disabled:hover {
+button:disabled:hover {
   filter: none;
 }
 
@@ -1630,15 +1631,9 @@ button: disabled:hover {
   background: var(--panel);
 }
 
-.mission-item:hover:not(:disabled) {
+.mission-item:hover {
   background: var(--panel2);
   border-color: var(--rule-hover);
-}
-
-.mission-item:disabled {
-  opacity: 1;
-  color: var(--muted);
-  background: var(--field);
 }
 
 .mission-item.is-current,
@@ -1895,7 +1890,7 @@ button: disabled:hover {
     font-size: 11px;
     padding: 6px 8px;
   }
-  .brand b {
+  .brand h1 {
     font-size: 18px;
   }
   .brand span {
@@ -1912,7 +1907,7 @@ button: disabled:hover {
     gap: 10px 8px;
     padding: 12px;
   }
-  .brand b {
+  .brand h1 {
     font-size: 17px;
   }
   .brand span {
@@ -2160,3 +2155,59 @@ body[data-workspace="lox"] .readout,
 body[data-workspace="lox"] #conds,
 body[data-workspace="lox"] .chip.rank { display: none; }
 body[data-workspace="lox"] .hbtns { grid-column: 2; grid-row: 1; }
+
+/* The tutorial uses the same local chart layers as the drawing surface. */
+.hbtns #openTutorial {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid var(--rule);
+}
+.chart-tutorial {
+  width: min(440px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  padding: 0;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  border-radius: 18px;
+  box-shadow: 0 20px 70px #11282244;
+}
+.chart-tutorial::backdrop { background: rgb(9 32 37 / 42%); }
+.tour-top, .tour-actions { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.tour-top { padding: 8px 14px 8px 22px; color: var(--muted); font-weight: 500; font-size: 13px; }
+.tour-map {
+  position: relative;
+  height: clamp(90px, 22dvh, 156px);
+  background-color: #9dc6d8;
+  background-image: url("tinta.jpg"), url("base_dia.jpg");
+  background-position: 64% 57%;
+  background-size: 130% auto;
+  background-blend-mode: multiply, normal;
+}
+.tour-example, .tour-example svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.tour-example svg { visibility: hidden; }
+.tour-example.has-route svg { visibility: visible; }
+.tour-example line { stroke: #76276f; stroke-width: 4; vector-effect: non-scaling-stroke; }
+.tour-example button {
+  position: absolute; transform: translate(-50%, -50%); height: 42px; width: 42px;
+  border-radius: 50%; border: 2px solid white; background: #204e48; color: white; font-weight: 700;
+  box-shadow: 0 1px 5px #14342c80;
+}
+.tour-example button:disabled { opacity: 1; background: #465f5c; }
+#tourA { left: 25%; top: 68%; }
+#tourB { left: 73%; top: 31%; }
+.tour-content { padding: 18px clamp(18px, 5vw, 26px) 22px; }
+#tourProgress { margin: 0; font-size: 12px; font-weight: 600; color: var(--accent); }
+#tourTitle { margin: 6px 0 12px; font-size: clamp(22px, 4vw, 28px); line-height: 1.15; letter-spacing: -.045em; }
+#tourTitle:focus { outline: none; }
+#tourSteps p { margin: 8px 0 0; line-height: 1.55; }
+#tourSteps #tourHint { color: var(--accent); font-size: 13px; }
+.tour-actions { margin-top: 20px; }
+.tour-actions button { min-height: 42px; }
+.tour-quiet { padding: 6px 4px; color: var(--muted); background: transparent; border: 0; }
+@media (max-width: 600px) {
+  header .hbtns, body[data-workspace="lox"] header .hbtns { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; flex-wrap: wrap; }
+  header .readout { grid-column: 2; grid-row: 1; min-width: 0; font-size: 10px; align-self: center; padding: 5px; }
+  header .hbtns > button { padding-inline: 6px; }
+}
