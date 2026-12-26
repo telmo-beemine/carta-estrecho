@@ -39,6 +39,16 @@ GitHub Pages publica la raíz de la rama `codex/beta-publica`. Para actualizar l
 
 El paquete predeterminado contiene las URL públicas de https://cursosdebarco.com/ y el archivo CNAME que vincula GitHub Pages al dominio. Conserva este archivo al publicar. Para probar otro destino, usa la opción `--base-url` con su URL HTTPS.
 
+## Cursos y experiencias
+
+`cursos/` compara cursos y experiencias náuticas. Sus páginas se generan: no edites los HTML a mano.
+
+1. Edita `data/cursos.json`: cada línea es una oferta. Actualiza `revisado` con la fecha de la revisión.
+2. Ejecuta `python3 scripts/generar_cursos.py`. Rehace las páginas, las tablas de precios, los datos estructurados y el mapa del sitio.
+3. Ejecuta las pruebas y crea el ZIP con `python3 preparar_publicacion.py`.
+
+Los textos de cada actividad están en `scripts/generar_cursos.py`. Las fotos de `img/cursos/` son de ejemplo (Unsplash); sustitúyelas por las de cada escuela cuando las tengas.
+
 ## Reportar un problema
 
 Abre un [issue](https://github.com/telmo-beemine/carta-estrecho/issues) indicando el navegador, los pasos para reproducir el problema y, si es posible, una captura sin datos personales.

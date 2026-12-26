@@ -14,7 +14,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 ROOT = Path(__file__).resolve().parent
 PUBLIC_URL = 'https://cursosdebarco.com/'
 FILES = ['index.html', 'styles.css', 'theme.css', 'landing.js', 'sitemap.xml', 'robots.txt', 'temario-per/resumen-per.pdf', '.nojekyll']
-DIRECTORIES = ['requisitos-per', 'del-pnb-al-per', 'img', 'fonts', 'carta', 'estabilidad', 'ejercicios-carta-per', 'data', 'examenes-per',
+DIRECTORIES = ['cursos', 'requisitos-per', 'del-pnb-al-per', 'img', 'fonts', 'carta', 'estabilidad', 'ejercicios-carta-per', 'data', 'examenes-per',
                'examenes-patron-de-yate', 'capitan-de-yate-loxodromica', 'per', 'temario-per',
                'test-per-madrid', 'test-per-andalucia', 'test-per-cataluna', 'test-per-valencia',
                'test-per-baleares', 'ejercicios-carta-nautica-per',
