@@ -7,7 +7,7 @@ from urllib.parse import urljoin, urlsplit, unquote, parse_qs
 from lxml import etree, html
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = 'https://telmo-beemine.github.io/carta-estrecho/'
+BASE = 'https://cursosdebarco.com/'
 
 
 def route(url):
@@ -29,6 +29,8 @@ class PublicPages(unittest.TestCase):
                 self.assertTrue(u.startswith(BASE))
                 d = self.docs[route(u)]
                 self.assertEqual(d.xpath('//link[@rel="canonical"]/@href'), [u])
+                self.assertEqual(d.xpath('//meta[@property="og:url"]/@content'), [u])
+                self.assertTrue(d.xpath('string(//meta[@property="og:image"]/@content)').startswith(BASE))
                 self.assertEqual(len(d.xpath('//h1')), 1)
                 self.assertNotIn('noindex', d.xpath('string(//meta[@name="robots"]/@content)').lower())
                 for values, xp in [(titles, '//title/text()'), (descriptions, '//meta[@name="description"]/@content')]:

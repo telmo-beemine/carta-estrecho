@@ -12,7 +12,7 @@ from urllib.parse import urljoin
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent
-BETA = 'https://telmo-beemine.github.io/carta-estrecho/'
+PUBLIC_URL = 'https://cursosdebarco.com/'
 FILES = ['index.html', 'styles.css', 'theme.css', 'landing.js', 'sitemap.xml', 'robots.txt', 'temario-per/resumen-per.pdf', '.nojekyll']
 DIRECTORIES = ['requisitos-per', 'del-pnb-al-per', 'img', 'fonts', 'carta', 'estabilidad', 'ejercicios-carta-per', 'data', 'examenes-per',
                'examenes-patron-de-yate', 'capitan-de-yate-loxodromica', 'per', 'temario-per',
@@ -50,7 +50,7 @@ def write_release(archive, paths, base):
         name = path.relative_to(ROOT).as_posix()
         data = path.read_bytes()
         if path.suffix == '.html':
-            pages.append((name, data.decode().replace(BETA, base)))
+            pages.append((name, data.decode().replace(PUBLIC_URL, base)))
             continue
         if path.suffix in {'.css', '.js'}:
             data = compact(executable, data, path.suffix[1:], 'vendor' in path.parts)
@@ -58,7 +58,7 @@ def write_release(archive, paths, base):
         elif path.suffix == '.json':
             data = json.dumps(json.loads(data), ensure_ascii=False, separators=(',', ':')).encode()
         elif path.suffix == '.xml' or name == 'robots.txt':
-            data = data.replace(BETA.encode(), base.encode())
+            data = data.replace(PUBLIC_URL.encode(), base.encode())
         archive.writestr(name, data)
 
     for name, html in pages:
@@ -84,7 +84,7 @@ def write_release(archive, paths, base):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--base-url', default=BETA, help='Dirección HTTPS pública, con su ruta si la tiene')
+    parser.add_argument('--base-url', default=PUBLIC_URL, help='Dirección HTTPS pública, con su ruta si la tiene')
     args = parser.parse_args()
     base = args.base_url.rstrip('/') + '/'
     parts = urlsplit(base)
@@ -95,11 +95,13 @@ def main():
     paths = [ROOT / name for name in FILES]
     for folder in DIRECTORIES:
         paths.extend(sorted(p for p in (ROOT / folder).rglob('*') if p.suffix in EXTENSIONS and p.is_file()))
-    output = ROOT / ('Cursos-de-Barco-web.zip' if base == 'https://cursosdebarco.com/'
+    output = ROOT / ('Cursos-de-Barco-web.zip' if base == PUBLIC_URL
                      else 'Carta-del-Estrecho-web.zip')
     with tempfile.TemporaryDirectory(dir=ROOT) as temp:
         staging = Path(temp) / output.name
         with ZipFile(staging, 'w', compression=ZIP_DEFLATED) as archive:
+            if base == PUBLIC_URL:
+                archive.writestr('CNAME', parts.hostname)
             write_release(archive, paths, base)
         staging.replace(output)
     print(output)
