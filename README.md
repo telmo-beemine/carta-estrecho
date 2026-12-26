@@ -1,4 +1,4 @@
-# Carta del Estrecho · Beta
+# Cursos de Barco · Beta
 
 Herramienta gratuita para estudiar el PER por libre, resolver exámenes de Patrón de Yate y practicar sobre la carta L105.
 
@@ -34,6 +34,10 @@ GitHub Pages publica la raíz de la rama `codex/beta-publica`. Para actualizar l
 - `theme.css`: variables visuales compartidas.
 - `styles.css` y `landing.js`: diseño e interacciones de la portada.
 - `img/`: imágenes de la portada.
+
+### Dominio cursosdebarco.com
+
+El paquete predeterminado mantiene la URL de la beta. Para generar la versión del dominio propio usa `python3 preparar_publicacion.py --base-url https://cursosdebarco.com/`. Esta versión actualiza las URL canónicas, los datos estructurados, las vistas previas, el mapa del sitio y la referencia de robots.txt. Publica esa versión cuando el dominio sirva la web por HTTPS. Comprueba que las rutas anteriores redirijan a su equivalente y registra el nuevo mapa en Search Console.
 
 ## Reportar un problema
 
@@ -73,7 +77,7 @@ Para preparar la herramienta de publicación, instala esbuild una vez con `npm i
 
 ## Estudiar el PER por libre
 
-Empieza por [el plan de estudio](https://telmo-beemine.github.io/carta-estrecho/estudiar-per-por-libre/). La revisión de los modelos online y las 13 misiones de carta están abiertas sin registro. La calculadora de fallos aplica los criterios del examen completo de 45 preguntas del [anexo II del RD 875/2014](https://www.boe.es/buscar/act.php?id=BOE-A-2014-10344#anii). El test corto es de práctica. Los cuadernillos usan la plantilla de su convocatoria.
+Empieza por [el plan de estudio](https://telmo-beemine.github.io/carta-estrecho/estudiar-per-por-libre/). La revisión de los modelos online y las 13 misiones de carta están abiertas sin registro. La calculadora de fallos aplica los criterios del examen completo de 45 preguntas del [anexo II del RD 875/2014](https://www.boe.es/buscar/act.php?id=BOE-A-2014-10344#ai-2). El test corto es de práctica. Los cuadernillos usan la plantilla de su convocatoria.
 
 El archivo `robots.txt` generado sirve cuando se instala en la raíz del dominio. En Pages la web ocupa una subcarpeta y los buscadores consultan el archivo de la raíz del dominio. Envía [el mapa del sitio](https://telmo-beemine.github.io/carta-estrecho/sitemap.xml) a Search Console al verificar la propiedad.
 

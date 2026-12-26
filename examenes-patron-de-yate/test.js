@@ -55,7 +55,7 @@ async function start() {
   }
   const title = booklet?.name || (exam === 'fallos' ? 'Repaso de fallos' : 'Test aleatorio');
   $('titulo').textContent = title;
-  document.title = title + ' | Test de Patrón de Yate';
+  document.title = title + ' | Test de Patrón de Yate | Cursos de Barco';
   $('contexto').textContent = ['Patrón de Yate', study ? 'Estudio con explicación' : 'Examen con corrección final', subjects[subject]].filter(Boolean).join(' · ');
 
   function progress() {

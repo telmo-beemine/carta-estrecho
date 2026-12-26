@@ -14,12 +14,12 @@ from zipfile import ZIP_DEFLATED, ZipFile
 ROOT = Path(__file__).resolve().parent
 BETA = 'https://telmo-beemine.github.io/carta-estrecho/'
 FILES = ['index.html', 'styles.css', 'theme.css', 'landing.js', 'sitemap.xml', 'robots.txt', 'temario-per/resumen-per.pdf', '.nojekyll']
-DIRECTORIES = ['img', 'fonts', 'carta', 'estabilidad', 'ejercicios-carta-per', 'data', 'examenes-per',
+DIRECTORIES = ['requisitos-per', 'del-pnb-al-per', 'img', 'fonts', 'carta', 'estabilidad', 'ejercicios-carta-per', 'data', 'examenes-per',
                'examenes-patron-de-yate', 'capitan-de-yate-loxodromica', 'per', 'temario-per',
                'test-per-madrid', 'test-per-andalucia', 'test-per-cataluna', 'test-per-valencia',
                'test-per-baleares', 'ejercicios-carta-nautica-per',
                'practicar-per', 'estudiar-per-por-libre', 'fallos-examen-per', 'test-per-murcia', 'test-per-gratis']
-EXTENSIONS = {'.html', '.css', '.js', '.json', '.jpg', '.png', '.ttf', '.txt'}
+EXTENSIONS = {'.html', '.css', '.js', '.json', '.jpg', '.png', '.svg', '.ttf', '.txt'}
 
 
 PAGE_ASSET = re.compile(r'(<link rel="stylesheet" href="|<script\b[^>]*?\bsrc=")([^"]+)(")')
@@ -95,7 +95,8 @@ def main():
     paths = [ROOT / name for name in FILES]
     for folder in DIRECTORIES:
         paths.extend(sorted(p for p in (ROOT / folder).rglob('*') if p.suffix in EXTENSIONS and p.is_file()))
-    output = ROOT / 'Carta-del-Estrecho-web.zip'
+    output = ROOT / ('Cursos-de-Barco-web.zip' if base == 'https://cursosdebarco.com/'
+                     else 'Carta-del-Estrecho-web.zip')
     with tempfile.TemporaryDirectory(dir=ROOT) as temp:
         staging = Path(temp) / output.name
         with ZipFile(staging, 'w', compression=ZIP_DEFLATED) as archive:

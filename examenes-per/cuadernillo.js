@@ -17,7 +17,7 @@ function show(doc) {
   back.href = './?zona=' + encodeURIComponent(doc.lugar);
   back.textContent = '← Exámenes PER · ' + doc.lugar;
   root.replaceChildren();
-  document.title = doc.titulo + ' · Hoja de práctica PER';
+  document.title = doc.titulo + ' · Hoja de práctica PER | Cursos de Barco';
   element('h1', doc.titulo);
   element('p', doc.resuelto ? 'El documento oficial incluye las respuestas. Utiliza esta hoja para llevar la cuenta de tus aciertos.' : 'Abre el cuadernillo en otra pestaña. Lee cada pregunta y marca aquí la opción que elijas.');
   const links = element('nav','');

@@ -1,6 +1,7 @@
 import { corregirPER } from './motor.js';
 
 const root = document.querySelector('#lector');
+const guide = document.querySelector('#guia-examen');
 const params = new URLSearchParams(location.search);
 const key = window.PER.examKey;
 let bank, booklets, exam, attempt, attempts = {}, interval, clock;
@@ -34,6 +35,7 @@ function catalog() {
   reset();
   const region = params.get('zona');
   heading(region ? 'Exámenes PER · ' + region : 'Exámenes oficiales del PER');
+  if (!region && guide) root.append(guide);
   const locales = bank.filter(e => !region || e.lugar === region);
   const documents = booklets.filter(e => !region || e.lugar === region);
   const nav = el('nav', '', root);
