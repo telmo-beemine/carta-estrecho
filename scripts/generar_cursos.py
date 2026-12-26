@@ -18,7 +18,7 @@ MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre no
 ANO, MES, DIA = DATOS['revisado'].split('-')
 FECHA = f'{int(DIA)} de {MESES[int(MES)-1]} de {ANO}'
 MES_ANO = f'{MESES[int(MES)-1]} de {ANO}'
-ISSUES = 'https://github.com/telmo-beemine/carta-estrecho/issues'
+CORREO = 'info@cursosdebarco.com'
 E = lambda s: html.escape(str(s), quote=True)
 UNIDAD = {'persona': 'persona', 'plaza': 'plaza', 'sesión': 'sesión', 'día': 'día', 'equipo': 'equipo', 'barco': 'barco'}
 
@@ -290,7 +290,7 @@ def documento(p, cuerpo, raiz, url, foto, datos):
 {SIMBOLOS}
 {cab}
 {cuerpo}
-<section class="container cu-aviso"><p>Cursos de Barco compara ofertas publicadas por otras webs. Los precios son orientativos, se revisaron el {FECHA} y la reserva se hace en la web de cada oferta. ¿Es tu escuela? <a href="{ISSUES}">Pide que actualicemos o retiremos la ficha</a>.</p>
+<section class="container cu-aviso"><p>Cursos de Barco compara ofertas publicadas por otras webs. Los precios son orientativos, se revisaron el {FECHA} y la reserva se hace en la web de cada oferta. ¿Es tu escuela? Escríbenos a <a href="mailto:{CORREO}?subject=Ficha%20de%20mi%20escuela">{CORREO}</a> para actualizar o retirar la ficha.</p>
 <details><summary>Fotos y mapa</summary><p>Las fotos son de ejemplo y no muestran las escuelas. Autores, en Unsplash: {cred}. Mapa: es-atlas, con datos del Instituto Geográfico Nacional, y Natural Earth.</p></details></section>
 {FILTROS}
 {pie}
