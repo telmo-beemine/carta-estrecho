@@ -95,6 +95,8 @@
 .cu-tabla table { width:100%; border-collapse:collapse; font-size:15px; font-variant-numeric:tabular-nums; }
 .cu-tabla th, .cu-tabla td { padding:11px 10px; border-bottom:1px solid var(--rule); text-align:right; }
 .cu-tabla th:first-child { text-align:left; padding-left:0; min-width:150px; }
+.cu-tabla td { white-space:nowrap; }
+.cu-compara td { white-space:normal; }
 .cu-tabla thead th { font-size:13px; font-weight:500; color:var(--muted); vertical-align:bottom; }
 .cu-tabla tbody th { font-weight:500; }
 .cu .cu-nota { font-size:14px; margin-top:12px; }
@@ -185,3 +187,16 @@
   .cu-tabla th:first-child { min-width:118px; }
 }
 @media (prefers-reduced-motion:reduce) { .cu * { transition:none !important; scroll-behavior:auto !important; } }
+
+/* Escuelas: etiqueta, contacto y comparativa */
+.cu-pic { position:relative; }
+.cu-tag { position:absolute; left:11px; top:11px; background:#fffffff2; border-radius:99px; padding:3px 10px; font-size:12.500px; font-weight:600; line-height:1.5; box-shadow:0 1px 4px #0002; }
+.cu-inc { font-size:17px; letter-spacing:-.02em; margin:22px 0 6px; }
+.cu-con { display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:10px; }
+.cu-guia section > h3 { font-size:18px; letter-spacing:-.03em; margin:30px 0 0; }
+.cu-compara th:first-child a { text-decoration:underline; text-underline-offset:3px; }
+.cu-compara td, .cu-compara thead th { text-align:left; }
+.cu-compara td:last-child, .cu-compara thead th:last-child { text-align:right; white-space:nowrap; }
+.cu-compara td { color:#4d544f; line-height:1.4; }
+.cu-guia section:has(.cu-compara) { max-width:1080px; }
+@media (max-width:600px) { .cu-compara table { min-width:620px; } .cu-tag { font-size:11.500px; padding:3px 8px; left:8px; top:9px; } }
