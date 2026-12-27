@@ -43,11 +43,19 @@ El paquete predeterminado contiene las URL públicas de https://cursosdebarco.co
 
 `cursos/` compara cursos y experiencias náuticas. Sus páginas se generan: no edites los HTML a mano.
 
-1. Edita `data/cursos.json`: cada línea es una oferta. Actualiza `revisado` con la fecha de la revisión.
-2. Ejecuta `python3 scripts/generar_cursos.py`. Rehace las páginas, las tablas de precios, los datos estructurados y el mapa del sitio.
-3. Ejecuta las pruebas y crea el ZIP con `python3 preparar_publicacion.py`.
+- `data/escuelas.json`: titulaciones y prácticas, con precios de las webs de las escuelas. Lo escribe `scripts/sync_escuelas.py` a partir del agente. No lo edites.
+- `data/cursos.json`: surf, paddle surf, vela, kitesurf, windsurf y titulaciones de zonas sin escuelas en el agente. Se edita a mano: cada línea es una oferta. Actualiza `revisado` con la fecha.
 
-Los textos de cada actividad están en `scripts/generar_cursos.py`. Las fotos de `img/cursos/` son de ejemplo (Unsplash); sustitúyelas por las de cada escuela cuando las tengas.
+Tras cambiar datos o textos, ejecuta `python3 scripts/generar_cursos.py`, las pruebas y `python3 preparar_publicacion.py`.
+
+### Actualización automática
+
+`.github/workflows/sync-cursos.yml` descarga los cursos una vez al día, rehace las páginas, pasa las pruebas y publica solo la sección de cursos. Si la API falla, llega vacía o pierde más de la mitad de los cursos, no cambia nada.
+
+- Secreto `COURSES_API_URL`: dirección de la API. Sin él, la tarea termina sin actualizar.
+- Variable opcional `COURSES_API_MODE`: `live` (por defecto, todo lo que no esté rechazado) o `publicado` (solo lo aprobado en la hoja).
+
+Solo se crea una página por provincia con tres cursos o más y precios de al menos dos escuelas. Las fotos de `img/cursos/` son de ejemplo (Unsplash): no se usan las de las escuelas sin su permiso.
 
 ## Reportar un problema
 
