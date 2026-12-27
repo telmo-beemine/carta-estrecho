@@ -50,12 +50,12 @@ Tras cambiar datos o textos, ejecuta `python3 scripts/generar_cursos.py`, las pr
 
 ### Actualización automática
 
-`.github/workflows/sync-cursos.yml` descarga los cursos una vez al día, rehace las páginas, pasa las pruebas y publica solo la sección de cursos. Si la API falla, llega vacía o pierde más de la mitad de los cursos, no cambia nada.
+`.github/workflows/sync-cursos.yml` descarga los cursos cada hora, rehace las páginas, pasa las pruebas y publica solo la sección de cursos. Si la API falla, llega vacía o pierde más de la mitad de los cursos, no cambia nada.
 
 - Secreto `COURSES_API_URL`: dirección de la API. Sin él, la tarea termina sin actualizar.
 - Variable opcional `COURSES_API_MODE`: `live` (por defecto, todo lo que no esté rechazado) o `publicado` (solo lo aprobado en la hoja).
 
-Solo se crea una página por provincia con tres cursos o más y precios de al menos dos escuelas. Las fotos de `img/cursos/` son de ejemplo (Unsplash): no se usan las de las escuelas sin su permiso.
+Las páginas por titulación y provincia se crean y se retiran solas. Solo se crea una página por provincia con tres cursos o más y precios de al menos dos escuelas. Las fotos de `img/cursos/` son de ejemplo (Unsplash): no se usan las de las escuelas sin su permiso.
 
 ## Reportar un problema
 

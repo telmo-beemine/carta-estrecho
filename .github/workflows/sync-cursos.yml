@@ -2,8 +2,7 @@ name: Actualizar cursos de escuelas
 
 on:
   schedule:
-    - cron: '17 5 * * *'
-      timezone: Europe/Madrid
+    - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
       solo_prueba:
@@ -25,7 +24,7 @@ jobs:
     permissions:
       contents: write
     outputs:
-      cambios: ${{ steps.guardar.outputs.cambios }}
+      hecho: ${{ steps.descarga.outputs.hecho }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -53,7 +52,6 @@ jobs:
           python -m unittest discover -s tests -p 'test_seo.py'
           python -m unittest discover -s tests -p 'test_sync_escuelas.py'
       - name: Guardar los cambios
-        id: guardar
         if: steps.descarga.outputs.hecho == 'si' && inputs.solo_prueba != true
         run: |
           git add -A -- cursos data/escuelas.json sitemap.xml
@@ -62,11 +60,11 @@ jobs:
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git commit -m 'Actualizar los cursos de las escuelas'
             git push
-            echo 'cambios=si' >> "$GITHUB_OUTPUT"
           fi
 
   publicar:
-    if: needs.sincronizar.outputs.cambios == 'si'
+    # Compara siempre con lo publicado: si una publicación falla, la siguiente la recupera
+    if: needs.sincronizar.outputs.hecho == 'si' && inputs.solo_prueba != true
     needs: sincronizar
     runs-on: ubuntu-latest
     timeout-minutes: 10
