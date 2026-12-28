@@ -361,6 +361,14 @@ def titulaciones():
     return salida
 
 
+def algunas(nombres, largo=90):
+    """Las primeras escuelas que caben en la descripción, que lee Google: nunca se corta a mitad."""
+    caben = [n for i, n in enumerate(nombres) if len(', '.join(nombres[:i + 1])) <= largo]
+    if len(caben) == len(nombres):
+        return ' (' + ', '.join(nombres[:-1]) + ' y ' + nombres[-1] + ')'
+    return ', entre ellas ' + (', '.join(caben[:-1]) + ' y ' if len(caben) > 1 else '') + caben[-1] if caben else ''
+
+
 def local(p, prov, lista):
     nombre = p['nombre']
     con, completos = con_precio(lista), con_precio([c for c in lista if c.get('paquete') == 'completo'])
@@ -381,11 +389,11 @@ def local(p, prov, lista):
     sin = n - len(con)
     return dict(slug=f'{p["slug"]}/{slug(prov)}', padre=p, provincia=prov, corto=prov, nombre=nombre, foto=p['foto'], cursos=lista, hora=False, lugares=[],
       titulo=f'{Titulo} en {prov}', title=f'{ {"licencia-de-navegacion": "Licencia de navegación", "practicas": "Prácticas náuticas"}.get(p["slug"], "Curso de " + nombre) } en {prov}: {ne} escuelas y precios | Cursos de Barco',
-      desc=f'Compara {n} {de_que} en {prov} de {ne} escuelas ({nombres}). Precios {'desde ' if unico else ''}{rango} en {MES_ESC}, en Cursos de Barco.'[:300],
+      desc=f'Compara {n} {de_que} en {prov} de {ne} escuelas{algunas(escuelas)}. Precios {'desde ' if unico else ''}{rango} en {MES_ESC}, en Cursos de Barco.',
       entrada=entrada, filas=[], compara=lista, con_tipo=p['slug'] not in ('licencia-de-navegacion', 'practicas'),
       nota='Precios publicados por cada escuela, de menor a mayor.' + (f' {cuantas(sin, "curso no publica", "cursos no publican")} su precio.' if sin else ''),
       h_guia=f'Qué encontrarás en {prov}',
-      guia=[('Escuelas', nombres + '.')] + ([('Dónde se practica', ', '.join(puertos) + '. Confirma el punto de salida: algunas escuelas tienen más de una sede.')] if puertos else [('Dónde se practica', 'Varias escuelas tienen más de una sede. Confirma el embalse o puerto antes de reservar.')])
+      guia=[('Escuelas', E(nombres) + '.')] + ([('Dónde se practica', E(', '.join(puertos[:8])) + (' y otros puertos' if len(puertos) > 8 else '') + '. Confirma el punto de salida: algunas escuelas tienen más de una sede.')] if puertos else [('Dónde se practica', 'Varias escuelas tienen más de una sede. Confirma el embalse o puerto antes de reservar.')])
       + ([('Formatos', 'Teoría ' + ' o '.join(({'Presencial': 'presencial', 'Online': 'online', 'Mixto': 'mixta'}[f] for f in formatos)) + '.')] if len(formatos) > 1 else []),
       faq=[(f'¿Cuál es {"el curso completo" if separa else "la opción"} más {"barato" if separa else "barata"} en {prov}?', f'Entre los que publican precio, {barato["escuela"]}: «{E(barato["titulo"])}» por {eur(barato["precio"])}. Comprueba qué incluye antes de decidir.')],
       fuentes='', enlaces=[(f'../', f'{Titulo} en toda España')] + [(f'../../{s}/', nn) for s, nn in ITINERARIO if s != p['slug'] and de(s)])

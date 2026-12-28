@@ -2,7 +2,8 @@ name: Actualizar cursos de escuelas
 
 on:
   schedule:
-    - cron: '17 * * * *'
+    # GitHub se salta muchas ejecuciones programadas: tres intentos por hora para que alguna salga
+    - cron: '7,27,47 * * * *'
   workflow_dispatch:
     inputs:
       solo_prueba:

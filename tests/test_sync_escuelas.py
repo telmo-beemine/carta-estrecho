@@ -76,6 +76,15 @@ class PaginasDeCursos(unittest.TestCase):
             self.assertEqual((ROOT/'cursos'/p['slug']/'index.html').read_text(), g.pagina(p), p['slug'])
         self.assertEqual((ROOT/'cursos/index.html').read_text(), g.portada())
 
+    def test_descripcion_con_muchas_escuelas(self):
+        import generar_cursos as g
+        base = [c for c in g.CURSOS if c['pagina'] == 'per' and c.get('precio') and c.get('paquete') == 'completo'][0]
+        padre = [p for p in g.PAGINAS if p['slug'] == 'per'][0]
+        for nombre, veces in (('Escuela Náutica de Navegación Número', 40), ('A', 2), ('E' * 89, 3)):
+            p = g.local(padre, 'Illes Balears', [{**base, 'escuela': f'{nombre} {i}'} for i in range(veces)])
+            self.assertTrue(p['desc'].endswith('en Cursos de Barco.'), p['desc'])
+            self.assertLess(len(p['desc']), 280)
+
     def test_paginas_locales_con_varias_escuelas(self):
         import generar_cursos as g
         for p in g.PAGINAS:
