@@ -12,3 +12,4 @@
 .aws/
 .openai/
 node_modules/
+__pycache__/

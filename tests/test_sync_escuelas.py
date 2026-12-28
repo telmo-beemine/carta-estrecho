@@ -64,7 +64,16 @@ class Sincronizacion(unittest.TestCase):
             ('completo', 'Patrón de Yate', 'Online', 'PY', 'Teoría a distancia + 48h prácticas de motor'),
             ('otro', 'Capitán de Yate', 'Mixto', 'CY', 'Teoría y/o prácticas de travesía 48h'),
             ('practicas', 'PNB', 'Solo Prácticas', 'Pack', '8h motor + 4h radio'),
-            ('privado', 'Licencia de Navegación', 'Presencial', 'Licencia privada', '6 horas')]:
+            ('privado', 'Licencia de Navegación', 'Presencial', 'Licencia privada', '6 horas'),
+            ('completo', 'PER', 'Mixto', 'PER Completo', 'Teoría online, 12h curso radio y 16h prácticas de motor. Tasas aparte (60€ examen).'),
+            ('completo', 'Patrón de Yate', 'Presencial', 'PY + Prácticas', 'Teoría presencial + prácticas de navegación (48h). Tasas no incluidas.'),
+            ('completo', 'PNB', 'Presencial', 'PNB', '15h teoría + 8h prácticas + 4h radio (prácticas vela opcionales aparte)'),
+            ('teoria', 'Capitán de Yate', 'Mixto', 'CY', 'Preparación teórica. Prácticas y tasas no incluidas.'),
+            ('teoria', 'PER', 'Online', 'PER', 'Curso teórico. Prácticas reglamentarias y tasas oficiales no incluidas.'),
+            ('teoria', 'PER', 'Presencial', 'PER', 'Clases presenciales; tasas y prácticas aparte'),
+            ('otro', 'PNB', 'Mixto', 'PNB + Prácticas', 'Teoría (16h) y opciones de packs con prácticas motor (8h) y radio (4h)'),
+            ('otro', 'Capitán de Yate', 'Mixto', 'CY', 'Teoría con opción a prácticas oficiales de 48h'),
+            ('otro', 'PER', 'Presencial', 'PER Teórico + Motor + Radio', 'Teoría, motor y radio; tasas aparte')]:
             self.assertEqual(tipo_curso(tit, mod, titulo, incluye), esperado, titulo)
 
 
