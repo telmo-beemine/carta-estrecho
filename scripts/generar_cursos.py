@@ -49,20 +49,44 @@ def slug(s):
     return re.sub('[^a-z0-9]+', '-', unicodedata.normalize('NFD', s.lower()).encode('ascii', 'ignore').decode()).strip('-')
 
 
+# Fotos de ejemplo por tema. Una foto solo se repite en una página cuando ya han salido todas las de su banco.
+serie = lambda n, a, b: [f'{n}{i}' for i in range(a, b + 1)]
+MOTOR = ['lancha1', 'motor2', 'mando3', 'motor1', 'lancha2', 'puente', 'motor3', 'mando1', 'motor6', 'motor5', 'mando2', 'motor8', 'motor4', 'motor7']
+PUERTO = ['puerto', 'puerto3', 'puerto7', 'puerto2', 'puerto5', 'puerto8', 'puerto4', 'puerto6', 'puerto9']
+MANDO = ['timon', 'timon3', 'compas', 'cabo2', 'timon4', 'sextante', 'cabo1', 'timon2', 'cabo3', 'cubierta1']
+VELERO = ['vela2', 'cubierta3', 'velero6', 'catamaran', 'cubierta5', 'velero7', 'vela3', 'cubierta2', 'catamaran4', 'velero1', 'cubierta6', 'velero4', 'vela4', 'cubierta8',
+          'catamaran3', 'velero2', 'cubierta7', 'velero3', 'catamaran2', 'cubierta4', 'velero5']
+LIGERA = ['vela1', 'optimist', 'ligera2', 'ligera1', 'velero1', 'ligera3', 'velero3']
+
+
+def mezcla(*listas):
+    """Intercala las listas para que en tarjetas seguidas cambie también el tema."""
+    return list(dict.fromkeys(f for i in range(max(map(len, listas))) for l in listas for f in l[i:i + 1]))
+
+
+BANCOS = {'Licencia de Navegación': mezcla(MOTOR, PUERTO), 'PNB': mezcla(MOTOR, MANDO, PUERTO), 'PER': mezcla(MANDO, MOTOR, VELERO, PUERTO), 'Patrón de Yate': mezcla(VELERO, MANDO, PUERTO),
+          'Capitán de Yate': mezcla(MANDO, VELERO, PUERTO), 'PER Ampliado': VELERO, 'Prácticas Motor': mezcla(MOTOR, MANDO), 'Prácticas Vela': mezcla(VELERO, LIGERA), 'Prácticas Baleares': VELERO,
+          'Radio / ROCA': mezcla(['puente', 'mando3', 'mando1'], MANDO, PUERTO), 'Vela Ligera': LIGERA, 'Vela ligera': LIGERA, 'Catamarán': serie('catamaran', 2, 4) + ['catamaran'],
+          'Surf': ['surf5', 'surf9', 'tablas', 'surf1', 'surf4', 'surf8', 'surf3', 'surf7', 'surf2', 'surf6'], 'Paddle surf': ['sup1', 'sup6', 'sup2', 'sup8', 'sup9', 'sup3', 'sup5', 'sup7', 'sup4'],
+          'Kitesurf': serie('kite', 1, 3), 'Windsurf': serie('wind', 1, 4), 'Vela': VELERO, 'Travesías y regatas': VELERO, 'Motor y maniobras': mezcla(MOTOR, PUERTO, MANDO)}
+banco = lambda c: BANCOS.get(c['especialidad']) or BANCOS.get(c['actividad']) or mezcla(PUERTO, MANDO, MOTOR, VELERO)
+
+
+def con_foto(c):
+    fotos = banco(c)
+    return {**c, 'foto': fotos[int(hashlib.sha256(c['id'].encode()).hexdigest(), 16) % len(fotos)]}
+
+
 # --- Unión de los dos catálogos ---
 OFICIALES = {'licencia-de-navegacion', 'pnb', 'per', 'patron-de-yate', 'capitan-de-yate', 'practicas', 'profesional'}
 PAGINA_DE = {'Licencia de navegación': 'licencia-de-navegacion', 'PNB': 'pnb', 'PER': 'per', 'Patrón de Yate': 'patron-de-yate', 'Capitán de Yate': 'capitan-de-yate'}
-FOTOS = {'Licencia de Navegación': ['lancha1', 'lancha2', 'puente', 'puerto'], 'PNB': ['puente', 'lancha2', 'puerto', 'timon'], 'PER': ['timon', 'compas', 'puente', 'vela2', 'puerto'],
-         'Patrón de Yate': ['compas', 'vela2', 'timon', 'vela3'], 'Capitán de Yate': ['compas', 'vela3', 'timon', 'vela2'], 'PER Ampliado': ['vela3', 'catamaran', 'vela2'],
-         'Prácticas Motor': ['puente', 'lancha2', 'lancha1'], 'Prácticas Vela': ['vela2', 'vela3', 'vela4'], 'Radio / ROCA': ['puente', 'timon']}
 TIPOS = {'completo': 'Completo', 'extras': 'Con vela o travesía', 'teoria': 'Solo teoría', 'practicas': 'Solo prácticas', 'privado': 'Clase privada'}
 
 
 def une():
     escuelas = []
     for c in AGENTE['cursos']:
-        fotos = FOTOS.get(c['especialidad'], ['puerto', 'puente', 'lancha2'])
-        escuelas.append({**c, 'foto': fotos[int(hashlib.sha256(c['id'].encode()).hexdigest(), 16) % len(fotos)], 'fuente': 'escuela'})
+        escuelas.append(con_foto({**c, 'fuente': 'escuela'}))
     cubierto = {(c['pagina'], c['provincia']) for c in escuelas}
     propios = []
     for c in DATOS['cursos']:
@@ -72,7 +96,7 @@ def une():
             # Donde ya hay escuelas del agente, su precio directo sustituye al del portal
             if not practicas and (c['pagina'], c['provincia']) in cubierto:
                 continue
-        propios.append(c)
+        propios.append(con_foto(c))
     orden = lambda c: 3 if not c.get('precio') else 1 if c['fuente'] != 'escuela' else {'completo': 0, 'practicas': 0}.get(c.get('paquete'), 1)
     salida = []
     for pagina in sorted({c['pagina'] for c in escuelas + propios}):
@@ -112,20 +136,16 @@ def tarjeta(c, raiz):
             f'<p>{E(lugar)}</p><p>{precio(c)}</p></article>')
 
 
-def variadas(lista):
-    """Evita la misma foto en tarjetas seguidas."""
-    grupos = {}
-    for c in CURSOS:
-        grupos.setdefault((c['actividad'], c['especialidad']), [])
-        if c['foto'] not in grupos[c['actividad'], c['especialidad']]:
-            grupos[c['actividad'], c['especialidad']].append(c['foto'])
-    ultimas, salida = [], []
+def variadas(lista, uso=None):
+    """Cada tarjeta lleva la foto de su banco que hace más que no sale. «uso» comparte la cuenta entre varias listas."""
+    uso, salida = {} if uso is None else uso, []
     for c in lista:
-        if c['foto'] in ultimas:
-            otra = next((f for f in grupos[c['actividad'], c['especialidad']] if f not in ultimas), None)
-            c = {**c, 'foto': otra} if otra else c
-        ultimas = [c['foto'], *ultimas][:2]
-        salida.append(c)
+        fotos, foto = banco(c), c['foto']
+        if foto in uso:
+            i = fotos.index(foto)
+            foto = min(fotos[i:] + fotos[:i], key=lambda f: uso.get(f, -1))
+        uso[foto] = uso['total'] = uso.get('total', 0) + 1
+        salida.append({**c, 'foto': foto})
     return salida
 
 
@@ -288,7 +308,7 @@ def titulaciones():
            ('¿Necesito el PNB antes del PER?', 'No. Puedes presentarte directamente al PER. Si ya aprobaste el teórico del PNB, existe un examen complementario de 18 preguntas.'),
            ('¿Qué barco puedo llevar con el PER?', 'A motor, hasta 15 metros de eslora y 12 millas de la costa, además de navegar entre islas en Baleares y en Canarias. Con prácticas adicionales puedes llegar a 24 metros, cruzar entre la península y Baleares o llevar veleros.')],
       fuentes=f'Atribuciones y prácticas: {CLASES} y {RD}.', extra=[('requisitos-per/', 'Calcula tu presupuesto del PER'), ('estudiar-per-por-libre/', 'Estudia el PER por libre')]),
-     dict(slug='patron-de-yate', corto='Patrón de Yate', nombre='Patrón de Yate', foto='compas',
+     dict(slug='patron-de-yate', corto='Patrón de Yate', nombre='Patrón de Yate', foto='cubierta3',
       titulo='Cursos de Patrón de Yate: precios por escuela', title='Cursos de Patrón de Yate: precios | Cursos de Barco',
       desc=f'Compara {len(todas("patron-de-yate"))} cursos de Patrón de Yate en Cursos de Barco: teoría, 48 horas de prácticas y precios de {MES_ESC}.',
       entrada=frase('Un curso completo de Patrón de Yate, con teoría y 48 horas de prácticas,', py) + ' ' + aparte,
@@ -301,7 +321,7 @@ def titulaciones():
       faq=[('¿Qué permite el título de Patrón de Yate?', 'Gobernar embarcaciones de recreo a motor de hasta 24 metros de eslora, hasta 150 millas de la costa. Con las prácticas de vela, también veleros.'),
            ('¿Cuántas horas de prácticas pide?', 'Un mínimo de 48 horas, 36 de ellas en travesía. Si añades vela, el total mínimo es de 72 horas.')],
       fuentes=f'Atribuciones y prácticas: {CLASES} y {RD}.', extra=[('examenes-patron-de-yate/', 'Exámenes de Patrón de Yate'), ('carta/', 'Practica en la carta del Estrecho')]),
-     dict(slug='capitan-de-yate', corto='Capitán de Yate', nombre='Capitán de Yate', foto='vela3',
+     dict(slug='capitan-de-yate', corto='Capitán de Yate', nombre='Capitán de Yate', foto='sextante',
       titulo='Cursos de Capitán de Yate: precios por escuela', title='Cursos de Capitán de Yate: precios | Cursos de Barco',
       desc=f'Compara {len(todas("capitan-de-yate"))} cursos de Capitán de Yate en Cursos de Barco: teoría, 48 horas de prácticas y precios publicados en {MES_ESC}.',
       entrada=frase('Un curso completo de Capitán de Yate, con teoría y 48 horas de prácticas,', cy) + ' ' + aparte,
@@ -329,7 +349,7 @@ def titulaciones():
       faq=[('¿Puedo hacer las prácticas en una escuela distinta a la de la teoría?', 'Sí. Puedes aprobar el examen por libre y contratar solo las prácticas y la radio en un centro autorizado.'),
            ('¿Las prácticas de vela se pueden combinar?', 'Sí. En el PER, las prácticas básicas y las de vela pueden hacerse juntas, con un total mínimo de 32 horas.')],
       fuentes=f'Prácticas: {CLASES} y {RD}.', extra=[('test-per-gratis/', 'Prueba el test inicial del PER')]),
-     dict(slug='profesional', corto='Profesional', nombre='cursos profesionales', foto='puerto',
+     dict(slug='profesional', corto='Profesional', nombre='cursos profesionales', foto='puerto5',
       titulo='Cursos profesionales: STCW y PPER', title='Cursos STCW y PPER: escuelas y precios | Cursos de Barco',
       desc=f'Formación básica en seguridad marítima (STCW), buques de pasaje y PPER: {len(todas("profesional"))} cursos comparados por Cursos de Barco en {MES_ESC}.',
       entrada=f'Reunimos {cuantas(len(todas("profesional")), "curso", "cursos")} de {cuantas(n_escuelas(todas("profesional")), "escuela", "escuelas")} para trabajar a bordo: formación básica STCW, buques de pasaje y Patrón Profesional de Embarcaciones de Recreo (PPER). Los revisamos el {FECHA_ESC}.',
@@ -639,7 +659,8 @@ def portada():
     titulos = f' Para llevar un barco, la licencia de navegación ronda los {redondo(resumen(r_lic)["med"])} y el PER completo, los {redondo(resumen(r_per)["med"])}.' if len(r_lic) >= 3 and len(r_per) >= 3 else ''
     ne = n_escuelas([c for c in CURSOS if c['fuente'] == 'escuela'])
     baratas = sorted((r['med'], n) for r, n in [(K['Windsurf', 'Grupo'], 'windsurf'), (K['Kitesurf', 'Grupo'], 'kitesurf'), (S['Grupo'], 'surf'), (U['Grupo'], 'paddle surf')])
-    carr = ''.join(f'''<section class="cu-sec"><div class="cu-sh"><h2><a href="{h}">{t}{icono("der")}</a></h2><div class="cu-fl"><button type="button" data-m="-1" aria-label="Anterior" disabled>{icono("izq")}</button><button type="button" data-m="1" aria-label="Siguiente">{icono("der")}</button></div></div><div class="cu-row">{"".join(tarjeta(c, raiz).replace(' id="' + c["id"] + '"', "") for c in variadas(x[:12]))}</div></section>''' for t, h, x in CARRUSELES)
+    uso = {}
+    carr = ''.join(f'''<section class="cu-sec"><div class="cu-sh"><h2><a href="{h}">{t}{icono("der")}</a></h2><div class="cu-fl"><button type="button" data-m="-1" aria-label="Anterior" disabled>{icono("izq")}</button><button type="button" data-m="1" aria-label="Siguiente">{icono("der")}</button></div></div><div class="cu-row">{"".join(tarjeta(c, raiz).replace(' id="' + c["id"] + '"', "") for c in variadas(x[:12], uso))}</div></section>''' for t, h, x in CARRUSELES)
     cuerpo = f'''<main id="contenido"><section class="container cu-hero"><h1>{p["titulo"]}</h1><p class="cu-lead">Compara {len(CURSOS)} cursos y experiencias en {n_loc} localidades, desde tu primera ola hasta el título de patrón.</p>{buscador(raiz)}</section>
 {pestanas(raiz, "")}
 <div class="container cu-main"><div id="cu-home">{carr}<button type="button" class="cu-b cu-more" id="cu-todo">Ver las {len(CURSOS)} opciones</button></div>{resultados(True, "", "")}</div>
@@ -666,7 +687,7 @@ def main():
     ultima = lambda s: max(DATOS['revisado'], AGENTE['cambiado']) if not s or s.split('/')[0] in OFICIALES else DATOS['revisado']
     nuevas = ''.join(f'  <url><loc>{BASE}cursos/{s}</loc><lastmod>{ultima(s)}</lastmod></url>\n' for s in [''] + [p['slug'] + '/' for p in PAGINAS])
     mapa.write_text(texto.replace('</urlset>', nuevas + '</urlset>'))
-    datos = dict(revisado=DATOS['revisado'], cursos=[{k: v for k, v in c.items() if k not in ('atipico', 'verificar')} for c in CURSOS])
+    datos = dict(revisado=DATOS['revisado'], bancos={c['actividad'] + c['especialidad']: banco(c) for c in CURSOS}, cursos=[{k: v for k, v in c.items() if k not in ('atipico', 'verificar')} for c in CURSOS])
     (ROOT/'cursos/datos.json').write_text(json.dumps(datos, ensure_ascii=False, separators=(',', ':')) + '\n')
     print(len(CURSOS), 'opciones en', len(PAGINAS) + 1, 'páginas')
 

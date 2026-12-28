@@ -94,6 +94,17 @@ class PaginasDeCursos(unittest.TestCase):
             self.assertTrue(p['desc'].endswith('en Cursos de Barco.'), p['desc'])
             self.assertLess(len(p['desc']), 280)
 
+    def test_fotos_sin_repetir(self):
+        import generar_cursos as g
+        for c in g.CURSOS:
+            for f in g.banco(c):
+                self.assertTrue((ROOT/f'img/cursos/{f}.jpg').is_file() and (ROOT/f'img/cursos/{f}-s.jpg').is_file(), f)
+                self.assertIn(f, g.DATOS['fotos'], 'falta el autor de la foto')
+        for p in g.PAGINAS:
+            vistas = [c['foto'] for c in g.variadas(p['cursos'])]
+            menor = min(len(g.banco(c)) for c in p['cursos'])
+            self.assertEqual(len(set(vistas[:menor])), min(menor, len(vistas)), p['slug'])
+
     def test_paginas_locales_con_varias_escuelas(self):
         import generar_cursos as g
         for p in g.PAGINAS:

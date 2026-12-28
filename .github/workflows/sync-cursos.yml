@@ -94,12 +94,13 @@ jobs:
           cp -a ../nueva/cursos ../web/cursos
           cp ../nueva/data/escuelas.json ../web/data/escuelas.json
           cp ../nueva/sitemap.xml ../web/sitemap.xml
+          cp -a ../nueva/img/cursos/. ../web/img/cursos/
       - name: Publicar
         working-directory: web
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -A -- cursos data/escuelas.json sitemap.xml
+          git add -A -- cursos data/escuelas.json sitemap.xml img/cursos
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
