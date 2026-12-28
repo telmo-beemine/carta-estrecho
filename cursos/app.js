@@ -43,12 +43,14 @@
       && (!s.nivel || nivel(d).includes(s.nivel)) && (!s.dur || d.dd === s.dur || (s.dur === 'd' && d.dd === 'h')) && (s.pmax === 9 || (d.precio && d.precio <= PM[s.pmax]))
       && (!s.fav || favs.includes(d.id)) && (!s.loc || s.loc.split('|').includes(d.localidad));
   }
+  // Cada tarjeta lleva la foto de su banco que hace más que no sale (igual que en generar_cursos.py)
   function variadas(l) {
-    let u = [];
-    return l.map(d => {
-      if (u.includes(d.foto)) { const f = d.fotos.find(x => !u.includes(x)); if (f) d = {...d, foto: f}; }
-      u = [d.foto, ...u].slice(0, 2);
-      return d;
+    const uso = {};
+    return l.map((d, n) => {
+      let foto = d.foto;
+      if (foto in uso) { const i = d.fotos.indexOf(foto); foto = [...d.fotos.slice(i), ...d.fotos.slice(0, i)].reduce((a, b) => (uso[b] ?? -1) < (uso[a] ?? -1) ? b : a); }
+      uso[foto] = n;
+      return {...d, foto};
     });
   }
   const universo = () => PAGINA && !S.fav ? D.filter(d => d.pagina === PAGINA && (!PROVINCIA || (d.provincia === PROVINCIA && propia(d)))) : D;
@@ -150,7 +152,7 @@
   function ficha(id, foto) {
     const d = D.find(x => x.id === id);
     if (!d) return;
-    const f1 = foto || d.foto, fotos = [...new Set([f1, ...d.fotos, ...D.filter(x => x.actividad === d.actividad).map(x => x.foto), 'puerto', 'vela2'])].slice(0, 3);
+    const f1 = foto || d.foto, k = d.fotos.indexOf(f1), fotos = [...new Set([f1, ...d.fotos.slice(k + 1), ...d.fotos, 'puerto', 'vela2'])].slice(0, 3);
     const niv = d.nivel === 'Todos' ? 'Todos los niveles' : d.nivel === 'Oficial' ? 'Titulación oficial' : 'Nivel: ' + N(d.nivel).replace('iniciacion', 'iniciación');
     const fecha = d.fecha && d.fecha >= hoy ? largo.format(new Date(d.fecha + 'T12:00')).replace(/^./, c => c.toUpperCase()) : '';
     const datos = [['rel', d.duracion || 'Duración por confirmar', d.especialidad], ['niv', propia(d) ? [TIPOS[d.paquete], d.modalidad === 'Solo Prácticas' ? '' : d.modalidad].filter(Boolean).join(' · ') || niv : niv, propia(d) ? 'Según la información de la escuela' : 'Orientativo: confírmalo con la escuela'], ['cal', fecha || 'Fechas en la web de la oferta', fecha ? 'Una de las fechas publicadas' : 'Consulta el calendario actualizado'], ['pin', d.localidad, d.sedes ? 'Sedes: ' + d.sedes.join(', ') : [...new Set([d.provincia, d.comunidad])].join(', ')]];
@@ -200,12 +202,10 @@
 
   async function inicia() {
     const json = await (await fetch(new URL('datos.json', aqui))).json();
-    const fotos = {};
-    json.cursos.forEach(d => (fotos[d.actividad + d.especialidad] ??= new Set()).add(d.foto));
     json.cursos.forEach(d => {
       d.w = N([d.titulo, d.actividad, d.especialidad, d.localidad, d.provincia, d.comunidad, d.escuela, d.tipo, d.pagina.replace(/-/g, ' '), SINONIMOS[d.actividad], SINONIMOS[d.especialidad]].join(' ')).split(/[^a-z0-9]+/);
       d.dd = duracion(d);
-      d.fotos = [...fotos[d.actividad + d.especialidad]];
+      d.fotos = json.bancos[d.actividad + d.especialidad];
     });
     revisado = json.revisado;
     D = json.cursos;
