@@ -384,7 +384,7 @@ def local(p, prov, lista):
     unico = min(precios) == max(precios)
     rango = redondo(precios[0]) if unico else f'de {redondo(min(precios))} a {redondo(max(precios))}'
     Titulo = de_que[0].upper() + de_que[1:]
-    entrada = (f'En {prov} comparamos <strong>{n} {de_que}</strong> de {ne} escuelas. ' + (('El curso completo cuesta ' if separa else 'El precio es de ') if unico else ('Los cursos completos van ' if separa else 'Los precios van '))
+    entrada = (f'En {prov} comparamos <strong>{n} {de_que}</strong> de {ne} escuelas. ' + ((('El único curso completo con precio publicado cuesta ' if len(completos) == 1 else 'El curso completo cuesta ') if separa else 'El precio es de ') if unico else ('Los cursos completos van ' if separa else 'Los precios van '))
                + f'{rango}, según lo que publican sus webs. Los revisamos el {FECHA_ESC}.')
     sin = n - len(con)
     return dict(slug=f'{p["slug"]}/{slug(prov)}', padre=p, provincia=prov, corto=prov, nombre=nombre, foto=p['foto'], cursos=lista, hora=False, lugares=[],

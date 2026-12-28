@@ -91,9 +91,11 @@ def tipo_curso(titulacion, modalidad, titulo, incluye, duracion=''):
         return 'privado' if 'privad' in t or 'individual' in i else 'completo'
     if titulacion not in ('PNB', 'PER', 'Patrón de Yate', 'Capitán de Yate'):
         return ''
-    if re.search(r'y/o|\bpuente\b', t + ' ' + i):
+    i = re.sub(r'\([^)]*\bvela\b[^)]*aparte\)', '', i)
+    if re.search(r'y/o|\bpuente\b|\bopcion(es)? (a|de|con) ([a-z]+ )?(con )?(pack|practica)', t + ' ' + i):
         return 'otro'
-    aparte = re.search(r'practicas[^;+]*(aparte|no incluid)', i)
+    # «Prácticas y tasas aparte» las deja fuera; «prácticas (8h). Tasas aparte» no.
+    aparte = re.search(r'practicas(( [a-z]+)? [ye] tasas)?((?!tasas|psicotecnic)[^;+.])*(aparte|no incluid)', i)
     horas = {'PNB': r'\b8\s?h|\(8h\)', 'PER': r'\b16\s?h', 'Patrón de Yate': r'\b48\s?h', 'Capitán de Yate': r'\b48\s?h'}[titulacion]
     navega = bool(re.search(horas, i)) or ('practicas completas' in i)
     if titulacion in ('PNB', 'PER'):
@@ -101,7 +103,7 @@ def tipo_curso(titulacion, modalidad, titulo, incluye, duracion=''):
     if aparte:
         return 'teoria'
     if not navega:
-        dudoso = re.search(r'practicas', i + ' ' + simple(duracion))
+        dudoso = re.search(r'practicas|\bmotor\b|\bradio\b|travesia', t + ' ' + i + ' ' + simple(duracion))
         return 'teoria' if not dudoso and re.search(r'teor|clases|aula|astronomia', t + ' ' + i) else 'otro'
     extra = r'\bvela\b|baleares|stcw' if titulacion in ('PNB', 'PER') else r'\bvela\b|stcw'
     return 'extras' if re.search(extra, t + ' ' + i) else 'completo'
